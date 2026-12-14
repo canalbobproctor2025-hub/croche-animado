@@ -48,6 +48,9 @@
 
 ---
 
-## Próximo passo imediato
-- [ ] Você: Fase 1 (conta profissional + Página do Facebook + App Meta).
-- [ ] Claude: instalar Remotion e criar o primeiro reel de teste (render local, sem postar).
+## Status (2026-12-14)
+- [x] Conta profissional @crocheanimado_ + Página do Facebook "Crochê Animado" ligada.
+- [x] Motor Remotion (reel ponto a ponto, capa, foto de perfil, música própria).
+- [x] Postagem na nuvem (GitHub Actions, repo privado croche-animado), testada com verificar/simular/status.
+- [ ] Criar muitos desenhos (5 por dia = 35 por semana) e subir em lotes.
+- Obs.: a hospedagem dos vídeos é o Release do GitHub (não precisa de R2/S3).
