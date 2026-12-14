@@ -1,0 +1,6 @@
+node_modules/
+out/
+.env
+postagem/fila/
+postagem/envio/
+*.tmp.mp4

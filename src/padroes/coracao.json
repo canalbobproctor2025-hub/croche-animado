@@ -1,0 +1,46 @@
+{
+  "id": "coracao",
+  "titulo": "Coração de Crochê",
+  "subtitulo": "Gráfico ponto a ponto 🧶",
+  "fundo": [
+    "#FF2E93",
+    "#FF7A00",
+    "#FFC400"
+  ],
+  "cores": {
+    ".": {
+      "nome": "Amarelo",
+      "hex": "#FFE27A"
+    },
+    "v": {
+      "nome": "Roxo",
+      "hex": "#7B2FF7"
+    },
+    "r": {
+      "nome": "Rosa choque",
+      "hex": "#FF2E93"
+    },
+    "b": {
+      "nome": "Branco",
+      "hex": "#FFFFFF"
+    }
+  },
+  "linhas": [
+    ".................",
+    "...vvv.....vvv...",
+    "..vrrrv...vrrrv..",
+    ".vrbbrrv.vrrrrrv.",
+    ".vrbrrrrvrrrrrrv.",
+    ".vrrrrrrrrrrrrrv.",
+    ".vrrrrrrrrrrrrrv.",
+    "..vrrrrrrrrrrrv..",
+    "...vrrrrrrrrrv...",
+    "....vrrrrrrrv....",
+    ".....vrrrrrv.....",
+    "......vrrrv......",
+    ".......vrv.......",
+    "........v........",
+    "................."
+  ],
+  "capa": "Coração"
+}
