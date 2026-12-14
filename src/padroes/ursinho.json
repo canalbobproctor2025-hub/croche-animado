@@ -1,0 +1,49 @@
+{
+ "id": "ursinho",
+ "titulo": "Ursinho de Crochê",
+ "capa": "Ursinho",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..KKK.....KKK..",
+  ".KMSMK...KMSMK.",
+  ".KMSMKKKKKMSMK.",
+  "..KMMMMMMMMMK..",
+  "..KMMMMMMMMMK..",
+  ".KMMKMMMMMKMMK.",
+  ".KMMMMMMMMMMMK.",
+  ".KMMMSSSSSMMMK.",
+  ".KMMSSSKSSSMMK.",
+  ".KMMSSKKKSSMMK.",
+  "..KMMSSSSSMMK..",
+  "...KKMMMMMKK...",
+  ".....KKKKK.....",
+  "..............."
+ ],
+ "roteiro": "O ursinho de crochê é clássico e todo mundo ama! São 15 pontos de largura e 15 carreiras, com 4 cores. Vai ponto a ponto e o rostinho aparece no final. Salva esse vídeo e manda pra quem vai ganhar bebê!",
+ "audio": "narracao/ursinho.mp3",
+ "duracaoAudio": 13.049
+}

@@ -1,0 +1,44 @@
+{
+ "id": "xadrez",
+ "titulo": "Xadrez de Crochê",
+ "capa": "Xadrez",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR...",
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR...",
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "...RRR...RRR...RRR",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR...",
+  "RRR...RRR...RRR..."
+ ],
+ "roteiro": "Xadrez é o gráfico perfeito pra quem tá começando! São 18 pontos de largura e 18 carreiras, só com 2 cores, em blocos de três. Fica lindo em almofada e tapete. Salva pra fazer depois!",
+ "audio": "narracao/xadrez.mp3",
+ "duracaoAudio": 11.449
+}

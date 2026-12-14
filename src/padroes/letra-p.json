@@ -1,0 +1,48 @@
+{
+ "id": "letra-p",
+ "titulo": "Letra P de Crochê",
+ "capa": "Letra P",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YYYYYYYYYYYYYY",
+  "Y............Y",
+  "Y.BBBBBBBB...Y",
+  "Y.BBBBBBBB...Y",
+  "Y.BB......BB.Y",
+  "Y.BB......BB.Y",
+  "Y.BB......BB.Y",
+  "Y.BB......BB.Y",
+  "Y.BBBBBBBB...Y",
+  "Y.BBBBBBBB...Y",
+  "Y.BB.........Y",
+  "Y.BB.........Y",
+  "Y.BB.........Y",
+  "Y.BB.........Y",
+  "Y.BB.........Y",
+  "Y.BB.........Y",
+  "Y............Y",
+  "YYYYYYYYYYYYYY"
+ ],
+ "roteiro": "Letra P de crochê, pra Paula, Pedro e Patrícia! O gráfico tem 14 pontos de largura e 18 carreiras. Salva e marca alguém com P!",
+ "audio": "narracao/letra-p.mp3",
+ "duracaoAudio": 7.257
+}

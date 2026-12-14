@@ -1,0 +1,57 @@
+{
+ "id": "casinha",
+ "titulo": "Casinha de Crochê",
+ "capa": "Casinha",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......V.......",
+  "......VVV......",
+  ".....VVVVV.....",
+  "....VVVVVVV....",
+  "...VVVVVVVVV...",
+  "..VVVVVVVVVVV..",
+  ".VVVVVVVVVVVVV.",
+  "..YYYYYYYYYYY..",
+  "..YCCYYYYYCCY..",
+  "..YCCYYMYYCCY..",
+  "..YYYYYMMYYYY..",
+  "..YYYYYMMYYYY..",
+  ".GGGGGGMMGGGGG.",
+  "..............."
+ ],
+ "roteiro": "Lar doce lar em crochê! Essa casinha tem 15 pontos de largura e 15 carreiras, com janelinhas azuis e porta marrom. Segue a agulha carreira por carreira. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/casinha.mp3",
+ "duracaoAudio": 10.873
+}

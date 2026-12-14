@@ -1,0 +1,57 @@
+{
+ "id": "cupcake",
+ "titulo": "Cupcake de Crochê",
+ "capa": "Cupcake",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......V.......",
+  "......KVK......",
+  "....KKNNNKK....",
+  "...KNNNWNNNK...",
+  "..KNNWNNNNNNK..",
+  "..KNNNNNNWNNK..",
+  ".KNNNWNNNNNNNK.",
+  ".KKKKKKKKKKKKK.",
+  "..KCCWCCWCCWK..",
+  "..KCCWCCWCCWK..",
+  "...KCWCCWCCK...",
+  "...KCWCCWCCK...",
+  "....KKKKKKK....",
+  "..............."
+ ],
+ "roteiro": "Olha esse cupcake de crochê com cerejinha em cima! São 15 pontos de largura e 15 carreiras, com 6 cores bem alegres. Siga a agulha carreira por carreira e pronto. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/cupcake.mp3",
+ "duracaoAudio": 12.685
+}

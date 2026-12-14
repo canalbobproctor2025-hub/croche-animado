@@ -1,0 +1,64 @@
+{
+ "id": "alvo",
+ "titulo": "Círculos Coloridos de Crochê",
+ "capa": "Círculos",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".....OOOOOOOO.....",
+  "....OOPPPPPPOO....",
+  "..OOPPPPPPPPPPOO..",
+  "..OPPPGGGGGGPPPO..",
+  ".OPPGGGBBBBGGGPPO.",
+  "OOPPGGBBBBBBGGPPOO",
+  "OPPGGBBYYYYBBGGPPO",
+  "OPPGBBYYRRYYBBGPPO",
+  "OPPGBBYRRRRYBBGPPO",
+  "OPPGBBYRRRRYBBGPPO",
+  "OPPGBBYYRRYYBBGPPO",
+  "OPPGGBBYYYYBBGGPPO",
+  "OOPPGGBBBBBBGGPPOO",
+  ".OPPGGGBBBBGGGPPO.",
+  "..OPPPGGGGGGPPPO..",
+  "..OOPPPPPPPPPPOO..",
+  "....OOPPPPPPOO....",
+  ".....OOOOOOOO....."
+ ],
+ "roteiro": "Círculos coloridos que hipnotizam! São 18 pontos por 18 carreiras, com 7 cores em anéis. Fica lindo em tapete redondo ou almofada. Salva pra fazer depois!",
+ "audio": "narracao/alvo.mp3",
+ "duracaoAudio": 10.282
+}

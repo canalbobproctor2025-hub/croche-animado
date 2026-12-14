@@ -1,0 +1,54 @@
+{
+ "id": "cacto",
+ "titulo": "Cacto de Crochê",
+ "capa": "Cacto",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "......GGG......",
+  ".....GGLGG.....",
+  ".....GLGGG.....",
+  "..G..GGGLG.....",
+  ".GGG.GLGGG..G..",
+  ".GLG.GGGLG.GGG.",
+  ".GGGGGLGGG.GLG.",
+  "..GGGGGGLGGGGG.",
+  ".....GLGGGGGG..",
+  ".....GGGLG.....",
+  "...OOOOOOOOO...",
+  "...OYOOYOOYO...",
+  "....OOOOOOO....",
+  "....OOOOOOO....",
+  "..............."
+ ],
+ "roteiro": "Um cacto de crochê que não precisa regar! Esse gráfico tem 15 pontos por 16 carreiras, com vasinho laranja. Comece pelo vaso e vai subindo. Salva pra fazer depois e decorar sua mesa!",
+ "audio": "narracao/cacto.mp3",
+ "duracaoAudio": 11.927
+}

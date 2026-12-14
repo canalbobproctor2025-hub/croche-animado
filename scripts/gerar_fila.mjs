@@ -1,7 +1,7 @@
 // Renderiza reels + capas + legendas para a fila de postagem.
 // Uso: node scripts/gerar_fila.mjs [lote] [id1 id2 ...]
 //   lote: nome da pasta/Release (padrão: data de hoje, ex. 2026-12-12)
-//   ids : padrões de src/padroes/*.json (padrão: todos, em ordem alfabética)
+//   ids : padrões de src/padroes/*.json (padrão: a ordem de src/padroes/ordem.json)
 import {bundle} from '@remotion/bundler';
 import {renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import fs from 'node:fs';
@@ -16,7 +16,10 @@ const HASHTAGS =
 
 const [loteArg, ...idsArg] = process.argv.slice(2);
 const lote = loteArg || new Date().toISOString().slice(0, 10);
-const todos = fs.readdirSync(PADROES).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
+const ordemArq = path.join(PADROES, 'ordem.json');
+const todos = fs.existsSync(ordemArq)
+  ? JSON.parse(fs.readFileSync(ordemArq, 'utf-8'))
+  : fs.readdirSync(PADROES).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
 const ids = idsArg.length ? idsArg : todos;
 
 const legendaDe = (p) => {

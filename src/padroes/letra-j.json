@@ -1,0 +1,48 @@
+{
+ "id": "letra-j",
+ "titulo": "Letra J de Crochê",
+ "capa": "Letra J",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YYYYYYYYYYYYYY",
+  "Y............Y",
+  "Y.....VVVVVV.Y",
+  "Y.....VVVVVV.Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.......VV...Y",
+  "Y.VV....VV...Y",
+  "Y.VV....VV...Y",
+  "Y...VVVV.....Y",
+  "Y...VVVV.....Y",
+  "Y............Y",
+  "YYYYYYYYYYYYYY"
+ ],
+ "roteiro": "Letra J em crochê, pra Júlia, João e Joana! São 14 pontos por 18 carreiras. Fica lindo em almofada de quarto. Salva e manda pra alguém com J!",
+ "audio": "narracao/letra-j.mp3",
+ "duracaoAudio": 9.327
+}

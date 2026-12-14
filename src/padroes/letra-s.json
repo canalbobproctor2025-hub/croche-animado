@@ -1,0 +1,48 @@
+{
+ "id": "letra-s",
+ "titulo": "Letra S de Crochê",
+ "capa": "Letra S",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  }
+ },
+ "linhas": [
+  "RRRRRRRRRRRRRR",
+  "R............R",
+  "R...TTTTTTTT.R",
+  "R...TTTTTTTT.R",
+  "R.TT.........R",
+  "R.TT.........R",
+  "R.TT.........R",
+  "R.TT.........R",
+  "R...TTTTTT...R",
+  "R...TTTTTT...R",
+  "R.........TT.R",
+  "R.........TT.R",
+  "R.........TT.R",
+  "R.........TT.R",
+  "R.TTTTTTTT...R",
+  "R.TTTTTTTT...R",
+  "R............R",
+  "RRRRRRRRRRRRRR"
+ ],
+ "roteiro": "Letra S de crochê, pra Sofia, Sara e Samuel! O gráfico tem 14 pontos de largura e 18 carreiras. Salva e marca quem tem nome com S!",
+ "audio": "narracao/letra-s.mp3",
+ "duracaoAudio": 8.747
+}

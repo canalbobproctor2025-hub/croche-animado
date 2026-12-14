@@ -1,0 +1,48 @@
+{
+ "id": "letra-l",
+ "titulo": "Letra L de Crochê",
+ "capa": "Letra L",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  }
+ },
+ "linhas": [
+  "NNNNNNNNNNNNNN",
+  "N............N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PP.........N",
+  "N.PPPPPPPPPP.N",
+  "N.PPPPPPPPPP.N",
+  "N............N",
+  "NNNNNNNNNNNNNN"
+ ],
+ "roteiro": "Letra L de crochê, pra Laura, Luana e Lucas! O gráfico tem 14 pontos de largura e 18 carreiras. Salva esse vídeo e marca quem tem nome com L!",
+ "audio": "narracao/letra-l.mp3",
+ "duracaoAudio": 9.183
+}

@@ -1,0 +1,54 @@
+{
+ "id": "mini-coracoes",
+ "titulo": "Mini Corações de Crochê",
+ "capa": "Mini Corações",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "..................",
+  "..RR.RR....PP.PP..",
+  ".RRRRRRR..PPPPPPP.",
+  ".RRRRRRR..PPPPPPP.",
+  "..RRRRR....PPPPP..",
+  "...RRR......PPP...",
+  "....R........P....",
+  "..................",
+  "..................",
+  "..OO.OO....BB.BB..",
+  ".OOOOOOO..BBBBBBB.",
+  ".OOOOOOO..BBBBBBB.",
+  "..OOOOO....BBBBB..",
+  "...OOO......BBB...",
+  "....O........B....",
+  ".................."
+ ],
+ "roteiro": "Mini corações coloridos pra quem é apaixonada por crochê! São 18 pontos por 16 carreiras, com 5 cores de coração. Fica lindo em manta de bebê. Salva pra fazer depois!",
+ "audio": "narracao/mini-coracoes.mp3",
+ "duracaoAudio": 10.007
+}

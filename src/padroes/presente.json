@@ -1,0 +1,45 @@
+{
+ "id": "presente",
+ "titulo": "Presente de Natal de Crochê",
+ "capa": "Presente",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  }
+ },
+ "linhas": [
+  "...............",
+  "....RR...RR....",
+  "...R..R.R..R...",
+  "....RRRRRRR....",
+  ".VVVVVVRVVVVVV.",
+  ".VVVVVVRVVVVVV.",
+  ".RRRRRRRRRRRRR.",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..VVVVVRVVVVV..",
+  "..............."
+ ],
+ "roteiro": "Que tal um presentinho de crochê pra decorar o Natal? Esse gráfico tem 15 pontos por 15 carreiras e só 3 cores. Fica perfeito em almofada, tapete ou chaveiro. Salva pra fazer depois e me conta qual cor você vai usar!",
+ "audio": "narracao/presente.mp3",
+ "duracaoAudio": 13.719
+}

@@ -1,0 +1,68 @@
+{
+ "id": "confete",
+ "titulo": "Confete de Crochê",
+ "capa": "Confete",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".BY...GRP......TTG",
+  "YTR..B...........Y",
+  ".......BB..OOG....",
+  "...R..P.O...YP....",
+  "..GR.Y..G..P.OP..B",
+  "....P..OO.B....B.B",
+  "..RP.G...O..T.....",
+  "......RP..O.R.YGY.",
+  "..G.R....O.G..YGYY",
+  ".T..P....G...R.T.O",
+  "....BR...P...PYR.R",
+  "...R....OB..B..P..",
+  "Y.B...T.T.T..YR.B.",
+  ".O..TO.RY.O...O...",
+  ".YB....Y.......Y..",
+  ".O.....Y.TGT.T.R..",
+  "R.O...RBBP..P.PR.T",
+  ".....O...B..OYO..."
+ ],
+ "roteiro": "Confete em crochê, pra quem ama uma festa! Pontinhos coloridos espalhados em 18 pontos de largura e 18 carreiras. Divertido e cheio de cor. Salva esse vídeo e marca a amiga mais animada!",
+ "audio": "narracao/confete.mp3",
+ "duracaoAudio": 15.34
+}

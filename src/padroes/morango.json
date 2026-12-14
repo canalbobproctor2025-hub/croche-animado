@@ -1,0 +1,53 @@
+{
+ "id": "morango",
+ "titulo": "Morango de Crochê",
+ "capa": "Morango",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....G...G.....",
+  "....GGGGGGG....",
+  "...GGGGGGGGG...",
+  "..KVVGGGGGVVK..",
+  ".KVVYVVVVYVVVK.",
+  ".KVVVVVYVVVYVK.",
+  ".KVYVVVVVVVVVK.",
+  "..KVVVYVVVYVK..",
+  "..KVVVVVVVVVK..",
+  "...KVVYVVVVK...",
+  "....KVVVYVK....",
+  ".....KVVVK.....",
+  "......KKK......",
+  "..............."
+ ],
+ "roteiro": "Esse morango de crochê é lindo demais pra comer! São 15 pontos de largura e 15 carreiras. Os pontinhos amarelos são as sementes, então capricha nelas. Segue a agulha e salva esse vídeo pra não perder!",
+ "audio": "narracao/morango.mp3",
+ "duracaoAudio": 14.22
+}

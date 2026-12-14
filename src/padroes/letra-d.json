@@ -1,0 +1,48 @@
+{
+ "id": "letra-d",
+ "titulo": "Letra D de Crochê",
+ "capa": "Letra D",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YYYYYYYYYYYYYY",
+  "Y............Y",
+  "Y.PPPPPPPP...Y",
+  "Y.PPPPPPPP...Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PP......PP.Y",
+  "Y.PPPPPPPP...Y",
+  "Y.PPPPPPPP...Y",
+  "Y............Y",
+  "YYYYYYYYYYYYYY"
+ ],
+ "roteiro": "Letra D de crochê, pra Daniela, Davi e Duda! O gráfico tem 14 pontos de largura e 18 carreiras. Salva e marca quem tem nome com D!",
+ "audio": "narracao/letra-d.mp3",
+ "duracaoAudio": 9.035
+}

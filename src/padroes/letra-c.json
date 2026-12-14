@@ -1,0 +1,48 @@
+{
+ "id": "letra-c",
+ "titulo": "Letra C de Crochê",
+ "capa": "Letra C",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  }
+ },
+ "linhas": [
+  "OOOOOOOOOOOOOO",
+  "O............O",
+  "O...TTTTTTTT.O",
+  "O...TTTTTTTT.O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O.TT.........O",
+  "O...TTTTTTTT.O",
+  "O...TTTTTTTT.O",
+  "O............O",
+  "OOOOOOOOOOOOOO"
+ ],
+ "roteiro": "Letra C em crochê, pra Carla, Camila e Clara! São 14 pontos por 18 carreiras, fácil de fazer. Salva esse vídeo e manda pra alguém com C!",
+ "audio": "narracao/letra-c.mp3",
+ "duracaoAudio": 8.679
+}

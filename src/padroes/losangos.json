@@ -1,0 +1,47 @@
+{
+ "id": "losangos",
+ "titulo": "Losangos de Crochê",
+ "capa": "Losangos",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  ".................",
+  "....R.......R....",
+  "...RRR.....RRR...",
+  "..RRORR...RRORR..",
+  ".RROOORR.RROOORR.",
+  "..RRORR...RRORR..",
+  "...RRR.....RRR...",
+  "....R.......R....",
+  ".................",
+  "....R.......R....",
+  "...RRR.....RRR...",
+  "..RRORR...RRORR..",
+  ".RROOORR.RROOORR.",
+  "..RRORR...RRORR..",
+  "...RRR.....RRR...",
+  "....R.......R....",
+  "................."
+ ],
+ "roteiro": "Losangos em rosa e laranja pra deixar qualquer peça mais moderna! O gráfico tem 17 pontos por 17 carreiras e se repete fácil. Acompanha a agulha e salva esse vídeo pra fazer depois!",
+ "audio": "narracao/losangos.mp3",
+ "duracaoAudio": 12.509
+}

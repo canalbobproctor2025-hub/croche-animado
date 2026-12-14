@@ -1,0 +1,48 @@
+{
+ "id": "letra-a",
+ "titulo": "Letra A de Crochê",
+ "capa": "Letra A",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YYYYYYYYYYYYYY",
+  "Y............Y",
+  "Y...RRRRRR...Y",
+  "Y...RRRRRR...Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RRRRRRRRRR.Y",
+  "Y.RRRRRRRRRR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y.RR......RR.Y",
+  "Y............Y",
+  "YYYYYYYYYYYYYY"
+ ],
+ "roteiro": "Letra A de crochê pra quem tem nome começando com A! Ana, Amanda, Alice, cadê vocês? São 14 pontos por 18 carreiras. Salva e manda pra uma A que você ama!",
+ "audio": "narracao/letra-a.mp3",
+ "duracaoAudio": 11.37
+}

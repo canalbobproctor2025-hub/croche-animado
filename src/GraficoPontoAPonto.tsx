@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import {
   AbsoluteFill,
   Audio,
+  Sequence,
   staticFile,
   Easing,
   interpolate,
@@ -20,6 +21,11 @@ export const INTRO = 45; // 1,5 s
 export const PREENCHER = 450; // 15 s
 export const FINAL = 120; // 4 s
 export const DURACAO = INTRO + PREENCHER + FINAL;
+export const INICIO_VOZ = 12; // a narração começa em 0,4 s
+
+// Duração do reel: no mínimo 20,5 s; se a narração for longa, cresce para caber inteira + o final.
+export const duracaoDe = (p: Padrao) =>
+  p.duracaoAudio ? Math.max(DURACAO, INICIO_VOZ + Math.ceil(p.duracaoAudio * 30) + 75) : DURACAO;
 
 type Celula = {x: number; y: number; ch: string; carreira: number; ponto: number};
 
@@ -111,7 +117,8 @@ const Confete: React.FC<{inicio: number}> = ({inicio}) => {
 
 export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, durationInFrames} = useVideoConfig();
+  const PREENCHER = durationInFrames - INTRO - FINAL;
   const H = p.linhas.length;
   const W = p.linhas[0].length;
   const ordem = useMemo(() => ordemDosPontos(p.linhas), [p.linhas]);
@@ -159,10 +166,16 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
   return (
     <AbsoluteFill style={{fontFamily}}>
       <Fundo cores={p.fundo} />
+      {p.audio && (
+        <Sequence from={INICIO_VOZ}>
+          <Audio src={staticFile(p.audio)} volume={1} />
+        </Sequence>
+      )}
       <Audio
         src={staticFile('musica.wav')}
+        loop
         volume={(f) =>
-          interpolate(f, [0, 10, DURACAO - 30, DURACAO], [0, 0.8, 0.8, 0], {
+          interpolate(f, [0, 10, durationInFrames - 30, durationInFrames], [0, 1, 1, 0].map((v) => v * (p.audio ? 0.22 : 0.8)), {
             extrapolateLeft: 'clamp',
             extrapolateRight: 'clamp',
           })
@@ -181,15 +194,16 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
       >
         <div
           style={{
-            fontSize: 92,
+            fontSize: Math.min(92, Math.floor(1500 / (p.capa ?? p.titulo).length)),
             fontWeight: 700,
             color: 'white',
             lineHeight: 1.05,
+            whiteSpace: 'nowrap',
             textShadow: '0 6px 0 rgba(0,0,0,0.25), 0 12px 30px rgba(0,0,0,0.25)',
             WebkitTextStroke: '3px rgba(0,0,0,0.15)',
           }}
         >
-          {p.titulo}
+          {p.capa ?? p.titulo}
         </div>
         <div
           style={{

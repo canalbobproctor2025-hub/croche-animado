@@ -1,0 +1,56 @@
+{
+ "id": "borboleta",
+ "titulo": "Borboleta de Crochê",
+ "capa": "Borboleta",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..K.........K..",
+  "...K.......K...",
+  ".RRR.K...K.RRR.",
+  ".RNNR.KKK.RNNR.",
+  ".RNYNR.K.RNYNR.",
+  ".RNNNRRKRRNNNR.",
+  "..RNNNRKRNNNR..",
+  "...RRRRKRRRR...",
+  "...PPPRKRPPP...",
+  "..PNNPRKRPNNP..",
+  "..PNNP.K.PNNP..",
+  "...PP..K..PP...",
+  "..............."
+ ],
+ "roteiro": "Essa borboleta de crochê é uma explosão de cor! O gráfico tem 15 pontos por 14 carreiras, com asas rosa e roxas. Faz ponto a ponto, acompanhando a agulha. Salva esse vídeo pra não perder!",
+ "audio": "narracao/borboleta.mp3",
+ "duracaoAudio": 10.405
+}

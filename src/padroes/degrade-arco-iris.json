@@ -1,0 +1,76 @@
+{
+ "id": "degrade-arco-iris",
+ "titulo": "Degradê Arco-íris de Crochê",
+ "capa": "Degradê",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "VVVVOOOOYYYYLLLLGG",
+  "VVVOOOOYYYYLLLLGGG",
+  "VVOOOOYYYYLLLLGGGG",
+  "VOOOOYYYYLLLLGGGGT",
+  "OOOOYYYYLLLLGGGGTT",
+  "OOOYYYYLLLLGGGGTTT",
+  "OOYYYYLLLLGGGGTTTT",
+  "OYYYYLLLLGGGGTTTTC",
+  "YYYYLLLLGGGGTTTTCC",
+  "YYYLLLLGGGGTTTTCCC",
+  "YYLLLLGGGGTTTTCCCC",
+  "YLLLLGGGGTTTTCCCCB",
+  "LLLLGGGGTTTTCCCCBB",
+  "LLLGGGGTTTTCCCCBBB",
+  "LLGGGGTTTTCCCCBBBB",
+  "LGGGGTTTTCCCCBBBBP",
+  "GGGGTTTTCCCCBBBBPP",
+  "GGGTTTTCCCCBBBBPPP"
+ ],
+ "roteiro": "Um degradê na diagonal com todas as cores do arco-íris! São 18 pontos por 18 carreiras e 10 cores. Fica perfeito em tapete. Salva pra fazer depois e me conta se você teria coragem!",
+ "audio": "narracao/degrade-arco-iris.mp3",
+ "duracaoAudio": 11.952
+}

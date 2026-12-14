@@ -1,0 +1,63 @@
+{
+ "id": "sorvete",
+ "titulo": "Sorvete de Crochê",
+ "capa": "Sorvete",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....KKKKK.....",
+  "...KKNNNNNKK...",
+  "..KNNWNNNNNNK..",
+  "..KNWNNNRNNNK..",
+  ".KNNNNNNNNNNNK.",
+  ".KRNNNRNNNNRNK.",
+  "..KKKKKKKKKKK..",
+  "...KOOYOOYOK...",
+  "...KOYOOYOOK...",
+  "....KOOYOOK....",
+  "....KOYOOYK....",
+  ".....KOOYK.....",
+  ".....KYOOK.....",
+  "......KOK......",
+  ".......K.......",
+  "..............."
+ ],
+ "roteiro": "Um sorvete de morango que nunca derrete! Esse gráfico de crochê tem 15 pontos por 17 carreiras e cores bem docinhas. Comece pela casquinha, lá embaixo, e vai subindo. Salva pra fazer no fim de semana!",
+ "audio": "narracao/sorvete.mp3",
+ "duracaoAudio": 13.253
+}

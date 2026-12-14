@@ -1,0 +1,50 @@
+{
+ "id": "melancia",
+ "titulo": "Fatia de Melancia de Crochê",
+ "capa": "Melancia",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".................",
+  ".VVVVVVVVVVVVVVV.",
+  "..VVVKVVVVVKVVV..",
+  "..VVVVVVKVVVVVV..",
+  "...VVKVVVVVKVV...",
+  "...VVVVVVVVVVV...",
+  "....VVVVKVVVV....",
+  ".....VVVVVVV.....",
+  ".....WWWWWWW.....",
+  "......GGGGG......",
+  ".......GGG.......",
+  "................."
+ ],
+ "roteiro": "Bateu calor? Essa fatia de melancia de crochê é puro verão! O gráfico tem 17 pontos de largura por 12 carreiras, com sementinhas e tudo. Começa pela casca verde, lá embaixo. Salva pra fazer depois!",
+ "audio": "narracao/melancia.mp3",
+ "duracaoAudio": 12.347
+}

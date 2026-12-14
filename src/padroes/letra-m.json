@@ -1,0 +1,48 @@
+{
+ "id": "letra-m",
+ "titulo": "Letra M de Crochê",
+ "capa": "Letra M",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "CCCCCCCCCCCCCC",
+  "C............C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C.RRRR..RRRR.C",
+  "C.RRRR..RRRR.C",
+  "C.RR..RR..RR.C",
+  "C.RR..RR..RR.C",
+  "C.RR..RR..RR.C",
+  "C.RR..RR..RR.C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C.RR......RR.C",
+  "C............C",
+  "CCCCCCCCCCCCCC"
+ ],
+ "roteiro": "Letra M em crochê, pra Maria, Mariana e Miguel! São 14 pontos por 18 carreiras, com moldura azul. Salva e manda pra uma M especial!",
+ "audio": "narracao/letra-m.mp3",
+ "duracaoAudio": 7.733
+}

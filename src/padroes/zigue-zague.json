@@ -1,0 +1,56 @@
+{
+ "id": "zigue-zague",
+ "titulo": "Zigue-zague de Crochê",
+ "capa": "Zigue-zague",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "TYYYRRRRRYYYTYYYRRRRRYYY",
+  "TTYYYRRRYYYTTTYYYRRRYYYT",
+  "TTTYYYRYYYTTTTTYYYRYYYTT",
+  "PTTTYYYYYTTTPTTTYYYYYTTT",
+  "PPTTTYYYTTTPPPTTTYYYTTTP",
+  "PPPTTTYTTTPPPPPTTTYTTTPP",
+  "RPPPTTTTTPPPRPPPTTTTTPPP",
+  "RRPPPTTTPPPRRRPPPTTTPPPR",
+  "RRRPPPTPPPRRRRRPPPTPPPRR",
+  "YRRRPPPPPRRRYRRRPPPPPRRR",
+  "YYRRRPPPRRRYYYRRRPPPRRRY",
+  "YYYRRRPRRRYYYYYRRRPRRRYY",
+  "TYYYRRRRRYYYTYYYRRRRRYYY",
+  "TTYYYRRRYYYTTTYYYRRRYYYT",
+  "TTTYYYRYYYTTTTTYYYRYYYTT",
+  "PTTTYYYYYTTTPTTTYYYYYTTT",
+  "PPTTTYYYTTTPPPTTTYYYTTTP",
+  "PPPTTTYTTTPPPPPTTTYTTTPP"
+ ],
+ "roteiro": "O zigue-zague é um clássico do crochê e esse aqui é bem colorido! São 24 pontos de largura e 18 carreiras, com 5 cores. Fica incrível em manta. Salva pra fazer depois!",
+ "audio": "narracao/zigue-zague.mp3",
+ "duracaoAudio": 9.867
+}

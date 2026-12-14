@@ -1,0 +1,50 @@
+{
+ "id": "peixinho",
+ "titulo": "Peixinho de Crochê",
+ "capa": "Peixinho",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "..................",
+  "......KKKK........",
+  "....KKOOOOKK..KK..",
+  "...KOOOOYOOOK.KOK.",
+  "..KOWKOOOYOOOKOOK.",
+  ".KOOKKOOOOYOOOOOK.",
+  ".KOOOOOOOOYOOOOOK.",
+  "..KOOOOOOYOOOKOOK.",
+  "...KOOOOOYOOK.KOK.",
+  "....KKOOOOKK..KK..",
+  "......KKKK........",
+  ".................."
+ ],
+ "roteiro": "Um peixinho laranja nadando no seu crochê! Esse gráfico tem 18 pontos de largura por 12 carreiras, fácil de fazer. Comece embaixo e vai seguindo a agulha. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/peixinho.mp3",
+ "duracaoAudio": 11.379
+}

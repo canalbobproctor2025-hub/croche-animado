@@ -1,0 +1,51 @@
+{
+ "id": "diamante",
+ "titulo": "Diamante de Crochê",
+ "capa": "Diamante",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "....KKKKKKK....",
+  "...KCWCCCWCK...",
+  "..KCWCCCCCWCK..",
+  ".KKKKKKKKKKKKK.",
+  ".KCCBCCWCCBCCK.",
+  "..KCCBCCCBCCK..",
+  "...KCCBCBCCK...",
+  "....KCCBCCK....",
+  ".....KCCCK.....",
+  "......KCK......",
+  ".......K.......",
+  "..............."
+ ],
+ "roteiro": "Um diamante de crochê pra quem é preciosa! O gráfico tem 15 pontos por 13 carreiras, em tons de azul. Comece pela pontinha de baixo e vai abrindo. Salva esse vídeo e marca uma amiga diamante!",
+ "audio": "narracao/diamante.mp3",
+ "duracaoAudio": 12.755
+}

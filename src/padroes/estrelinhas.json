@@ -1,0 +1,55 @@
+{
+ "id": "estrelinhas",
+ "titulo": "Estrelinhas de Crochê",
+ "capa": "Estrelinhas",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "..Y.....R.....C..",
+  ".YYY...RRR...CCC.",
+  "YYYYY.RRRRR.CCCCC",
+  ".YYY...RRR...CCC.",
+  ".Y.Y...R.R...C.C.",
+  ".................",
+  "..R.....C.....P..",
+  ".RRR...CCC...PPP.",
+  "RRRRR.CCCCC.PPPPP",
+  ".RRR...CCC...PPP.",
+  ".R.R...C.C...P.P.",
+  ".................",
+  "..C.....P.....Y..",
+  ".CCC...PPP...YYY.",
+  "CCCCC.PPPPP.YYYYY",
+  ".CCC...PPP...YYY.",
+  ".C.C...P.P...Y.Y."
+ ],
+ "roteiro": "Estrelinhas coloridas pra uma manta de sonhos! O gráfico tem 17 pontos por 17 carreiras e 5 cores. Acompanha a agulha e repete o padrão. Salva pra fazer depois!",
+ "audio": "narracao/estrelinhas.mp3",
+ "duracaoAudio": 11.617
+}

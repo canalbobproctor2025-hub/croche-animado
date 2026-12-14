@@ -1,0 +1,58 @@
+{
+ "id": "cereja",
+ "titulo": "Cerejas de Crochê",
+ "capa": "Cerejas",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".................",
+  "..........GG.....",
+  ".........GGGG....",
+  "........M........",
+  ".......M.M.......",
+  "......M...M......",
+  ".....M.....M.....",
+  "....M.......M....",
+  "...KMK.....KMK...",
+  "..KVVVK...KVVVK..",
+  ".KVWVVVK.KVWVVVK.",
+  ".KVVVVVK.KVVVVVK.",
+  ".KVVVVVK.KVVVVVK.",
+  "..KVVVK...KVVVK..",
+  "...KKK.....KKK...",
+  "................."
+ ],
+ "roteiro": "Duas cerejinhas de crochê, perfeitas pra aplicar em bolsa, camiseta ou tapete! São 17 pontos de largura e 16 carreiras. Vai com calma no cabinho marrom. Salva esse vídeo e manda pra amiga do crochê!",
+ "audio": "narracao/cereja.mp3",
+ "duracaoAudio": 12.11
+}

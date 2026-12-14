@@ -1,0 +1,48 @@
+{
+ "id": "coroa",
+ "titulo": "Coroa de Crochê",
+ "capa": "Coroa",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".Y.....Y.....Y.",
+  ".YY...YYY...YY.",
+  ".YYY.YYYYY.YYY.",
+  ".YYYYYYYYYYYYY.",
+  ".YYYYYYYYYYYYY.",
+  ".YYRYYYBYYYRYY.",
+  ".YYYYYYYYYYYYY.",
+  ".OOOOOOOOOOOOO.",
+  "..............."
+ ],
+ "roteiro": "Uma coroa de crochê pra rainha da casa! São 15 pontos de largura e só 10 carreiras, rapidinho de fazer. Use amarelo bem vivo e pedrinhas coloridas. Salva pra fazer depois!",
+ "audio": "narracao/coroa.mp3",
+ "duracaoAudio": 10.595
+}

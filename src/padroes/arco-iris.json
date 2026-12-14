@@ -1,0 +1,63 @@
+{
+ "id": "arco-iris",
+ "titulo": "Arco-íris de Crochê",
+ "capa": "Arco-íris",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".................",
+  ".....VVVVVVV.....",
+  "...VVOOOOOOOVV...",
+  "..VOOYYYYYYYOOV..",
+  "..VOYYGGGGGYYOV..",
+  ".VOYGGBBBBBGGYOV.",
+  ".VOYGBBPPPBBGYOV.",
+  ".VOYGBP...PBGYOV.",
+  ".VOYGBP...PBGYOV.",
+  ".WWWWW.....WWWWW.",
+  ".WWWWWW...WWWWWW.",
+  "..WWWW.....WWWW..",
+  "................."
+ ],
+ "roteiro": "Um arco-íris de crochê com nuvenzinhas, cheio de cor! São 17 pontos de largura por 13 carreiras, com 8 cores. Segue a ordem das cores e não tem erro. Salva pra fazer depois e marca quem ama colorido!",
+ "audio": "narracao/arco-iris.mp3",
+ "duracaoAudio": 12.444
+}

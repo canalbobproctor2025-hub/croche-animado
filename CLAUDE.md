@@ -8,6 +8,16 @@
 - Música: trilha própria gerada por `scripts/gerar_musica.py` → `public/musica.wav` (livre de direitos). Narração (se usar): Dark Planner (cota de 50/dia compartilhada com outros canais).
 - Segredos (token do Instagram, chave do app) ficam em `.env`, nunca no código nem publicados.
 
+## Lote narrado (1 áudio do Dark Planner por lote)
+- Voz Dark Planner: `b329c6e6-db17-4fdb-b31b-d219babfa3df` "Raquel - Expressive and Energetic" (pt-BR).
+- `python scripts/desenhos.py` → gera os JSON (com roteiro), `src/padroes/ordem.json` (ordem de postagem) e `out/previa.png`.
+- Junta os roteiros com `[pause2]` entre eles em `narracao/lote-<data>.txt` (+ `.ordem.json`) e gera UM áudio:
+  `python darkplanner.py gerar narracao/lote-<data>.txt narracao/lote-<data>.mp3 <voz> --srt` (gasta 1 da cota).
+- `python scripts/cortar_narracao.py narracao/lote-<data>.mp3` → corta nas pausas longas (tem que dar exatamente
+  roteiros-1), confere o texto de cada trecho com a legenda e grava `public/narracao/<id>.mp3` + duração no JSON.
+- `node scripts/gerar_fila.mjs <lote>` renderiza na ordem de `ordem.json`. O reel dura no mínimo 20,5 s e cresce com a narração.
+- Lote 1 (2026-12-14): 50 desenhos (24 ícones, 14 padrões, 12 letras), Natal primeiro.
+
 ## Como produzir
 - Novo desenho: criar `src/padroes/<id>.json` (campos: id, titulo, capa, subtitulo, fundo, cores, linhas; legenda opcional) e importar em `src/padroes/index.ts`.
 - Fila: `node scripts/gerar_fila.mjs <lote> [ids...]` → `postagem/fila/<lote>/NN-id.mp4/.png/.txt` (vídeo, capa, legenda).

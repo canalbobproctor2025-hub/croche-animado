@@ -1,0 +1,59 @@
+{
+ "id": "arvore-natal",
+ "titulo": "Árvore de Natal de Crochê",
+ "capa": "Árvore de Natal",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......Y.......",
+  "......YYY......",
+  ".......G.......",
+  "......GGG......",
+  ".....GGRGG.....",
+  "....GGGGGGG....",
+  ".....GGGGY.....",
+  "....GGBGGGG....",
+  "...GGGGGGGRG...",
+  "....GGGGGGG....",
+  "...GYGGGGBGG...",
+  "..GGGGGRGGGGG..",
+  ".GGGGGGGGGGGGG.",
+  "......MMM......",
+  "......MMM......",
+  "..............."
+ ],
+ "roteiro": "O Natal tá chegando e essa árvore de crochê vai deixar sua casa toda enfeitada! São 15 pontos de largura por 17 carreiras, com 6 cores. Comece pela carreira de baixo e acompanhe a agulha. Salva pra fazer antes do Natal!",
+ "audio": "narracao/arvore-natal.mp3",
+ "duracaoAudio": 15.868
+}

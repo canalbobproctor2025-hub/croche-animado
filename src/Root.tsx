@@ -1,6 +1,6 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
-import {DURACAO, GraficoPontoAPonto} from './GraficoPontoAPonto';
+import {DURACAO, GraficoPontoAPonto, duracaoDe} from './GraficoPontoAPonto';
 import {FotoPerfil} from './FotoPerfil';
 import {Capa} from './Capa';
 import {PADROES} from './padroes';
@@ -17,6 +17,7 @@ export const RemotionRoot: React.FC = () => (
         width={1080}
         height={1920}
         defaultProps={p}
+        calculateMetadata={({props}) => ({durationInFrames: duracaoDe(props)})}
       />
     ))}
     {PADROES.map((p) => (

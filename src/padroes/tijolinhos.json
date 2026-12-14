@@ -1,0 +1,47 @@
+{
+ "id": "tijolinhos",
+ "titulo": "Tijolinhos de Crochê",
+ "capa": "Tijolinhos",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  }
+ },
+ "linhas": [
+  "OOOOO.VVVVV.OOOOO",
+  "OOOOO.VVVVV.OOOOO",
+  ".................",
+  "VV.OOOOO.VVVVV.OO",
+  "VV.OOOOO.VVVVV.OO",
+  ".................",
+  "OOOOO.VVVVV.OOOOO",
+  "OOOOO.VVVVV.OOOOO",
+  ".................",
+  "VV.OOOOO.VVVVV.OO",
+  "VV.OOOOO.VVVVV.OO",
+  ".................",
+  "OOOOO.VVVVV.OOOOO",
+  "OOOOO.VVVVV.OOOOO",
+  ".................",
+  "VV.OOOOO.VVVVV.OO",
+  "VV.OOOOO.VVVVV.OO"
+ ],
+ "roteiro": "Tijolinhos em laranja e vermelho, um padrão super charmoso! O gráfico tem 17 pontos de largura e 17 carreiras. Ótimo pra treinar troca de cor. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/tijolinhos.mp3",
+ "duracaoAudio": 12.488
+}

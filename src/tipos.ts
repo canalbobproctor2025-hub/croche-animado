@@ -12,6 +12,10 @@ export type Padrao = {
   fundo: string[];
   // cada caractere das linhas aponta para uma cor
   cores: Record<string, Cor>;
+  // narração (arquivo em public/) e sua duração em segundos
+  audio?: string;
+  duracaoAudio?: number;
+  roteiro?: string;
   // linhas do gráfico, de cima para baixo (a carreira 1 é a última linha)
   linhas: string[];
 };

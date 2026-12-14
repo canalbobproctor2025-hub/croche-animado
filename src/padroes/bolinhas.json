@@ -1,0 +1,44 @@
+{
+ "id": "bolinhas",
+ "titulo": "Bolinhas de Crochê",
+ "capa": "Bolinhas",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "..................",
+  "..RR....RR....RR..",
+  ".RRRR..RRRR..RRRR.",
+  ".RRRR..RRRR..RRRR.",
+  "..RR....RR....RR..",
+  "..................",
+  "..................",
+  "R....RR....RR....R",
+  "RR..RRRR..RRRR..RR",
+  "RR..RRRR..RRRR..RR",
+  "R....RR....RR....R",
+  "..................",
+  "..................",
+  "..RR....RR....RR..",
+  ".RRRR..RRRR..RRRR.",
+  ".RRRR..RRRR..RRRR.",
+  "..RR....RR....RR..",
+  ".................."
+ ],
+ "roteiro": "Bolinhas rosa num fundo azulzinho, fofura total! O gráfico tem 18 pontos de largura e 18 carreiras. Perfeito pra bolsa e capa de almofada. Salva esse vídeo e manda pra amiga do crochê!",
+ "audio": "narracao/bolinhas.mp3",
+ "duracaoAudio": 10.695
+}

@@ -1,0 +1,56 @@
+{
+ "id": "ondas",
+ "titulo": "Ondas do Mar de Crochê",
+ "capa": "Ondas",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "BBBBBWWWWBBBBBWWWWBB",
+  "BBBBBBWWWBBBBBBWWBBB",
+  "BCCCBBBBBBCCCBBBBBBC",
+  "CCCCCBBBBCCCCCBBBBCC",
+  "CCCCCCBBBCCCCCCBBCCC",
+  "CTTTCCCCCCTTTCCCCCCT",
+  "TTTTTCCCCTTTTTCCCCTT",
+  "TTTTTTCCCTTTTTTCCTTT",
+  "TWWWTTTTTTWWWTTTTTTW",
+  "WWWWWTTTTWWWWWTTTTWW",
+  "WWWWWWTTTWWWWWWTTWWW",
+  "WBBBWWWWWWBBBWWWWWWB",
+  "BBBBBWWWWBBBBBWWWWBB",
+  "BBBBBBWWWBBBBBBWWBBB",
+  "BCCCBBBBBBCCCBBBBBBC",
+  "CCCCCBBBBCCCCCBBBBCC",
+  "CCCCCCBBBCCCCCCBBCCC",
+  "CTTTCCCCCCTTTCCCCCCT"
+ ],
+ "roteiro": "Ondas do mar em crochê, em tons de azul e turquesa! O gráfico tem 20 pontos de largura e 18 carreiras. Dá uma sensação de praia em qualquer peça. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/ondas.mp3",
+ "duracaoAudio": 12.771
+}

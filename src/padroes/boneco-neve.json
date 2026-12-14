@@ -1,0 +1,59 @@
+{
+ "id": "boneco-neve",
+ "titulo": "Boneco de Neve de Crochê",
+ "capa": "Boneco de Neve",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....KKKKK.....",
+  ".....KKKKK.....",
+  "....KKKKKKK....",
+  "....XWWWWWX....",
+  "...XWWKWKWWX...",
+  "...XWWWOOWWX...",
+  "...XWKWWWKWX...",
+  "....XWKKKWX....",
+  "...VVVVVVVVV...",
+  "..XWWWWVVWWWX..",
+  ".XWWWWWKVWWWWX.",
+  ".XWWWWWWWWWWWX.",
+  ".XWWWWWKWWWWWX.",
+  "..XWWWWWWWWWX..",
+  "...XXXXXXXXX...",
+  "..............."
+ ],
+ "roteiro": "Olha que fofura esse boneco de neve de crochê, com cachecol vermelho e tudo! O gráfico tem 15 pontos de largura e 17 carreiras. Vai ponto a ponto, sem pressa, que fica lindo. Salva esse vídeo e manda pra quem ama Natal!",
+ "audio": "narracao/boneco-neve.mp3",
+ "duracaoAudio": 13.958
+}

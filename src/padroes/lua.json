@@ -1,0 +1,42 @@
+{
+ "id": "lua",
+ "titulo": "Lua e Estrelas de Crochê",
+ "capa": "Lua",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "................",
+  "......YYYY......",
+  "....YYYYY.......",
+  "...YYYYY.....Y..",
+  "..YYYYY.....YYY.",
+  "..YYYY.......Y..",
+  ".YYYYY..........",
+  ".YYYYY.....Y....",
+  ".YYYYY..........",
+  ".YYYYYY.........",
+  "..YYYYYY.....Y..",
+  "..YYYYYYYY..YYY.",
+  "...YYYYYYYYYYY..",
+  "....YYYYYYYY....",
+  "......YYYY......",
+  "................"
+ ],
+ "roteiro": "Lua e estrelinhas de crochê, perfeitas pra manta de bebê! O gráfico tem 16 pontos de largura e 16 carreiras. Comece pela carreira de baixo e siga a agulha. Salva esse vídeo pra fazer na hora de dormir!",
+ "audio": "narracao/lua.mp3",
+ "duracaoAudio": 15.462
+}

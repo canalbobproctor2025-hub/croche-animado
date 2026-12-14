@@ -1,0 +1,45 @@
+{
+ "id": "bengala-doce",
+ "titulo": "Bengala Doce de Crochê",
+ "capa": "Bengala Doce",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde",
+   "hex": "#1FA463"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "..............",
+  "....WWVVWW....",
+  "...VVWWVVWWV..",
+  "..WW......VV..",
+  "..VV......WW..",
+  "..........VV..",
+  "..........WW..",
+  "..........VV..",
+  "..........WW..",
+  "..........VV..",
+  "..........WW..",
+  "..........VV..",
+  "..........WW..",
+  "..........VV..",
+  ".............."
+ ],
+ "roteiro": "A bengala doce é o docinho mais fofo do Natal, e em crochê fica ainda melhor! São 14 pontos de largura e 15 carreiras, alternando vermelho e branco. Segue a agulha carreira por carreira. Salva pra fazer depois!",
+ "audio": "narracao/bengala-doce.mp3",
+ "duracaoAudio": 15.564
+}

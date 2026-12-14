@@ -1,0 +1,49 @@
+{
+ "id": "pinguim",
+ "titulo": "Pinguim de Crochê",
+ "capa": "Pinguim",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....KKKKK.....",
+  "....KKKKKKK....",
+  "...KKWWKWWKK...",
+  "...KWKWWWKWK...",
+  "...KWWWOWWWK...",
+  "..KKWWOOOWWKK..",
+  ".KKKWWWWWWWKKK.",
+  ".KKWWWWWWWWWKK.",
+  "..KWWWWWWWWWK..",
+  "..KWWWWWWWWWK..",
+  "...KWWWWWWWK...",
+  "....KKKKKKK....",
+  "....OOO.OOO....",
+  "..............."
+ ],
+ "roteiro": "Esse pinguim de crochê é fofo demais! O gráfico tem 15 pontos por 15 carreiras e quase todo em preto e branco, bem fácil. Capricha nos pezinhos laranja. Salva pra fazer depois!",
+ "audio": "narracao/pinguim.mp3",
+ "duracaoAudio": 9.88
+}

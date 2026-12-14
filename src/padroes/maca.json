@@ -1,0 +1,57 @@
+{
+ "id": "maca",
+ "titulo": "Maçã de Crochê",
+ "capa": "Maçã",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......M.......",
+  ".......MGG.....",
+  "......MGGGG....",
+  "...KKKMKKKK....",
+  "..KVVVVVVVVK...",
+  ".KVVWVVVVVVVK..",
+  ".KVWVVVVVVVVK..",
+  ".KVVVVVVVVVVK..",
+  ".KVVVVVVVVVVK..",
+  "..KVVVVVVVVK...",
+  "..KVVVVVVVVK...",
+  "...KVVKKVVK....",
+  "....KK..KK.....",
+  "..............."
+ ],
+ "roteiro": "Uma maçã vermelhinha pra presentear a professora ou enfeitar a cozinha! O gráfico tem 15 pontos por 15 carreiras e só 6 cores. Começa por baixo e acompanha a agulha. Salva pra fazer depois!",
+ "audio": "narracao/maca.mp3",
+ "duracaoAudio": 14.148
+}

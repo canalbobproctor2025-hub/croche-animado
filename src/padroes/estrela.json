@@ -1,0 +1,45 @@
+{
+ "id": "estrela",
+ "titulo": "Estrela de Crochê",
+ "capa": "Estrela",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......K.......",
+  "......KYK......",
+  "......KYK......",
+  ".....KYYYK.....",
+  ".KKKKKYYYKKKKK.",
+  ".KYYYYYYYYYYYK.",
+  "..KYYYYYYYYYK..",
+  "...KYYYYYYYK...",
+  "...KYYYYYYYK...",
+  "..KYYYYKYYYYK..",
+  "..KYYKK.KKYYK..",
+  ".KYKK.....KKYK.",
+  ".KK.........KK.",
+  "..............."
+ ],
+ "roteiro": "Essa estrela de crochê brilha em qualquer lugar: na árvore, no quarto ou na bolsa! O gráfico tem 15 pontos de largura por 15 carreiras. Comece por baixo e siga cada ponto com calma. Salva esse vídeo pra não perder!",
+ "audio": "narracao/estrela.mp3",
+ "duracaoAudio": 13.784
+}

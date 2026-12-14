@@ -1,0 +1,48 @@
+{
+ "id": "letra-g",
+ "titulo": "Letra G de Crochê",
+ "capa": "Letra G",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YYYYYYYYYYYYYY",
+  "Y............Y",
+  "Y...GGGGGGGG.Y",
+  "Y...GGGGGGGG.Y",
+  "Y.GG.........Y",
+  "Y.GG.........Y",
+  "Y.GG.........Y",
+  "Y.GG.........Y",
+  "Y.GG....GGGG.Y",
+  "Y.GG....GGGG.Y",
+  "Y.GG......GG.Y",
+  "Y.GG......GG.Y",
+  "Y.GG......GG.Y",
+  "Y.GG......GG.Y",
+  "Y...GGGGGG...Y",
+  "Y...GGGGGG...Y",
+  "Y............Y",
+  "YYYYYYYYYYYYYY"
+ ],
+ "roteiro": "Letra G de crochê, pra Gabriela, Giovana e Gustavo! O gráfico tem 14 pontos de largura e 18 carreiras. Salva e marca alguém com G!",
+ "audio": "narracao/letra-g.mp3",
+ "duracaoAudio": 7.372
+}

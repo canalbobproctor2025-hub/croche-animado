@@ -1,0 +1,64 @@
+{
+ "id": "listras-arco-iris",
+ "titulo": "Listras Arco-íris de Crochê",
+ "capa": "Listras",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "VVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVV",
+  "OOOOOOOOOOOOOOOOOO",
+  "OOOOOOOOOOOOOOOOOO",
+  "OOOOOOOOOOOOOOOOOO",
+  "YYYYYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYYYYY",
+  "GGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGG",
+  "BBBBBBBBBBBBBBBBBB",
+  "BBBBBBBBBBBBBBBBBB",
+  "BBBBBBBBBBBBBBBBBB",
+  "PPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPP"
+ ],
+ "roteiro": "Listras arco-íris pra quem não tem medo de cor! O gráfico tem 18 pontos por 18 carreiras, trocando de cor a cada três carreiras. Ótimo pra manta e cachecol. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/listras-arco-iris.mp3",
+ "duracaoAudio": 12.796
+}

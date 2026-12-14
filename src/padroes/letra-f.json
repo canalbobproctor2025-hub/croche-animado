@@ -1,0 +1,48 @@
+{
+ "id": "letra-f",
+ "titulo": "Letra F de Crochê",
+ "capa": "Letra F",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "RRRRRRRRRRRRRR",
+  "R............R",
+  "R.OOOOOOOOOO.R",
+  "R.OOOOOOOOOO.R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OOOOOOOO...R",
+  "R.OOOOOOOO...R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R.OO.........R",
+  "R............R",
+  "RRRRRRRRRRRRRR"
+ ],
+ "roteiro": "Letra F em crochê, pra Fernanda, Fábio e Flávia! São 14 pontos por 18 carreiras, com moldura rosa. Salva esse vídeo e manda pra alguém com F!",
+ "audio": "narracao/letra-f.mp3",
+ "duracaoAudio": 9.572
+}

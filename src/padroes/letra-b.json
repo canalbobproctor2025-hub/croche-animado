@@ -1,0 +1,48 @@
+{
+ "id": "letra-b",
+ "titulo": "Letra B de Crochê",
+ "capa": "Letra B",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "RRRRRRRRRRRRRR",
+  "R............R",
+  "R.BBBBBBBB...R",
+  "R.BBBBBBBB...R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BBBBBBBB...R",
+  "R.BBBBBBBB...R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BB......BB.R",
+  "R.BBBBBBBB...R",
+  "R.BBBBBBBB...R",
+  "R............R",
+  "RRRRRRRRRRRRRR"
+ ],
+ "roteiro": "Letra B de crochê, pra Bia, Bruna e Bernardo! O gráfico tem 14 pontos de largura e 18 carreiras, com moldura rosa. Salva e marca alguém com B!",
+ "audio": "narracao/letra-b.mp3",
+ "duracaoAudio": 9.832
+}

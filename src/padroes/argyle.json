@@ -1,0 +1,50 @@
+{
+ "id": "argyle",
+ "titulo": "Losango Argyle de Crochê",
+ "capa": "Argyle",
+ "subtitulo": "Gráfico ponto a ponto 🧶",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  }
+ },
+ "linhas": [
+  "....................",
+  "....TT........PP....",
+  "...TTTT......PPPP...",
+  "..TTTTTT....PPPPPP..",
+  ".TTTTTTTT..PPPPPPPP.",
+  ".TTTTTTTT..PPPPPPPP.",
+  "..TTTTTT....PPPPPP..",
+  "...TTTT......PPPP...",
+  "....TT........PP....",
+  "....................",
+  "....................",
+  "....PP........TT....",
+  "...PPPP......TTTT...",
+  "..PPPPPP....TTTTTT..",
+  ".PPPPPPPP..TTTTTTTT.",
+  ".PPPPPPPP..TTTTTTTT.",
+  "..PPPPPP....TTTTTT..",
+  "...PPPP......TTTT...",
+  "....PP........TT....",
+  "...................."
+ ],
+ "roteiro": "O argyle é aquele losango clássico de suéter, agora em roxo e turquesa! São 20 pontos de largura e 20 carreiras. Elegante e fácil de repetir. Salva esse vídeo pra fazer depois!",
+ "audio": "narracao/argyle.mp3",
+ "duracaoAudio": 12.535
+}
