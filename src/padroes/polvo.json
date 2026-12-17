@@ -1,0 +1,110 @@
+{
+ "id": "polvo",
+ "titulo": "Polvo de Crochê",
+ "capa": "Polvo",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Polvinho fofo pra salvar já!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "....PPPPPPP....",
+  "...PPPPPPPPP...",
+  "..PPPPPPPPPPP..",
+  "..PPPPPPPPPPP..",
+  "..PWWPPPPPWWP..",
+  "..PWKPPPPPKWP..",
+  "..PPPPPPPPPPP..",
+  "..PNPPKKKPPNP..",
+  "..PPPPPPPPPPP..",
+  ".PPPPPPPPPPPPP.",
+  ".P.PP.PPP.PP.P.",
+  ".P.P..P.P..P.P.",
+  ".PP.PP.P.PP.PP.",
+  "..............."
+ ],
+ "roteiro": "Com oito braços, imagina quanto crochê ele faz por dia! Esse polvinho roxo tem 15 pontos por 15 carreiras. Começa pelos tentáculos, que são a parte mais chatinha, e depois é só alegria. Se você queria mais braços pra crochetar, comenta: eu!",
+ "legenda": "Polvinho fofo pra salvar já! 🧶✨\n\n👉 Se tivesse oito braços, quantas peças você faria ao mesmo tempo?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Roxo (117), Azul bebê (95), Branco (6), Roxo escuro (5), Rosa claro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/polvo.mp3",
+ "duracaoAudio": 15.757,
+ "falas": [
+  {
+   "t": "Com oito braços, imagina",
+   "a": 0.0,
+   "b": 1.31
+  },
+  {
+   "t": "quanto crochê ele faz por dia!",
+   "a": 1.31,
+   "b": 3.34
+  },
+  {
+   "t": "Esse polvinho roxo tem 15",
+   "a": 3.34,
+   "b": 4.75
+  },
+  {
+   "t": "pontos por 15 carreiras.",
+   "a": 4.75,
+   "b": 6.69
+  },
+  {
+   "t": "Começa pelos tentáculos,",
+   "a": 6.69,
+   "b": 8.16
+  },
+  {
+   "t": "que são a parte mais chatinha,",
+   "a": 8.16,
+   "b": 10.22
+  },
+  {
+   "t": "e depois é só alegria.",
+   "a": 10.22,
+   "b": 12.88
+  },
+  {
+   "t": "Se você queria mais braços pra",
+   "a": 12.88,
+   "b": 14.41
+  },
+  {
+   "t": "crochetar, comenta:",
+   "a": 14.41,
+   "b": 15.13
+  },
+  {
+   "t": "eu!",
+   "a": 15.13,
+   "b": 15.76
+  }
+ ]
+}

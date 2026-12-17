@@ -1,0 +1,111 @@
+{
+ "id": "galinha",
+ "titulo": "Galinha de Crochê",
+ "capa": "Galinha",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "A galinha que toda cozinha precisa!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  }
+ },
+ "linhas": [
+  ".............",
+  ".....VVV.....",
+  "....VVVVV....",
+  "....WWWWW....",
+  "...WWWWWWW...",
+  "...WKWWWKW...",
+  "...WWOOOWW...",
+  "...WWWVWWW...",
+  "..WWWWVWWWW..",
+  ".WWWWWWWWWWW.",
+  ".WXWWWWWWWXW.",
+  ".WXWWWWWWWXW.",
+  "..WWWWWWWWW..",
+  "...WWWWWWW...",
+  "....O...O....",
+  "...OO...OO...",
+  "............."
+ ],
+ "roteiro": "Cozinha de respeito tem que ter uma galinha de crochê! Essa tem 13 pontos por 17 carreiras, e quase tudo é branco, então rende rápido. Faz em descanso de panela, ou em pano de prato. Me conta: qual nome você daria pra ela?",
+ "legenda": "A galinha que toda cozinha precisa! 🧶✨\n\n👉 Que nome essa galinha merece?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 13 x 17 pontos\n🎨 Cores: Azul bebê (116), Branco (80), Vermelho (10), Laranja (9), Cinza (4), Roxo escuro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/galinha.mp3",
+ "duracaoAudio": 15.013,
+ "falas": [
+  {
+   "t": "Cozinha de respeito tem que",
+   "a": 0.0,
+   "b": 1.27
+  },
+  {
+   "t": "ter uma galinha de crochê!",
+   "a": 1.27,
+   "b": 3.06
+  },
+  {
+   "t": "Essa tem 13 pontos por 17",
+   "a": 3.06,
+   "b": 5.26
+  },
+  {
+   "t": "carreiras, e quase tudo é",
+   "a": 5.26,
+   "b": 6.67
+  },
+  {
+   "t": "branco, então rende rápido.",
+   "a": 6.67,
+   "b": 9.11
+  },
+  {
+   "t": "Faz em descanso de panela,",
+   "a": 9.11,
+   "b": 10.71
+  },
+  {
+   "t": "ou em pano de prato.",
+   "a": 10.71,
+   "b": 12.33
+  },
+  {
+   "t": "Me conta:",
+   "a": 12.33,
+   "b": 13.33
+  },
+  {
+   "t": "qual nome você daria pra ela?",
+   "a": 13.33,
+   "b": 15.01
+  }
+ ]
+}

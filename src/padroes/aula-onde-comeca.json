@@ -1,0 +1,104 @@
+{
+ "id": "aula-onde-comeca",
+ "titulo": "Onde começa? de Crochê",
+ "capa": "Onde começa?",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Onde começa o gráfico? Aula 2",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  }
+ },
+ "linhas": [
+  "...........",
+  ".....B.....",
+  "....BBB....",
+  "...BBBBB...",
+  "..BBBBBBB..",
+  ".BBBBBBBBB.",
+  "....BBB....",
+  "....BBB....",
+  "....BBB....",
+  "....BBB....",
+  "..........."
+ ],
+ "roteiro": "Todo mundo erra isso no começo: o gráfico não se lê de cima pra baixo. Você começa embaixo, no cantinho direito, e vai subindo. Olha a agulha: primeira carreira da direita pra esquerda. Salva essa aula pra não esquecer!",
+ "legenda": "Onde começa o gráfico? Aula 2\n\n👉 Você também já começou um gráfico por cima? 😅\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 11 x 11 pontos\n🎨 Cores: Amarelo bebê (84), Azul (37)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-onde-comeca.mp3",
+ "duracaoAudio": 14.196,
+ "falas": [
+  {
+   "t": "Todo mundo erra isso no",
+   "a": 0.0,
+   "b": 1.61
+  },
+  {
+   "t": "começo:",
+   "a": 1.61,
+   "b": 2.38
+  },
+  {
+   "t": "o gráfico não se lê de cima",
+   "a": 2.38,
+   "b": 3.5
+  },
+  {
+   "t": "pra baixo.",
+   "a": 3.5,
+   "b": 4.48
+  },
+  {
+   "t": "Você começa embaixo,",
+   "a": 4.48,
+   "b": 5.62
+  },
+  {
+   "t": "no cantinho direito,",
+   "a": 5.62,
+   "b": 6.69
+  },
+  {
+   "t": "e vai subindo.",
+   "a": 6.69,
+   "b": 7.86
+  },
+  {
+   "t": "Olha a agulha:",
+   "a": 7.86,
+   "b": 9.08
+  },
+  {
+   "t": "primeira carreira da direita",
+   "a": 9.08,
+   "b": 10.52
+  },
+  {
+   "t": "pra esquerda.",
+   "a": 10.52,
+   "b": 12.05
+  },
+  {
+   "t": "Salva essa aula pra não",
+   "a": 12.05,
+   "b": 13.91
+  },
+  {
+   "t": "esquecer!",
+   "a": 13.91,
+   "b": 14.2
+  }
+ ]
+}

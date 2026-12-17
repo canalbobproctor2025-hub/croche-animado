@@ -1,0 +1,106 @@
+{
+ "id": "raposa",
+ "titulo": "Raposa de Crochê",
+ "capa": "Raposa",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Raposinha que todo mundo vai pedir!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".O...........O.",
+  ".OO.........OO.",
+  ".OKO.OOOOO.OKO.",
+  ".OOOOOOOOOOOOO.",
+  ".OOOOOOOOOOOOO.",
+  ".OOOOOOOOOOOOO.",
+  ".OOKOOOOOOOKOO.",
+  ".WWKOOOOOOOKWW.",
+  ".WWWWOOOOOWWWW.",
+  "..WWWWOOOWWWW..",
+  "...WWWWOWWWW...",
+  "....WWWKWWW....",
+  ".....WWKWW.....",
+  "..............."
+ ],
+ "roteiro": "Essa raposinha é esperta: parece difícil, mas não é! São 15 pontos por 15 carreiras, com laranja, branco e só uns pontinhos escuros. Começa pelo focinho, e vai abrindo até as orelhas. Salva esse gráfico e me conta se você faria!",
+ "legenda": "Raposinha que todo mundo vai pedir! 🧶✨\n\n👉 Você encararia essa raposa?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Verde bebê (98), Laranja (81), Branco (38), Roxo escuro (8)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/raposa.mp3",
+ "duracaoAudio": 15.843,
+ "falas": [
+  {
+   "t": "Essa raposinha é esperta:",
+   "a": 0.07,
+   "b": 2.19
+  },
+  {
+   "t": "parece difícil, mas não é!",
+   "a": 2.19,
+   "b": 4.22
+  },
+  {
+   "t": "São 15 pontos por 15",
+   "a": 4.22,
+   "b": 5.88
+  },
+  {
+   "t": "carreiras, com laranja,",
+   "a": 5.88,
+   "b": 6.94
+  },
+  {
+   "t": "branco e só uns pontinhos",
+   "a": 6.94,
+   "b": 8.64
+  },
+  {
+   "t": "escuros.",
+   "a": 8.64,
+   "b": 9.22
+  },
+  {
+   "t": "Começa pelo focinho,",
+   "a": 9.22,
+   "b": 10.57
+  },
+  {
+   "t": "e vai abrindo até as orelhas.",
+   "a": 10.57,
+   "b": 13.08
+  },
+  {
+   "t": "Salva esse gráfico e me conta",
+   "a": 13.08,
+   "b": 14.55
+  },
+  {
+   "t": "se você faria!",
+   "a": 14.55,
+   "b": 15.84
+  }
+ ]
+}

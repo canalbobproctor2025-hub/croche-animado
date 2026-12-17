@@ -18,6 +18,13 @@
 - `node scripts/gerar_fila.mjs <lote>` renderiza na ordem de `ordem.json`. O reel dura no mínimo 20,5 s e cresce com a narração.
 - Lote 1 (2026-12-14): 50 desenhos (24 ícones, 14 padrões, 12 letras), Natal primeiro.
 
+## Lote 2 (2026-12-16): 50 reels em 5 formatos modelados nos virais
+- Pesquisa em `PESQUISA-VIRAIS.md`. Formatos (`formato` no JSON): aula, humor, adivinha, escolha, desenho.
+- `python scripts/desenhos_lote2.py` gera os JSON, `ordem.json` (só do lote) e o texto único em `narracao/`. Modelo para os próximos lotes.
+- Formatos novos: `gancho` na tela desde o 1º quadro, resultado pronto no começo, legenda sincronizada (`falas`, gravada pelo cortador),
+  duração = narração + ~3 s. No "adivinha" a capa e a legenda do post não entregam a resposta.
+- Não rodar `scripts/desenhos.py` de novo: ele sobrescreve os JSON do lote 1 e a `ordem.json`.
+
 ## Como produzir
 - Novo desenho: criar `src/padroes/<id>.json` (campos: id, titulo, capa, subtitulo, fundo, cores, linhas; legenda opcional) e importar em `src/padroes/index.ts`.
 - Fila: `node scripts/gerar_fila.mjs <lote> [ids...]` → `postagem/fila/<lote>/NN-id.mp4/.png/.txt` (vídeo, capa, legenda).

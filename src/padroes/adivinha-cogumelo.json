@@ -1,0 +1,120 @@
+{
+ "id": "adivinha-cogumelo",
+ "titulo": "Cogumelo de Crochê",
+ "capa": "Cogumelo",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Muita gente só descobre no final! 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....VVVVV.....",
+  "...VVVVVVVVV...",
+  "..VVWWVVVWWVV..",
+  "..VVWWVVVWWVV..",
+  ".VVVVVWWWVVVVV.",
+  ".VWVVVWWWVVVWV.",
+  ".VVVVVVVVVVVVV.",
+  "..VVVVVVVVVVV..",
+  "....SSSSSSS....",
+  "....SKSSSKS....",
+  "....SSSSSSS....",
+  "....SSSNSSS....",
+  "....SSSSSSS....",
+  ".....SSSSS.....",
+  "..............."
+ ],
+ "roteiro": "Presta atenção, que esse engana! Começa parecendo um rostinho, mas não é gente. Dica: nasce no chão da floresta e usa um chapéu vermelho de bolinhas. Já sabe o que é? Comenta antes do chapéu ficar pronto!",
+ "legenda": "Muita gente só descobre no final! 🤔\n\n👉 No começo, o que você achou que era?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Azul bebê (114), Vermelho (70), Pêssego (37), Branco (16), Roxo escuro (2), Rosa claro (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-cogumelo.mp3",
+ "duracaoAudio": 14.271,
+ "falas": [
+  {
+   "t": "Presta atenção, que esse",
+   "a": 0.0,
+   "b": 1.77
+  },
+  {
+   "t": "engana!",
+   "a": 1.77,
+   "b": 2.46
+  },
+  {
+   "t": "Começa parecendo um rostinho,",
+   "a": 2.46,
+   "b": 3.87
+  },
+  {
+   "t": "mas não é gente.",
+   "a": 3.87,
+   "b": 5.7
+  },
+  {
+   "t": "Dica:",
+   "a": 5.7,
+   "b": 6.15
+  },
+  {
+   "t": "nasce no chão da floresta e",
+   "a": 6.15,
+   "b": 7.91
+  },
+  {
+   "t": "usa um chapéu vermelho de",
+   "a": 7.91,
+   "b": 9.83
+  },
+  {
+   "t": "bolinhas.",
+   "a": 9.83,
+   "b": 10.5
+  },
+  {
+   "t": "Já sabe o que é?",
+   "a": 10.5,
+   "b": 11.96
+  },
+  {
+   "t": "Comenta antes do chapéu ficar",
+   "a": 11.96,
+   "b": 12.46
+  },
+  {
+   "t": "pronto!",
+   "a": 12.46,
+   "b": 14.27
+  }
+ ]
+}

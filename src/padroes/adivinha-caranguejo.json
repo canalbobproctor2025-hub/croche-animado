@@ -1,0 +1,105 @@
+{
+ "id": "adivinha-caranguejo",
+ "titulo": "Caranguejo de Crochê",
+ "capa": "Caranguejo",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Quem mora na praia? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".................",
+  ".VV.V.......V.VV.",
+  ".V..V.......V..V.",
+  ".VVVV.W...W.VVVV.",
+  "..VV..K...K..VV..",
+  "...V..V...V..V...",
+  "...VVVVVVVVVVV...",
+  "....VVVVVVVVV....",
+  "..VVVVVVVVVVVVV..",
+  ".V.VVVKVVVKVVV.V.",
+  "..VVVVVKKKVVVVV..",
+  ".V..VVVVVVVVV..V.",
+  "...V.V.....V.V...",
+  "................."
+ ],
+ "roteiro": "Férias chegando, e esse aqui mora na praia! Só que ele não anda pra frente, anda de ladinho. Já descobriu? Espera as garras aparecerem lá em cima, que fica fácil. Comenta o nome dele, e salva pra fazer numa bolsa de praia!",
+ "legenda": "Quem mora na praia? 🤔\n\n👉 Descobriu antes das garras?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 17 x 14 pontos\n🎨 Cores: Creme (134), Vermelho (95), Roxo escuro (7), Branco (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-caranguejo.mp3",
+ "duracaoAudio": 14.571,
+ "falas": [
+  {
+   "t": "Férias chegando, e esse aqui",
+   "a": 0.03,
+   "b": 2.0
+  },
+  {
+   "t": "mora na praia!",
+   "a": 2.0,
+   "b": 3.62
+  },
+  {
+   "t": "Só que ele não anda pra",
+   "a": 3.62,
+   "b": 4.66
+  },
+  {
+   "t": "frente, anda de ladinho.",
+   "a": 4.66,
+   "b": 6.13
+  },
+  {
+   "t": "Já descobriu?",
+   "a": 6.13,
+   "b": 7.23
+  },
+  {
+   "t": "Espera as garras aparecerem lá",
+   "a": 7.23,
+   "b": 8.76
+  },
+  {
+   "t": "em cima, que fica fácil.",
+   "a": 8.76,
+   "b": 10.69
+  },
+  {
+   "t": "Comenta o nome dele,",
+   "a": 10.69,
+   "b": 11.98
+  },
+  {
+   "t": "e salva pra fazer numa bolsa",
+   "a": 11.98,
+   "b": 13.96
+  },
+  {
+   "t": "de praia!",
+   "a": 13.96,
+   "b": 14.57
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "internet-ensinou",
+ "titulo": "Quem te ensinou? de Crochê",
+ "capa": "Quem te ensinou?",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "Quem te ensinou a fazer crochê?",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  }
+ },
+ "linhas": [
+  ".............",
+  "..KKKKKKKKK..",
+  ".KKKKKXKKKKK.",
+  ".KCCCCCCCCCK.",
+  ".KCCCCCCCCCK.",
+  ".KCCWCCCCCCK.",
+  ".KCCWWWCCCCK.",
+  ".KCCWWWWWCCK.",
+  ".KCCWWWCCCCK.",
+  ".KCCWCCCCCCK.",
+  ".KCCCCCCCCCK.",
+  ".KCCCCCCCCCK.",
+  ".KKKKKKKKKKK.",
+  ".KKKKKXKKKKK.",
+  "..KKKKKKKKK..",
+  "............."
+ ],
+ "roteiro": "Quem te ensinou a fazer crochê? A minha resposta: o botão de pausar! Pausa, volta, erra, desmancha, e assiste tudo de novo. Ponto por ponto, a gente aprende. Você aprendeu com a mãe, com a vó, ou com o vídeo? Me conta!",
+ "legenda": "Quem te ensinou a fazer crochê?\n\n👉 Mãe, vó ou vídeo: quem te ensinou?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 13 x 16 pontos\n🎨 Cores: Azul-céu (68), Roxo escuro (67), Lilás (58), Branco (13), Cinza (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/internet-ensinou.mp3",
+ "duracaoAudio": 15.595,
+ "falas": [
+  {
+   "t": "Quem te ensinou a fazer",
+   "a": 0.01,
+   "b": 1.41
+  },
+  {
+   "t": "crochê?",
+   "a": 1.41,
+   "b": 2.07
+  },
+  {
+   "t": "A minha resposta:",
+   "a": 2.07,
+   "b": 3.2
+  },
+  {
+   "t": "o botão de pausar!",
+   "a": 3.2,
+   "b": 4.79
+  },
+  {
+   "t": "Pausa, volta, erra,",
+   "a": 4.79,
+   "b": 6.41
+  },
+  {
+   "t": "desmancha, e assiste tudo de",
+   "a": 6.41,
+   "b": 8.02
+  },
+  {
+   "t": "novo.",
+   "a": 8.02,
+   "b": 8.48
+  },
+  {
+   "t": "Ponto por ponto, a gente",
+   "a": 8.48,
+   "b": 9.86
+  },
+  {
+   "t": "aprende.",
+   "a": 9.86,
+   "b": 10.82
+  },
+  {
+   "t": "Você aprendeu com a mãe,",
+   "a": 10.82,
+   "b": 11.97
+  },
+  {
+   "t": "com a vó, ou com o vídeo?",
+   "a": 11.97,
+   "b": 14.71
+  },
+  {
+   "t": "Me conta!",
+   "a": 14.71,
+   "b": 15.6
+  }
+ ]
+}

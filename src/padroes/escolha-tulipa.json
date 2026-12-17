@@ -1,0 +1,147 @@
+{
+ "id": "escolha-tulipa",
+ "titulo": "Qual tulipa? de Crochê",
+ "capa": "Qual tulipa?",
+ "subtitulo": "👇 QUAL VOCÊ FARIA?",
+ "formato": "escolha",
+ "gancho": "Você só pode escolher UMA!",
+ "selo": "👇 QUAL VOCÊ FARIA?",
+ "cta": "Comenta o número! 👇",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".....................",
+  ".R...R...R.Y...Y...Y.",
+  ".RR.RRR.RR.YY.YYY.YY.",
+  ".RRRRRRRRR.YYYYYYYYY.",
+  ".RRRRRRRRR.YYYYYYYYY.",
+  "..RRRRRRR...YYYYYYY..",
+  ".....G.........G.....",
+  ".GG..G..GG.GG..G..GG.",
+  "..GG.G.GG...GG.G.GG..",
+  "...GGGGG.....GGGGG...",
+  ".....................",
+  ".P...P...P.V...V...V.",
+  ".PP.PPP.PP.VV.VVV.VV.",
+  ".PPPPPPPPP.VVVVVVVVV.",
+  ".PPPPPPPPP.VVVVVVVVV.",
+  "..PPPPPPP...VVVVVVV..",
+  ".....G.........G.....",
+  ".GG..G..GG.GG..G..GG.",
+  "..GG.G.GG...GG.G.GG..",
+  "...GGGGG.....GGGGG...",
+  "....................."
+ ],
+ "roteiro": "Você só pode levar uma tulipa pra casa. Qual vai ser? Um, rosa. Dois, amarela. Três, roxa. Quatro, vermelha. Eu fico em dúvida toda vez! Comenta o seu número, e manda pra uma amiga, pra ver se ela escolhe igual!",
+ "legenda": "Você só pode escolher UMA!\n\n👉 Rosa, amarela, roxa ou vermelha?\n\nComenta o número do seu preferido e manda pra uma amiga escolher também! 💬\n\n📐 Gráfico: 21 x 21 pontos\n🎨 Cores: Azul bebê (237), Verde (64), Rosa choque (35), Amarelo (35), Roxo (35), Vermelho (35)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "rotulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "t": "1"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "t": "2"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "t": "3"
+  },
+  {
+   "x": 21,
+   "y": 21,
+   "t": "4"
+  }
+ ],
+ "audio": "narracao/escolha-tulipa.mp3",
+ "duracaoAudio": 18.916,
+ "falas": [
+  {
+   "t": "Você só pode levar uma tulipa",
+   "a": 0.0,
+   "b": 1.52
+  },
+  {
+   "t": "pra casa.",
+   "a": 1.52,
+   "b": 2.08
+  },
+  {
+   "t": "Qual vai ser?",
+   "a": 2.08,
+   "b": 3.66
+  },
+  {
+   "t": "Um, rosa.",
+   "a": 3.66,
+   "b": 5.31
+  },
+  {
+   "t": "Dois, amarela.",
+   "a": 5.31,
+   "b": 7.36
+  },
+  {
+   "t": "Três, roxa.",
+   "a": 7.36,
+   "b": 9.3
+  },
+  {
+   "t": "Quatro, vermelha.",
+   "a": 9.3,
+   "b": 11.9
+  },
+  {
+   "t": "Eu fico em dúvida toda vez!",
+   "a": 11.9,
+   "b": 14.29
+  },
+  {
+   "t": "Comenta o seu número,",
+   "a": 14.29,
+   "b": 15.62
+  },
+  {
+   "t": "e manda pra uma amiga,",
+   "a": 15.62,
+   "b": 16.8
+  },
+  {
+   "t": "pra ver se ela escolhe igual!",
+   "a": 16.8,
+   "b": 18.92
+  }
+ ]
+}

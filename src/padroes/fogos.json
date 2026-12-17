@@ -1,0 +1,120 @@
+{
+ "id": "fogos",
+ "titulo": "Fogos de Crochê",
+ "capa": "Fogos",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Fogos de artifício em crochê!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul-noite",
+   "hex": "#1B1F4B"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "........P........",
+  ".....C..P..C.....",
+  "..R.....R.....R..",
+  "...R..C.R.C..R...",
+  "....O...O...O....",
+  ".C...O..O..O...C.",
+  "...C..Y.Y.Y..C...",
+  ".......YYY.......",
+  "PPRROOYYWYYOORRPP",
+  ".......YYY.......",
+  "...C..Y.Y.Y..C...",
+  ".C...O..O..O...C.",
+  "....O...O...O....",
+  "...R..C.R.C..R...",
+  "..R.....R.....R..",
+  ".....C..P..C.....",
+  "........P........"
+ ],
+ "roteiro": "Três, dois, um... olha esses fogos de crochê! E esse não faz barulho nem assusta os bichinhos. São 17 pontos por 17 carreiras, num fundo azul bem escuro, que faz as cores brilharem. Salva e manda pra alguém especial!",
+ "legenda": "Fogos de artifício em crochê! 🧶✨\n\n👉 Pra quem você mandaria esses fogos?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 17 x 17 pontos\n🎨 Cores: Azul-noite (216), Azul-céu (16), Rosa choque (16), Laranja (16), Amarelo (16), Roxo (8), Branco (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/fogos.mp3",
+ "duracaoAudio": 14.273,
+ "falas": [
+  {
+   "t": "Três, dois, um...",
+   "a": 0.0,
+   "b": 2.21
+  },
+  {
+   "t": "olha esses fogos de crochê!",
+   "a": 2.21,
+   "b": 4.06
+  },
+  {
+   "t": "E esse não faz barulho nem",
+   "a": 4.06,
+   "b": 5.27
+  },
+  {
+   "t": "assusta os bichinhos.",
+   "a": 5.27,
+   "b": 7.13
+  },
+  {
+   "t": "São 17 pontos por 17",
+   "a": 7.13,
+   "b": 8.94
+  },
+  {
+   "t": "carreiras, num fundo azul bem",
+   "a": 8.94,
+   "b": 10.17
+  },
+  {
+   "t": "escuro, que faz as cores",
+   "a": 10.17,
+   "b": 11.54
+  },
+  {
+   "t": "brilharem.",
+   "a": 11.54,
+   "b": 12.03
+  },
+  {
+   "t": "Salva e manda pra alguém",
+   "a": 12.03,
+   "b": 13.95
+  },
+  {
+   "t": "especial!",
+   "a": 13.95,
+   "b": 14.27
+  }
+ ]
+}

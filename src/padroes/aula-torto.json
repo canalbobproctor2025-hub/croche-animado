@@ -1,0 +1,105 @@
+{
+ "id": "aula-torto",
+ "titulo": "Crochê torto? de Crochê",
+ "capa": "Crochê torto?",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Seu crochê fica torto? Aula 7",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  }
+ },
+ "linhas": [
+  ".............",
+  "...........G.",
+  "..........GG.",
+  ".........GGG.",
+  "........GGG..",
+  ".G.....GGG...",
+  ".GG...GGG....",
+  ".GGG.GGG.....",
+  "..GGGGG......",
+  "...GGG.......",
+  "....G........",
+  "............."
+ ],
+ "roteiro": "Seu crochê vai fechando e fica torto? Você tá perdendo ponto na pontinha! Conta os pontos no fim de cada carreira: tem que dar sempre o mesmo número. Nesse gráfico são 13, do começo ao fim. Manda pra amiga que vive desmanchando!",
+ "legenda": "Seu crochê fica torto? Aula 7\n\n👉 Quem aí também já fez um quadrado virar triângulo? 😂\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 13 x 12 pontos\n🎨 Cores: Creme (123), Verde (33)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-torto.mp3",
+ "duracaoAudio": 13.933,
+ "falas": [
+  {
+   "t": "Seu crochê vai fechando e fica",
+   "a": 0.0,
+   "b": 1.85
+  },
+  {
+   "t": "torto?",
+   "a": 1.85,
+   "b": 2.34
+  },
+  {
+   "t": "Você tá perdendo ponto na",
+   "a": 2.34,
+   "b": 3.88
+  },
+  {
+   "t": "pontinha!",
+   "a": 3.88,
+   "b": 5.0
+  },
+  {
+   "t": "Conta os pontos no fim de cada",
+   "a": 5.0,
+   "b": 6.73
+  },
+  {
+   "t": "carreira:",
+   "a": 6.73,
+   "b": 7.0
+  },
+  {
+   "t": "tem que dar sempre o mesmo",
+   "a": 7.0,
+   "b": 8.38
+  },
+  {
+   "t": "número.",
+   "a": 8.38,
+   "b": 8.82
+  },
+  {
+   "t": "Nesse gráfico são 13,",
+   "a": 8.82,
+   "b": 10.5
+  },
+  {
+   "t": "do começo ao fim.",
+   "a": 10.5,
+   "b": 11.85
+  },
+  {
+   "t": "Manda pra amiga que vive",
+   "a": 11.85,
+   "b": 13.74
+  },
+  {
+   "t": "desmanchando!",
+   "a": 13.74,
+   "b": 13.93
+  }
+ ]
+}

@@ -65,6 +65,37 @@ def duracao(arq):
                                  str(arq)], capture_output=True, text=True).stdout)
 
 
+def falas_de(roteiro, srt, a, b):
+    """Legenda na tela: quebra o roteiro em frases curtas (até 30 letras) com o tempo vindo do SRT."""
+    trecho = [(w, t0, t1) for w, t0, t1 in srt if a - 0.2 <= (t0 + t1) / 2 <= b + 0.2]
+    palavras = [p for p in roteiro.split() if norm(p)]
+    tempos = [None] * len(palavras)
+    sm = difflib.SequenceMatcher(None, [norm(p) for p in palavras], [w for w, *_ in trecho], autojunk=False)
+    for i, j, n in sm.get_matching_blocks():
+        for k in range(n):
+            tempos[i + k] = trecho[j + k][1] - a
+    grupos, atual = [], []
+    for i, p in enumerate(palavras):
+        if atual and len(" ".join(palavras[k] for k in atual) + " " + p) > 30:
+            grupos.append(atual)
+            atual = []
+        atual.append(i)
+        if p[-1] in ".!?:" or (p[-1] == "," and len(" ".join(palavras[k] for k in atual)) > 16):
+            grupos.append(atual)
+            atual = []
+    if atual:
+        grupos.append(atual)
+    saida = []
+    for g in grupos:
+        t = next((tempos[k] for k in g if tempos[k] is not None), None)
+        if t is None:  # sem tempo próprio: junta com a frase anterior
+            t = saida[-1]["a"] + 0.5 if saida else 0.0
+        saida.append({"t": " ".join(palavras[k] for k in g), "a": round(max(0.0, t), 2)})
+    for n, f in enumerate(saida):
+        f["b"] = saida[n + 1]["a"] if n + 1 < len(saida) else round(b - a, 2)
+    return saida
+
+
 def main():
     mp3 = Path(sys.argv[1]).resolve()
     base = mp3.with_suffix("")
@@ -121,6 +152,8 @@ def main():
         p = json.loads(arq.read_text(encoding="utf-8"))
         p["audio"] = f"narracao/{id_}.mp3"
         p["duracaoAudio"] = round(dur, 3)
+        if p.get("formato"):
+            p["falas"] = falas_de(p["roteiro"], srt, a, b)
         arq.write_text(json.dumps(p, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{n + 1:>2} {id_:22} {a:7.2f} {dur:5.2f}  {notas[n]:.0%}")
     print(f"OK: {len(ordem)} trechos em public/narracao/")

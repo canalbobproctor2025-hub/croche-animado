@@ -1,0 +1,106 @@
+{
+ "id": "so-uma-linha",
+ "titulo": "“É só uma linha” de Crochê",
+ "capa": "“É só uma linha”",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "“Mas é só uma linha...”",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..RNN.....RNN..",
+  ".RNNRR...RNNRR.",
+  ".NNRRNN.RNNRRN.",
+  ".NRRNNRRNNRRNN.",
+  ".RRNNRRNNRRNNR.",
+  ".RNNRRNNRRNNRR.",
+  "..NRRNNRRNNRR..",
+  "...RNNRRNNRR...",
+  "....NRRNNRR....",
+  ".....RNNRR.....",
+  "......NRR......",
+  ".......R.......",
+  "..............."
+ ],
+ "roteiro": "Tudo isso por uma linha? Quem faz crochê já ouviu essa! Só que ninguém vê as horas sentada, a carreira desmanchada e a dor nas costas. Não é só linha: é tempo, é técnica e é carinho. Compartilha, pra mais gente dar valor!",
+ "legenda": "“Mas é só uma linha...”\n\n👉 Qual frase você mais escuta sobre o seu crochê?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 15 x 14 pontos\n🎨 Cores: Creme (107), Rosa choque (54), Rosa claro (49)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/so-uma-linha.mp3",
+ "duracaoAudio": 16.539,
+ "falas": [
+  {
+   "t": "Tudo isso por uma linha?",
+   "a": 0.0,
+   "b": 2.17
+  },
+  {
+   "t": "Quem faz crochê já ouviu essa!",
+   "a": 2.17,
+   "b": 4.07
+  },
+  {
+   "t": "Só que ninguém vê as horas",
+   "a": 4.07,
+   "b": 5.62
+  },
+  {
+   "t": "sentada, a carreira",
+   "a": 5.62,
+   "b": 6.91
+  },
+  {
+   "t": "desmanchada e a dor nas",
+   "a": 6.91,
+   "b": 8.86
+  },
+  {
+   "t": "costas.",
+   "a": 8.86,
+   "b": 10.07
+  },
+  {
+   "t": "Não é só linha:",
+   "a": 10.07,
+   "b": 11.21
+  },
+  {
+   "t": "é tempo, é técnica e é",
+   "a": 11.21,
+   "b": 13.0
+  },
+  {
+   "t": "carinho.",
+   "a": 13.0,
+   "b": 13.67
+  },
+  {
+   "t": "Compartilha, pra mais gente",
+   "a": 13.67,
+   "b": 15.77
+  },
+  {
+   "t": "dar valor!",
+   "a": 15.77,
+   "b": 16.54
+  }
+ ]
+}

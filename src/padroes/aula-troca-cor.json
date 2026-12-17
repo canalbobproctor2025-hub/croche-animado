@@ -1,0 +1,93 @@
+{
+ "id": "aula-troca-cor",
+ "titulo": "Troca de cor de Crochê",
+ "capa": "Troca de cor",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Troca de cor sem erro! Aula 4",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "YPPPPPPPPP",
+  "YYPPPPPPPP",
+  "YYYPPPPPPP",
+  "YYYYPPPPPP",
+  "YYYYYPPPPP",
+  "YYYYYYPPPP",
+  "YYYYYYYPPP",
+  "YYYYYYYYPP",
+  "YYYYYYYYYP",
+  "YYYYYYYYYY"
+ ],
+ "roteiro": "O segredo da troca de cor limpinha: troque antes da hora! Faça o ponto baixo, mas na última laçada já puxe a cor nova. Assim o próximo ponto nasce inteiro na cor certa. Testa nesse gráfico de 10 por 10, e me conta se funcionou!",
+ "legenda": "Troca de cor sem erro! Aula 4\n\n👉 Você trocava a cor antes ou depois?\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 10 x 10 pontos\n🎨 Cores: Amarelo (55), Roxo (45)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-troca-cor.mp3",
+ "duracaoAudio": 15.969,
+ "falas": [
+  {
+   "t": "O segredo da troca de cor",
+   "a": 0.0,
+   "b": 1.96
+  },
+  {
+   "t": "limpinha:",
+   "a": 1.96,
+   "b": 2.58
+  },
+  {
+   "t": "troque antes da hora!",
+   "a": 2.58,
+   "b": 4.4
+  },
+  {
+   "t": "Faça o ponto baixo,",
+   "a": 4.4,
+   "b": 5.43
+  },
+  {
+   "t": "mas na última laçada já puxe a",
+   "a": 5.43,
+   "b": 6.78
+  },
+  {
+   "t": "cor nova.",
+   "a": 6.78,
+   "b": 7.83
+  },
+  {
+   "t": "Assim o próximo ponto nasce",
+   "a": 7.83,
+   "b": 9.44
+  },
+  {
+   "t": "inteiro na cor certa.",
+   "a": 9.44,
+   "b": 11.79
+  },
+  {
+   "t": "Testa nesse gráfico de 10 por",
+   "a": 11.79,
+   "b": 13.88
+  },
+  {
+   "t": "10, e me conta se funcionou!",
+   "a": 13.88,
+   "b": 15.97
+  }
+ ]
+}

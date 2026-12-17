@@ -1,0 +1,110 @@
+{
+ "id": "panda",
+ "titulo": "Panda de Crochê",
+ "capa": "Panda",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Panda: quase só 2 cores!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..KK.......KK..",
+  ".KKKWWWWWWWKKK.",
+  ".KKWWWWWWWWWKK.",
+  "..WWWWWWWWWWW..",
+  ".WWWWWWWWWWWWW.",
+  ".WWKKWWWWWKKWW.",
+  ".WKWKWWWWWKWKW.",
+  ".WKKKWWWWWKKKW.",
+  ".WWWWWWKWWWWWW.",
+  ".WNNWWKWKWWNNW.",
+  "..WWWWWWWWWWW..",
+  "...WWWWWWWWW...",
+  "..............."
+ ],
+ "roteiro": "Pandinha fofo, quase todo em preto e branco! São 15 pontos por 14 carreiras, e o segredo tá nas manchinhas dos olhos: conta direitinho, que dá certo. Fica lindo em mochila infantil. Você faria pra quem? Me conta aqui!",
+ "legenda": "Panda: quase só 2 cores! 🧶✨\n\n👉 Pra quem você faria esse panda?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 14 pontos\n🎨 Cores: Branco (104), Verde bebê (71), Roxo escuro (31), Rosa claro (4)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/panda.mp3",
+ "duracaoAudio": 14.02,
+ "falas": [
+  {
+   "t": "Pandinha fofo, quase todo em",
+   "a": 0.0,
+   "b": 1.75
+  },
+  {
+   "t": "preto e branco!",
+   "a": 1.75,
+   "b": 2.79
+  },
+  {
+   "t": "São 15 pontos por 14",
+   "a": 2.79,
+   "b": 4.37
+  },
+  {
+   "t": "carreiras, e o segredo tá nas",
+   "a": 4.37,
+   "b": 6.11
+  },
+  {
+   "t": "manchinhas dos olhos:",
+   "a": 6.11,
+   "b": 7.23
+  },
+  {
+   "t": "conta direitinho,",
+   "a": 7.23,
+   "b": 8.12
+  },
+  {
+   "t": "que dá certo.",
+   "a": 8.12,
+   "b": 9.67
+  },
+  {
+   "t": "Fica lindo em mochila",
+   "a": 9.67,
+   "b": 11.05
+  },
+  {
+   "t": "infantil.",
+   "a": 11.05,
+   "b": 11.64
+  },
+  {
+   "t": "Você faria pra quem?",
+   "a": 11.64,
+   "b": 12.93
+  },
+  {
+   "t": "Me conta aqui!",
+   "a": 12.93,
+   "b": 14.02
+  }
+ ]
+}

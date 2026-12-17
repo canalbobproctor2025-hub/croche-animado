@@ -1,0 +1,141 @@
+{
+ "id": "escolha-gato",
+ "titulo": "Qual gatinho? de Crochê",
+ "capa": "Qual gatinho?",
+ "subtitulo": "👇 QUAL VOCÊ FARIA?",
+ "formato": "escolha",
+ "gancho": "Qual gatinho é o seu? 1, 2, 3 ou 4",
+ "selo": "👇 QUAL VOCÊ FARIA?",
+ "cta": "Comenta o número! 👇",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  }
+ },
+ "linhas": [
+  ".....................",
+  ".O.......O.X.......X.",
+  ".OO.....OO.XX.....XX.",
+  ".OOOOOOOOO.XXXXXXXXX.",
+  ".OOOOOOOOO.XXXXXXXXX.",
+  ".OKOOOOOKO.XKXXXXXKX.",
+  ".OOOONOOOO.XXXXNXXXX.",
+  ".OOOKOKOOO.XXXKXKXXX.",
+  "..OOOOOOO...XXXXXXX..",
+  "...OOOOO.....XXXXX...",
+  ".....................",
+  ".W.......W.M.......M.",
+  ".WW.....WW.MM.....MM.",
+  ".WWWWWWWWW.MMMMMMMMM.",
+  ".WWWWWWWWW.MMMMMMMMM.",
+  ".WKWWWWWKW.MKMMMMMKM.",
+  ".WWWWNWWWW.MMMMNMMMM.",
+  ".WWWKWKWWW.MMMKMKMMM.",
+  "..WWWWWWW...MMMMMMM..",
+  "...WWWWW.....MMMMM...",
+  "....................."
+ ],
+ "roteiro": "Qual desses gatinhos parece com o seu? O um é o laranjinha, o dois é o cinza, o três é o branquinho, e o quatro é o marrom. Só não vale escolher todos! Comenta o número, e me conta o nome do seu gato!",
+ "legenda": "Qual gatinho é o seu? 1, 2, 3 ou 4\n\n👉 Comenta o número e o nome do seu gatinho!\n\nComenta o número do seu preferido e manda pra uma amiga escolher também! 💬\n\n📐 Gráfico: 21 x 21 pontos\n🎨 Cores: Rosa bebê (189), Laranja (58), Cinza (58), Branco (58), Marrom (58), Roxo escuro (16), Rosa claro (4)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "rotulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "t": "1"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "t": "2"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "t": "3"
+  },
+  {
+   "x": 21,
+   "y": 21,
+   "t": "4"
+  }
+ ],
+ "audio": "narracao/escolha-gato.mp3",
+ "duracaoAudio": 15.08,
+ "falas": [
+  {
+   "t": "Qual desses gatinhos parece",
+   "a": 0.0,
+   "b": 1.13
+  },
+  {
+   "t": "com o seu?",
+   "a": 1.13,
+   "b": 2.93
+  },
+  {
+   "t": "O um é o laranjinha,",
+   "a": 2.93,
+   "b": 4.75
+  },
+  {
+   "t": "o dois é o cinza,",
+   "a": 4.75,
+   "b": 6.52
+  },
+  {
+   "t": "o três é o branquinho,",
+   "a": 6.52,
+   "b": 8.26
+  },
+  {
+   "t": "e o quatro é o marrom.",
+   "a": 8.26,
+   "b": 10.38
+  },
+  {
+   "t": "Só não vale escolher todos!",
+   "a": 10.38,
+   "b": 12.11
+  },
+  {
+   "t": "Comenta o número,",
+   "a": 12.11,
+   "b": 13.22
+  },
+  {
+   "t": "e me conta o nome do seu gato!",
+   "a": 13.22,
+   "b": 15.08
+  }
+ ]
+}

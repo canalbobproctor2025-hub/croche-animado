@@ -1,0 +1,108 @@
+{
+ "id": "cachorrinho",
+ "titulo": "Cachorrinho de Crochê",
+ "capa": "Cachorrinho",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Esse focinho derrete qualquer um!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "....SSSSSSS....",
+  ".MMSSSSSSSSSMM.",
+  ".MMSSSSSSSSSMM.",
+  ".MMSSSSSSSSSMM.",
+  ".MMSKSSSSSKSMM.",
+  ".MMSKSSSSSKSMM.",
+  ".MMSSSSSSSSSMM.",
+  "..MSSWKKKWSSM..",
+  "...SSWWKWWSS...",
+  "...SWWKKKWWS...",
+  "....SWWRWWS....",
+  ".....SSRSS.....",
+  "..............."
+ ],
+ "roteiro": "Olha essa linguinha de fora! Esse cachorrinho tem 15 pontos por 14 carreiras, com orelhinha marrom e focinho escuro. Fica demais em caminha de pet, ou numa almofada. Time cachorro, cadê vocês? Escreve aqui o nome do seu!",
+ "legenda": "Esse focinho derrete qualquer um! 🧶✨\n\n👉 Qual o nome do seu cachorro?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 14 pontos\n🎨 Cores: Azul bebê (84), Pêssego (73), Marrom (26), Branco (14), Roxo escuro (11), Rosa choque (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/cachorrinho.mp3",
+ "duracaoAudio": 15.411,
+ "falas": [
+  {
+   "t": "Olha essa linguinha de fora!",
+   "a": 0.04,
+   "b": 2.42
+  },
+  {
+   "t": "Esse cachorrinho tem 15 pontos",
+   "a": 2.42,
+   "b": 4.17
+  },
+  {
+   "t": "por 14 carreiras,",
+   "a": 4.17,
+   "b": 5.24
+  },
+  {
+   "t": "com orelhinha marrom e focinho",
+   "a": 5.24,
+   "b": 6.72
+  },
+  {
+   "t": "escuro.",
+   "a": 6.72,
+   "b": 7.46
+  },
+  {
+   "t": "Fica demais em caminha de pet,",
+   "a": 7.46,
+   "b": 9.02
+  },
+  {
+   "t": "ou numa almofada.",
+   "a": 9.02,
+   "b": 10.99
+  },
+  {
+   "t": "Time cachorro, cadê vocês?",
+   "a": 10.99,
+   "b": 13.35
+  },
+  {
+   "t": "Escreve aqui o nome do seu!",
+   "a": 13.35,
+   "b": 15.41
+  }
+ ]
+}

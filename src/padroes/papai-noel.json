@@ -1,0 +1,126 @@
+{
+ "id": "papai-noel",
+ "titulo": "Papai Noel de Crochê",
+ "capa": "Papai Noel",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "O Papai Noel mais fofo do crochê!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......W.......",
+  "......VVV......",
+  ".....VVVVV.....",
+  "....VVVVVVV....",
+  "...VVVVVVVVV...",
+  "..WWWWWWWWWWW..",
+  "..WWWWWWWWWWW..",
+  "...SSSSSSSSS...",
+  "...SKSSSSSKS...",
+  "...SNSSVSSNS...",
+  "..WWWWWWWWWWW..",
+  "..WWWWWVWWWWW..",
+  "...WWWWWWWWW...",
+  "....WWWWWWW....",
+  "......WWW......",
+  "..............."
+ ],
+ "roteiro": "Quer ver um Papai Noel nascer ponto a ponto? Olha só! São 15 pontos por 17 carreiras. A barba vem primeiro, depois o rostinho, e o gorro fica por último. Serve pra almofada, tapetinho ou quadrinho. Salva agora e manda pra quem ama Natal!",
+ "legenda": "O Papai Noel mais fofo do crochê! 🧶✨\n\n👉 Você faria em almofada, tapete ou quadrinho?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 17 pontos\n🎨 Cores: Azul bebê (140), Branco (63), Vermelho (26), Pêssego (22), Roxo escuro (2), Rosa claro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/papai-noel.mp3",
+ "duracaoAudio": 16.962,
+ "falas": [
+  {
+   "t": "Quer ver um Papai Noel nascer",
+   "a": 0.0,
+   "b": 1.1
+  },
+  {
+   "t": "ponto a ponto?",
+   "a": 1.1,
+   "b": 2.94
+  },
+  {
+   "t": "Olha só!",
+   "a": 2.94,
+   "b": 3.91
+  },
+  {
+   "t": "São 15 pontos por 17",
+   "a": 3.91,
+   "b": 6.13
+  },
+  {
+   "t": "carreiras.",
+   "a": 6.13,
+   "b": 6.9
+  },
+  {
+   "t": "A barba vem primeiro,",
+   "a": 6.9,
+   "b": 8.24
+  },
+  {
+   "t": "depois o rostinho,",
+   "a": 8.24,
+   "b": 9.57
+  },
+  {
+   "t": "e o gorro fica por último.",
+   "a": 9.57,
+   "b": 11.97
+  },
+  {
+   "t": "Serve pra almofada,",
+   "a": 11.97,
+   "b": 13.13
+  },
+  {
+   "t": "tapetinho ou quadrinho.",
+   "a": 13.13,
+   "b": 14.74
+  },
+  {
+   "t": "Salva agora e manda pra quem",
+   "a": 14.74,
+   "b": 16.43
+  },
+  {
+   "t": "ama Natal!",
+   "a": 16.43,
+   "b": 16.96
+  }
+ ]
+}

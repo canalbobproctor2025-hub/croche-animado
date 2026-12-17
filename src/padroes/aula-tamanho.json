@@ -1,0 +1,105 @@
+{
+ "id": "aula-tamanho",
+ "titulo": "Muda o tamanho de Crochê",
+ "capa": "Muda o tamanho",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "1 gráfico, vários tamanhos! Aula 6",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....PPPPP.....",
+  "....P.....P....",
+  "...P.......P...",
+  "...P.......P...",
+  ".PPPPPPPPPPPPP.",
+  ".PYYYYYYYYYYYP.",
+  ".PPPPPPPPPPPPP.",
+  ".PRRRRRRRRRRRP.",
+  ".PPPPPPPPPPPPP.",
+  ".PYYYYYYYYYYYP.",
+  ".PPPPPPPPPPPPP.",
+  "..PPPPPPPPPPP..",
+  "..............."
+ ],
+ "roteiro": "Sabia que o mesmo gráfico pode virar chaveiro ou tapete? Quem manda é o fio! Com fio fininho e agulha pequena, fica mini. Com barbante grosso e agulha maior, fica grandão. O número de pontos não muda: 15 por 14. Qual você faria?",
+ "legenda": "1 gráfico, vários tamanhos! Aula 6\n\n👉 Chaveiro ou tapete? Qual você faria com esse gráfico?\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 15 x 14 pontos\n🎨 Cores: Rosa bebê (97), Roxo (80), Amarelo (22), Rosa choque (11)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-tamanho.mp3",
+ "duracaoAudio": 16.159,
+ "falas": [
+  {
+   "t": "Sabia que o mesmo gráfico pode",
+   "a": 0.0,
+   "b": 1.64
+  },
+  {
+   "t": "virar chaveiro ou tapete?",
+   "a": 1.64,
+   "b": 2.79
+  },
+  {
+   "t": "Quem manda é o fio!",
+   "a": 2.79,
+   "b": 4.6
+  },
+  {
+   "t": "Com fio fininho e agulha",
+   "a": 4.6,
+   "b": 6.03
+  },
+  {
+   "t": "pequena, fica mini.",
+   "a": 6.03,
+   "b": 7.52
+  },
+  {
+   "t": "Com barbante grosso e agulha",
+   "a": 7.52,
+   "b": 9.35
+  },
+  {
+   "t": "maior, fica grandão.",
+   "a": 9.35,
+   "b": 11.56
+  },
+  {
+   "t": "O número de pontos não muda:",
+   "a": 11.56,
+   "b": 13.12
+  },
+  {
+   "t": "15 por 14.",
+   "a": 13.12,
+   "b": 15.09
+  },
+  {
+   "t": "Qual você faria?",
+   "a": 15.09,
+   "b": 16.16
+  }
+ ]
+}

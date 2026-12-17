@@ -1,0 +1,115 @@
+{
+ "id": "girassol",
+ "titulo": "Girassol de Crochê",
+ "capa": "Girassol",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Girassol pra iluminar a casa!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "......YYY......",
+  "..YY..YYY..YY..",
+  "..YYY.YYY.YYY..",
+  "...YYYYYYYYY...",
+  "....YYMMMYY....",
+  ".YYYYMMMMMYYYY.",
+  ".YYYYMMMMMYYYY.",
+  ".YYYYMMMMMYYYY.",
+  "....YYMMMYY....",
+  "...YYYYYYYYY...",
+  "..YYY.YYY.YYY..",
+  "..YY..YYY..YY..",
+  "......YYY......",
+  ".......G.......",
+  ".GG....G....GG.",
+  "..GGG..G..GGG..",
+  "....GGGGGGG....",
+  "..............."
+ ],
+ "roteiro": "Se a sua casa tá precisando de sol, faz esse girassol! O gráfico tem 15 pontos por 19 carreiras. Primeiro nasce o cabinho, depois as folhas, e aí ele abre inteirinho. Fica lindo em tapete de entrada. Salva, e marca a sua amiga girassol!",
+ "legenda": "Girassol pra iluminar a casa! 🧶✨\n\n👉 Quem é a amiga girassol da sua vida?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 19 pontos\n🎨 Cores: Azul bebê (156), Amarelo (88), Marrom (21), Verde (20)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/girassol.mp3",
+ "duracaoAudio": 17.238,
+ "falas": [
+  {
+   "t": "Se a sua casa tá precisando de",
+   "a": 0.04,
+   "b": 1.9
+  },
+  {
+   "t": "sol, faz esse girassol!",
+   "a": 1.9,
+   "b": 4.52
+  },
+  {
+   "t": "O gráfico tem 15 pontos por 19",
+   "a": 4.52,
+   "b": 7.02
+  },
+  {
+   "t": "carreiras.",
+   "a": 7.02,
+   "b": 8.19
+  },
+  {
+   "t": "Primeiro nasce o cabinho,",
+   "a": 8.19,
+   "b": 9.48
+  },
+  {
+   "t": "depois as folhas,",
+   "a": 9.48,
+   "b": 10.72
+  },
+  {
+   "t": "e aí ele abre inteirinho.",
+   "a": 10.72,
+   "b": 12.72
+  },
+  {
+   "t": "Fica lindo em tapete de",
+   "a": 12.72,
+   "b": 14.17
+  },
+  {
+   "t": "entrada.",
+   "a": 14.17,
+   "b": 14.67
+  },
+  {
+   "t": "Salva, e marca a sua amiga",
+   "a": 14.67,
+   "b": 16.99
+  },
+  {
+   "t": "girassol!",
+   "a": 16.99,
+   "b": 17.24
+  }
+ ]
+}

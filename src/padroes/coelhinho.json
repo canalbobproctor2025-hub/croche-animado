@@ -1,0 +1,110 @@
+{
+ "id": "coelhinho",
+ "titulo": "Coelhinho de Crochê",
+ "capa": "Coelhinho",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Coelhinho pra manta de bebê!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".............",
+  "..WWW...WWW..",
+  "..WNW...WNW..",
+  "..WNW...WNW..",
+  "..WNW...WNW..",
+  "..WWWWWWWWW..",
+  ".WWWWWWWWWWW.",
+  ".WWWWWWWWWWW.",
+  ".WWKWWWWWKWW.",
+  ".WWKWWWWWKWW.",
+  ".WNWWWRWWWNW.",
+  ".WWWWKWKWWWW.",
+  "..WWWWWWWWW..",
+  "...WWWWWWW...",
+  "............."
+ ],
+ "roteiro": "Vai ter bebê na família? Salva esse coelhinho! São 13 pontos por 15 carreiras, todo branquinho, com orelha rosa. Repete ele numa manta, e fica um presente que a mãe guarda pra sempre. Manda pra quem tá esperando neném!",
+ "legenda": "Coelhinho pra manta de bebê! 🧶✨\n\n👉 Tem bebê chegando na família?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 13 x 15 pontos\n🎨 Cores: Branco (100), Rosa bebê (80), Rosa claro (8), Roxo escuro (6), Rosa choque (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/coelhinho.mp3",
+ "duracaoAudio": 13.388,
+ "falas": [
+  {
+   "t": "Vai ter bebê na família?",
+   "a": 0.0,
+   "b": 2.16
+  },
+  {
+   "t": "Salva esse coelhinho!",
+   "a": 2.16,
+   "b": 3.75
+  },
+  {
+   "t": "São 13 pontos por 15",
+   "a": 3.75,
+   "b": 5.28
+  },
+  {
+   "t": "carreiras, todo branquinho,",
+   "a": 5.28,
+   "b": 6.32
+  },
+  {
+   "t": "com orelha rosa.",
+   "a": 6.32,
+   "b": 7.6
+  },
+  {
+   "t": "Repete ele numa manta,",
+   "a": 7.6,
+   "b": 9.1
+  },
+  {
+   "t": "e fica um presente que a mãe",
+   "a": 9.1,
+   "b": 10.48
+  },
+  {
+   "t": "guarda pra sempre.",
+   "a": 10.48,
+   "b": 11.63
+  },
+  {
+   "t": "Manda pra quem tá esperando",
+   "a": 11.63,
+   "b": 13.16
+  },
+  {
+   "t": "neném!",
+   "a": 13.16,
+   "b": 13.39
+  }
+ ]
+}

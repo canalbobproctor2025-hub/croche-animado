@@ -1,0 +1,110 @@
+{
+ "id": "xadrez-piquenique",
+ "titulo": "Xadrez Piquenique de Crochê",
+ "capa": "Xadrez Piquenique",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "O xadrez mais fácil do crochê!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG",
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG",
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "WWWLLLWWWLLLWWWLLL",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG",
+  "LLLGGGLLLGGGLLLGGG"
+ ],
+ "roteiro": "Parece difícil, mas esse xadrez é só conta de três! Três pontos de uma cor, três pontos da outra, por três carreiras. São só três tons: verde, verde-claro e branco. Fica lindo em bolsa, almofada e toalha de piquenique. Salva, que você vai querer!",
+ "legenda": "O xadrez mais fácil do crochê! 🧶✨\n\n👉 Bolsa, almofada ou toalha de piquenique?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 18 x 18 pontos\n🎨 Cores: Verde-limão (162), Branco (81), Verde (81)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/xadrez-piquenique.mp3",
+ "duracaoAudio": 18.665,
+ "falas": [
+  {
+   "t": "Parece difícil, mas esse",
+   "a": 0.0,
+   "b": 1.49
+  },
+  {
+   "t": "xadrez é só conta de três!",
+   "a": 1.49,
+   "b": 3.47
+  },
+  {
+   "t": "Três pontos de uma cor,",
+   "a": 3.47,
+   "b": 5.18
+  },
+  {
+   "t": "três pontos da outra,",
+   "a": 5.18,
+   "b": 6.57
+  },
+  {
+   "t": "por três carreiras.",
+   "a": 6.57,
+   "b": 8.12
+  },
+  {
+   "t": "São só três tons:",
+   "a": 8.12,
+   "b": 9.34
+  },
+  {
+   "t": "verde, verde-claro e branco.",
+   "a": 9.34,
+   "b": 12.09
+  },
+  {
+   "t": "Fica lindo em bolsa,",
+   "a": 12.09,
+   "b": 13.67
+  },
+  {
+   "t": "almofada e toalha de",
+   "a": 13.67,
+   "b": 15.74
+  },
+  {
+   "t": "piquenique.",
+   "a": 15.74,
+   "b": 16.64
+  },
+  {
+   "t": "Salva, que você vai querer!",
+   "a": 16.64,
+   "b": 18.66
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "escolha-cogumelo",
+ "titulo": "Qual cogumelo? de Crochê",
+ "capa": "Qual cogumelo?",
+ "subtitulo": "👇 QUAL VOCÊ FARIA?",
+ "formato": "escolha",
+ "gancho": "Qual cogumelo você faria?",
+ "selo": "👇 QUAL VOCÊ FARIA?",
+ "cta": "Comenta o número! 👇",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".....................",
+  "....VVV.......RRR....",
+  "...VVVVV.....RRRRR...",
+  "..VWVVVWV...RWRRRWR..",
+  ".VVVVWVVVV.RRRRWRRRR.",
+  ".VVVVVVVVV.RRRRRRRRR.",
+  "....SSS.......SSS....",
+  "....SSS.......SSS....",
+  "...SSSSS.....SSSSS...",
+  "...SSSSS.....SSSSS...",
+  ".....................",
+  "....BBB.......OOO....",
+  "...BBBBB.....OOOOO...",
+  "..BWBBBWB...OWOOOWO..",
+  ".BBBBWBBBB.OOOOWOOOO.",
+  ".BBBBBBBBB.OOOOOOOOO.",
+  "....SSS.......SSS....",
+  "....SSS.......SSS....",
+  "...SSSSS.....SSSSS...",
+  "...SSSSS.....SSSSS...",
+  "....................."
+ ],
+ "roteiro": "Quatro cogumelos, e só dá tempo de fazer um hoje. Vermelho, rosa, azul ou laranja? Cada um tem nove pontos por nove carreiras, então é rapidinho e vira chaveiro. Comenta um, dois, três ou quatro! Quero ver qual ganha!",
+ "legenda": "Qual cogumelo você faria?\n\n👉 Um, dois, três ou quatro?\n\nComenta o número do seu preferido e manda pra uma amiga escolher também! 💬\n\n📐 Gráfico: 21 x 21 pontos\n🎨 Cores: Verde bebê (245), Pêssego (64), Vermelho (30), Rosa choque (30), Azul (30), Laranja (30), Branco (12)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "rotulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "t": "1"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "t": "2"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "t": "3"
+  },
+  {
+   "x": 21,
+   "y": 21,
+   "t": "4"
+  }
+ ],
+ "audio": "narracao/escolha-cogumelo.mp3",
+ "duracaoAudio": 14.617,
+ "falas": [
+  {
+   "t": "Quatro cogumelos,",
+   "a": 0.0,
+   "b": 1.1
+  },
+  {
+   "t": "e só dá tempo de fazer um",
+   "a": 1.1,
+   "b": 2.56
+  },
+  {
+   "t": "hoje.",
+   "a": 2.56,
+   "b": 3.15
+  },
+  {
+   "t": "Vermelho, rosa, azul ou",
+   "a": 3.15,
+   "b": 5.33
+  },
+  {
+   "t": "laranja?",
+   "a": 5.33,
+   "b": 6.12
+  },
+  {
+   "t": "Cada um tem nove pontos por",
+   "a": 6.12,
+   "b": 7.76
+  },
+  {
+   "t": "nove carreiras, então é",
+   "a": 7.76,
+   "b": 8.91
+  },
+  {
+   "t": "rapidinho e vira chaveiro.",
+   "a": 8.91,
+   "b": 10.76
+  },
+  {
+   "t": "Comenta um, dois,",
+   "a": 10.76,
+   "b": 11.97
+  },
+  {
+   "t": "três ou quatro!",
+   "a": 11.97,
+   "b": 13.26
+  },
+  {
+   "t": "Quero ver qual ganha!",
+   "a": 13.26,
+   "b": 14.62
+  }
+ ]
+}

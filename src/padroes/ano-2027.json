@@ -1,0 +1,112 @@
+{
+ "id": "ano-2027",
+ "titulo": "2027 de Crochê",
+ "capa": "2027",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "2027 em crochê! Salva esse gráfico",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul-noite",
+   "hex": "#1B1F4B"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".............",
+  ".YYYY...RRR..",
+  ".....Y.R...R.",
+  ".....Y.R...R.",
+  "..YYY..R...R.",
+  ".Y.....R...R.",
+  ".Y.....R...R.",
+  ".YYYYY..RRR..",
+  ".............",
+  ".CCCC..LLLLL.",
+  ".....C.....L.",
+  ".....C....L..",
+  "..CCC.....L..",
+  ".C.......L...",
+  ".C.......L...",
+  ".CCCCC...L...",
+  "............."
+ ],
+ "roteiro": "Bora entrar em dois mil e vinte e sete fazendo crochê? Esse gráfico tem 13 pontos por 17 carreiras, e cada número tem uma cor. Agora me conta: qual peça você quer muito aprender no ano novo? Escreve aqui e volta pra ver se conseguiu!",
+ "legenda": "2027 em crochê! Salva esse gráfico 🧶✨\n\n👉 Qual peça você quer aprender em 2027?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 13 x 17 pontos\n🎨 Cores: Azul-noite (162), Amarelo (16), Rosa choque (16), Azul-céu (16), Verde-limão (11)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/ano-2027.mp3",
+ "duracaoAudio": 18.105,
+ "falas": [
+  {
+   "t": "Bora entrar em dois mil e",
+   "a": 0.0,
+   "b": 1.15
+  },
+  {
+   "t": "vinte e sete fazendo crochê?",
+   "a": 1.15,
+   "b": 3.62
+  },
+  {
+   "t": "Esse gráfico tem 13 pontos por",
+   "a": 3.62,
+   "b": 7.01
+  },
+  {
+   "t": "17 carreiras, e cada número",
+   "a": 7.01,
+   "b": 9.28
+  },
+  {
+   "t": "tem uma cor.",
+   "a": 9.28,
+   "b": 10.97
+  },
+  {
+   "t": "Agora me conta:",
+   "a": 10.97,
+   "b": 12.14
+  },
+  {
+   "t": "qual peça você quer muito",
+   "a": 12.14,
+   "b": 13.7
+  },
+  {
+   "t": "aprender no ano novo?",
+   "a": 13.7,
+   "b": 15.6
+  },
+  {
+   "t": "Escreve aqui e volta pra ver",
+   "a": 15.6,
+   "b": 17.61
+  },
+  {
+   "t": "se conseguiu!",
+   "a": 17.61,
+   "b": 18.11
+  }
+ ]
+}

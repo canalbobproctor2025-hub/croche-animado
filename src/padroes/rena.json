@@ -1,0 +1,106 @@
+{
+ "id": "rena",
+ "titulo": "Rena de Crochê",
+ "capa": "Rena",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Essa rena é fofa demais!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "S": {
+   "nome": "Pêssego",
+   "hex": "#FFC6A5"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".K..K.....K..K.",
+  ".K.KK.....KK.K.",
+  ".KKK.......KKK.",
+  "...KK.....KK...",
+  "....MMMMMMM....",
+  "..M.MMMMMMM.M..",
+  ".MMMMMMMMMMMMM.",
+  "...MKMMMMMKM...",
+  "...MKMMMMMKM...",
+  "...MMMMMMMMM...",
+  "...MMSSVSSMM...",
+  "...MSSVVVSSM...",
+  "....SSSVSSS....",
+  ".....SSSSS.....",
+  "..............."
+ ],
+ "roteiro": "Essa rena de nariz vermelho vai roubar a cena! O gráfico tem 15 pontos de largura e 16 carreiras. Repara que o focinho aparece logo no começo, e os chifres só no finalzinho. Qual nome você daria pra ela? Me conta nos comentários!",
+ "legenda": "Essa rena é fofa demais! 🧶✨\n\n👉 Que nome você daria pra essa rena?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Verde bebê (134), Marrom (58), Roxo escuro (24), Pêssego (19), Vermelho (5)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/rena.mp3",
+ "duracaoAudio": 13.711,
+ "falas": [
+  {
+   "t": "Essa rena de nariz vermelho",
+   "a": 0.03,
+   "b": 1.09
+  },
+  {
+   "t": "vai roubar a cena!",
+   "a": 1.09,
+   "b": 3.07
+  },
+  {
+   "t": "O gráfico tem 15 pontos de",
+   "a": 3.07,
+   "b": 4.37
+  },
+  {
+   "t": "largura e 16 carreiras.",
+   "a": 4.37,
+   "b": 5.68
+  },
+  {
+   "t": "Repara que o focinho aparece",
+   "a": 5.68,
+   "b": 7.35
+  },
+  {
+   "t": "logo no começo, e os chifres",
+   "a": 7.35,
+   "b": 9.32
+  },
+  {
+   "t": "só no finalzinho.",
+   "a": 9.32,
+   "b": 10.81
+  },
+  {
+   "t": "Qual nome você daria pra ela?",
+   "a": 10.81,
+   "b": 12.25
+  },
+  {
+   "t": "Me conta nos comentários!",
+   "a": 12.25,
+   "b": 13.71
+  }
+ ]
+}

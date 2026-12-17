@@ -1,0 +1,93 @@
+{
+ "id": "aula-primeira-flor",
+ "titulo": "Primeira flor de Crochê",
+ "capa": "Primeira flor",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Seu 1º gráfico é esse! Aula 8",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...........",
+  "...RR.RR...",
+  "..RRRRRRR..",
+  ".RRRRRRRRR.",
+  ".RRRYYYRRR.",
+  "..RRYYYRR..",
+  ".RRRYYYRRR.",
+  ".RRRRRRRRR.",
+  "..RRRRRRR..",
+  "...RR.RR...",
+  "..........."
+ ],
+ "roteiro": "Nunca fez um gráfico na vida? Começa por esse! Essa florzinha tem só 11 pontos por 11 carreiras, com rosa, amarelo e o fundo. Dá pra treinar leitura e troca de cor de uma vez. Faz a sua e me conta como ficou!",
+ "legenda": "Seu 1º gráfico é esse! Aula 8\n\n👉 Esse seria o seu primeiro gráfico?\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 11 x 11 pontos\n🎨 Cores: Verde bebê (56), Rosa choque (56), Amarelo (9)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-primeira-flor.mp3",
+ "duracaoAudio": 12.093,
+ "falas": [
+  {
+   "t": "Nunca fez um gráfico na vida?",
+   "a": 0.04,
+   "b": 1.8
+  },
+  {
+   "t": "Começa por esse!",
+   "a": 1.8,
+   "b": 2.71
+  },
+  {
+   "t": "Essa florzinha tem só 11",
+   "a": 2.71,
+   "b": 3.82
+  },
+  {
+   "t": "pontos por 11 carreiras,",
+   "a": 3.82,
+   "b": 4.95
+  },
+  {
+   "t": "com rosa, amarelo e o fundo.",
+   "a": 4.95,
+   "b": 6.81
+  },
+  {
+   "t": "Dá pra treinar leitura e troca",
+   "a": 6.81,
+   "b": 7.94
+  },
+  {
+   "t": "de cor de uma vez.",
+   "a": 7.94,
+   "b": 9.72
+  },
+  {
+   "t": "Faz a sua e me conta como",
+   "a": 9.72,
+   "b": 11.85
+  },
+  {
+   "t": "ficou!",
+   "a": 11.85,
+   "b": 12.09
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "mais-fio",
+ "titulo": "Mais um fio? de Crochê",
+ "capa": "Mais um fio?",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "“Eu não preciso de mais fio”",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "...RR.YYY.RR...",
+  "..RNRRYOYRRNR..",
+  "..RRRRYYYRRRR..",
+  ".TTTTTTTTTTTTT.",
+  ".TTTTTTTTTTTTT.",
+  ".TTTTWWTWWTTTT.",
+  ".TTTTWWWWWTTTT.",
+  ".TTTTTWWWTTTTT.",
+  ".TTTTTTWTTTTTT.",
+  ".TTTTTTTTTTTTT.",
+  ".TTTTTTTTTTTTT.",
+  "..............."
+ ],
+ "roteiro": "Eu prometi que não ia comprar mais fio. Mas era uma cor linda! E tava me olhando! E eu nem tenho esse tom... quer dizer, tenho três parecidos. Quem entra só pra dar uma olhadinha e sai com a sacola cheia? Confessa aqui!",
+ "legenda": "“Eu não preciso de mais fio”\n\n👉 Confessa: quantos novelos você tem guardados?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 15 x 13 pontos\n🎨 Cores: Turquesa (91), Amarelo bebê (62), Rosa choque (18), Branco (13), Amarelo (8), Rosa claro (2), Laranja (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/mais-fio.mp3",
+ "duracaoAudio": 14.34,
+ "falas": [
+  {
+   "t": "Eu prometi que não ia comprar",
+   "a": 0.0,
+   "b": 1.35
+  },
+  {
+   "t": "mais fio.",
+   "a": 1.35,
+   "b": 2.18
+  },
+  {
+   "t": "Mas era uma cor linda!",
+   "a": 2.18,
+   "b": 3.91
+  },
+  {
+   "t": "E tava me olhando!",
+   "a": 3.91,
+   "b": 5.46
+  },
+  {
+   "t": "E eu nem tenho esse tom...",
+   "a": 5.46,
+   "b": 7.15
+  },
+  {
+   "t": "quer dizer, tenho três",
+   "a": 7.15,
+   "b": 8.42
+  },
+  {
+   "t": "parecidos.",
+   "a": 8.42,
+   "b": 9.64
+  },
+  {
+   "t": "Quem entra só pra dar uma",
+   "a": 9.64,
+   "b": 11.17
+  },
+  {
+   "t": "olhadinha e sai com a sacola",
+   "a": 11.17,
+   "b": 12.82
+  },
+  {
+   "t": "cheia?",
+   "a": 12.82,
+   "b": 13.24
+  },
+  {
+   "t": "Confessa aqui!",
+   "a": 13.24,
+   "b": 14.34
+  }
+ ]
+}

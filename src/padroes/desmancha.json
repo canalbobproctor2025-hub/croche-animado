@@ -1,0 +1,101 @@
+{
+ "id": "desmancha",
+ "titulo": "Vai desmanchar? de Crochê",
+ "capa": "Vai desmanchar?",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "Quando o erro foi 10 carreiras atrás...",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....KKKKK.....",
+  "...KKYYYYYKK...",
+  "..KYYYYYYYYYK..",
+  "..KYYYYYYYYYK..",
+  ".KYYKYYYYYKYYK.",
+  ".KYYKYYYYYKYYK.",
+  ".KYYCYYYYYCYYK.",
+  ".KYYCYYYYYCYYK.",
+  ".KYYCYKKKYCYYK.",
+  "..KYCKYYYKCYK..",
+  "..KYYYYYYYYYK..",
+  "...KKYYYYYKK...",
+  ".....KKKKK.....",
+  "..............."
+ ],
+ "roteiro": "Aquele momento em que você descobre um erro... dez carreiras atrás! Você respira fundo, olha pro teto, e pensa: será que alguém vai perceber? Me conta a verdade: você desmancha tudo, ou finge que não viu?",
+ "legenda": "Quando o erro foi 10 carreiras atrás...\n\n👉 Você desmancha ou finge que não viu? 😂\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Azul bebê (88), Amarelo (84), Roxo escuro (45), Azul-céu (8)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/desmancha.mp3",
+ "duracaoAudio": 14.487,
+ "falas": [
+  {
+   "t": "Aquele momento em que você",
+   "a": 0.0,
+   "b": 1.69
+  },
+  {
+   "t": "descobre um erro...",
+   "a": 1.69,
+   "b": 3.04
+  },
+  {
+   "t": "dez carreiras atrás!",
+   "a": 3.04,
+   "b": 5.2
+  },
+  {
+   "t": "Você respira fundo,",
+   "a": 5.2,
+   "b": 6.71
+  },
+  {
+   "t": "olha pro teto, e pensa:",
+   "a": 6.71,
+   "b": 8.37
+  },
+  {
+   "t": "será que alguém vai perceber?",
+   "a": 8.37,
+   "b": 10.29
+  },
+  {
+   "t": "Me conta a verdade:",
+   "a": 10.29,
+   "b": 11.61
+  },
+  {
+   "t": "você desmancha tudo,",
+   "a": 11.61,
+   "b": 13.01
+  },
+  {
+   "t": "ou finge que não viu?",
+   "a": 13.01,
+   "b": 14.49
+  }
+ ]
+}

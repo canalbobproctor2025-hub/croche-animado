@@ -1,0 +1,99 @@
+{
+ "id": "taca",
+ "titulo": "Brinde de Crochê",
+ "capa": "Brinde",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Um brinde às crocheteiras!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".............",
+  ".Y..Y...Y..Y.",
+  "....Y.Y.Y....",
+  "..KKKKKKKKK..",
+  "..KWWWWWWWK..",
+  "..KYYYYYYYK..",
+  "..KYWYYYWYK..",
+  "..KYYYYYYYK..",
+  "...KYYWYYK...",
+  "...KYYYYYK...",
+  "....KYYYK....",
+  ".....KKK.....",
+  "......K......",
+  "......K......",
+  "......K......",
+  "....KKKKK....",
+  "...KKKKKKK...",
+  "............."
+ ],
+ "roteiro": "Um brinde a você, que desmanchou, tentou de novo e não desistiu do crochê! Essa tacinha tem 13 pontos por 18 carreiras e combina com porta-copo de festa. Marca aquela amiga crocheteira que merece esse brinde!",
+ "legenda": "Um brinde às crocheteiras! 🧶✨\n\n👉 Qual amiga crocheteira merece esse brinde?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 13 x 18 pontos\n🎨 Cores: Lilás (145), Roxo escuro (41), Amarelo (38), Branco (10)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/taca.mp3",
+ "duracaoAudio": 14.228,
+ "falas": [
+  {
+   "t": "Um brinde a você,",
+   "a": 0.06,
+   "b": 1.24
+  },
+  {
+   "t": "que desmanchou, tentou de novo",
+   "a": 1.24,
+   "b": 3.27
+  },
+  {
+   "t": "e não desistiu do crochê!",
+   "a": 3.27,
+   "b": 5.09
+  },
+  {
+   "t": "Essa tacinha tem 13 pontos por",
+   "a": 5.09,
+   "b": 7.45
+  },
+  {
+   "t": "18 carreiras e combina com",
+   "a": 7.45,
+   "b": 9.63
+  },
+  {
+   "t": "porta-copo de festa.",
+   "a": 9.63,
+   "b": 11.21
+  },
+  {
+   "t": "Marca aquela amiga crocheteira",
+   "a": 11.21,
+   "b": 12.74
+  },
+  {
+   "t": "que merece esse brinde!",
+   "a": 12.74,
+   "b": 14.23
+  }
+ ]
+}

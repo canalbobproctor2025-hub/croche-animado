@@ -14,7 +14,9 @@ export const Capa: React.FC<Padrao> = (p) => {
   const gw = s * W;
   const gh = s * H;
   const pad = 36;
-  const titulo = p.capa ?? p.titulo;
+  const adivinha = p.formato === 'adivinha';
+  const titulo = adivinha ? 'O que é?' : p.capa ?? p.titulo;
+  const raio = Math.ceil(H * 0.45);
   return (
     <AbsoluteFill style={{fontFamily, background: `linear-gradient(160deg, ${p.fundo.join(', ')})`}}>
       <div style={{position: 'absolute', top: 280, width: '100%', textAlign: 'center'}}>
@@ -30,12 +32,12 @@ export const Capa: React.FC<Padrao> = (p) => {
             boxShadow: '0 8px 0 rgba(0,0,0,0.15)',
           }}
         >
-          🧶 GRÁFICO PONTO A PONTO
+          {p.selo ?? '🧶 GRÁFICO PONTO A PONTO'}
         </div>
         <div
           style={{
             marginTop: 26,
-            fontSize: titulo.length > 12 ? 120 : 150,
+            fontSize: p.formato && titulo.length > 15 ? 92 : titulo.length > 12 ? 120 : 150,
             lineHeight: 1,
             fontWeight: 700,
             color: 'white',
@@ -66,6 +68,23 @@ export const Capa: React.FC<Padrao> = (p) => {
                 <Ponto key={`${x}-${y}`} x={x * s} y={y * s} s={s} hex={p.cores[ch].hex} />
               )),
             )}
+            {/* adivinha: esconde a parte de cima para não entregar a resposta */}
+            {adivinha && (
+              <>
+                <rect x={-10} y={-10} width={gw + 20} height={s * (H - raio) + 10} rx={20} fill="#7B2FF7" />
+                <text x={gw / 2} y={(s * (H - raio)) / 2} textAnchor="middle" dominantBaseline="central" fontSize={s * (H - raio) * 0.8} fontWeight={700} fill="#FFE600" fontFamily={fontFamily}>
+                  ?
+                </text>
+              </>
+            )}
+            {p.rotulos?.map((r) => (
+              <g key={r.t}>
+                <circle cx={r.x * s} cy={r.y * s} r={44} fill="#FF2E93" stroke="white" strokeWidth={7} />
+                <text x={r.x * s} y={r.y * s + 2} textAnchor="middle" dominantBaseline="central" fontSize={56} fontWeight={700} fill="white" fontFamily={fontFamily}>
+                  {r.t}
+                </text>
+              </g>
+            ))}
           </g>
         </svg>
       </div>

@@ -1,0 +1,103 @@
+{
+ "id": "tulipa",
+ "titulo": "Tulipa de Crochê",
+ "capa": "Tulipa",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Flor que nunca murcha!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "...........",
+  ".R...R...R.",
+  ".RR.RRR.RR.",
+  ".RRRRRRRRR.",
+  ".RRNRRRNRR.",
+  ".RRRRRRRRR.",
+  "..RRRRRRR..",
+  "...RRRRR...",
+  ".....G.....",
+  ".....G.....",
+  ".G...G...G.",
+  ".GG..G..GG.",
+  "..GG.G.GG..",
+  "..GGGGGGG..",
+  "...GGGGG...",
+  ".....G.....",
+  "..........."
+ ],
+ "roteiro": "Uma flor que nunca murcha e não precisa de água! Essa tulipa tem só 11 pontos de largura por 17 carreiras, perfeita pra marcador de página. Faz com rosa, ou com a cor favorita de quem vai ganhar. Pra quem você daria essa?",
+ "legenda": "Flor que nunca murcha! 🧶✨\n\n👉 Pra quem você daria essa flor?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 11 x 17 pontos\n🎨 Cores: Amarelo bebê (110), Rosa choque (47), Verde (28), Rosa claro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/tulipa.mp3",
+ "duracaoAudio": 13.515,
+ "falas": [
+  {
+   "t": "Uma flor que nunca murcha e",
+   "a": 0.04,
+   "b": 1.19
+  },
+  {
+   "t": "não precisa de água!",
+   "a": 1.19,
+   "b": 2.41
+  },
+  {
+   "t": "Essa tulipa tem só 11 pontos",
+   "a": 2.41,
+   "b": 3.95
+  },
+  {
+   "t": "de largura por 17 carreiras,",
+   "a": 3.95,
+   "b": 5.61
+  },
+  {
+   "t": "perfeita pra marcador de",
+   "a": 5.61,
+   "b": 6.85
+  },
+  {
+   "t": "página.",
+   "a": 6.85,
+   "b": 7.49
+  },
+  {
+   "t": "Faz com rosa, ou com a cor",
+   "a": 7.49,
+   "b": 9.9
+  },
+  {
+   "t": "favorita de quem vai ganhar.",
+   "a": 9.9,
+   "b": 12.05
+  },
+  {
+   "t": "Pra quem você daria essa?",
+   "a": 12.05,
+   "b": 13.51
+  }
+ ]
+}

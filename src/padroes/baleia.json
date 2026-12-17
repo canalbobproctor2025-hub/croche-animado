@@ -1,0 +1,100 @@
+{
+ "id": "baleia",
+ "titulo": "Baleia de Crochê",
+ "capa": "Baleia",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Baleia pra quarto de criança!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  }
+ },
+ "linhas": [
+  "..................",
+  ".....C.C..........",
+  "......C...........",
+  "......C.......B.B.",
+  "....BBBBB.....BBB.",
+  "...BBBBBBB.....B..",
+  "..BBBBBBBBB...BB..",
+  ".BBBBBBBBBBBBBBB..",
+  ".BKBBBBBBBBBBBBB..",
+  ".BBBBBBBBBBBBBB...",
+  ".CCCCCBBBBBBBB....",
+  "..CCCCCCCBBBB.....",
+  "...CCCCCCCC.......",
+  ".................."
+ ],
+ "roteiro": "Essa baleinha vai direto pro quarto das crianças! São 18 pontos por 14 carreiras, só com dois azuis e o olhinho escuro. Até o esguicho de água aparece, olha lá em cima! Salva pra fazer num quadrinho ou numa almofada!",
+ "legenda": "Baleia pra quarto de criança! 🧶✨\n\n👉 Quadrinho ou almofada?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 18 x 14 pontos\n🎨 Cores: Amarelo bebê (143), Azul (84), Azul-céu (24), Roxo escuro (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/baleia.mp3",
+ "duracaoAudio": 12.738,
+ "falas": [
+  {
+   "t": "Essa baleinha vai direto pro",
+   "a": 0.03,
+   "b": 1.46
+  },
+  {
+   "t": "quarto das crianças!",
+   "a": 1.46,
+   "b": 2.49
+  },
+  {
+   "t": "São 18 pontos por 14",
+   "a": 2.49,
+   "b": 4.13
+  },
+  {
+   "t": "carreiras, só com dois azuis e",
+   "a": 4.13,
+   "b": 5.83
+  },
+  {
+   "t": "o olhinho escuro.",
+   "a": 5.83,
+   "b": 7.17
+  },
+  {
+   "t": "Até o esguicho de água",
+   "a": 7.17,
+   "b": 8.53
+  },
+  {
+   "t": "aparece, olha lá em cima!",
+   "a": 8.53,
+   "b": 10.07
+  },
+  {
+   "t": "Salva pra fazer num quadrinho",
+   "a": 10.07,
+   "b": 11.75
+  },
+  {
+   "t": "ou numa almofada!",
+   "a": 11.75,
+   "b": 12.74
+  }
+ ]
+}

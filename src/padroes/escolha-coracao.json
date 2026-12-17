@@ -1,0 +1,151 @@
+{
+ "id": "escolha-coracao",
+ "titulo": "Qual coração? de Crochê",
+ "capa": "Qual coração?",
+ "subtitulo": "👇 QUAL VOCÊ FARIA?",
+ "formato": "escolha",
+ "gancho": "Qual cor combina com você?",
+ "selo": "👇 QUAL VOCÊ FARIA?",
+ "cta": "Comenta o número! 👇",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".....................",
+  "..VVV.VVV...PPP.PPP..",
+  ".VVVVVVVVV.PPPPPPPPP.",
+  ".VWVVVVVWV.PWPPPPPWP.",
+  ".VVVVVVVVV.PPPPPPPPP.",
+  ".VVVVVVVVV.PPPPPPPPP.",
+  "..VVVVVVV...PPPPPPP..",
+  "...VVVVV.....PPPPP...",
+  "....VVV.......PPP....",
+  ".....V.........P.....",
+  ".....................",
+  "..TTT.TTT...OOO.OOO..",
+  ".TTTTTTTTT.OOOOOOOOO.",
+  ".TYTTTTTYT.OWOOOOOWO.",
+  ".TTTTTTTTT.OOOOOOOOO.",
+  ".TTTTTTTTT.OOOOOOOOO.",
+  "..TTTTTTT...OOOOOOO..",
+  "...TTTTT.....OOOOO...",
+  "....TTT.......OOO....",
+  ".....T.........O.....",
+  "....................."
+ ],
+ "roteiro": "Qual coração é a sua cara? O um é vermelho, dos apaixonados. O dois é roxo, dos criativos. O três é turquesa, dos tranquilos. E o quatro é laranja, de quem tá sempre animado! Comenta seu número, e marca quem é o contrário de você!",
+ "legenda": "Qual cor combina com você?\n\n👉 Apaixonada, criativa, tranquila ou animada?\n\nComenta o número do seu preferido e manda pra uma amiga escolher também! 💬\n\n📐 Gráfico: 21 x 21 pontos\n🎨 Cores: Creme (209), Vermelho (56), Roxo (56), Turquesa (56), Laranja (56), Branco (6), Amarelo (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "rotulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "t": "1"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "t": "2"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "t": "3"
+  },
+  {
+   "x": 21,
+   "y": 21,
+   "t": "4"
+  }
+ ],
+ "audio": "narracao/escolha-coracao.mp3",
+ "duracaoAudio": 16.369,
+ "falas": [
+  {
+   "t": "Qual coração é a sua cara?",
+   "a": 0.0,
+   "b": 2.27
+  },
+  {
+   "t": "O um é vermelho, dos",
+   "a": 2.27,
+   "b": 4.18
+  },
+  {
+   "t": "apaixonados.",
+   "a": 4.18,
+   "b": 5.06
+  },
+  {
+   "t": "O dois é roxo, dos criativos.",
+   "a": 5.06,
+   "b": 7.32
+  },
+  {
+   "t": "O três é turquesa,",
+   "a": 7.32,
+   "b": 8.47
+  },
+  {
+   "t": "dos tranquilos.",
+   "a": 8.47,
+   "b": 9.67
+  },
+  {
+   "t": "E o quatro é laranja,",
+   "a": 9.67,
+   "b": 11.46
+  },
+  {
+   "t": "de quem tá sempre animado!",
+   "a": 11.46,
+   "b": 13.29
+  },
+  {
+   "t": "Comenta seu número,",
+   "a": 13.29,
+   "b": 14.34
+  },
+  {
+   "t": "e marca quem é o contrário de",
+   "a": 14.34,
+   "b": 16.13
+  },
+  {
+   "t": "você!",
+   "a": 16.13,
+   "b": 16.37
+  }
+ ]
+}

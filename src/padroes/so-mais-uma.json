@@ -1,0 +1,107 @@
+{
+ "id": "so-mais-uma",
+ "titulo": "Só mais uma carreira de Crochê",
+ "capa": "Só mais uma carreira",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "“Só mais uma carreira...”",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Lilás",
+   "hex": "#EBDDFF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..VV.......VV..",
+  ".VVVKKKKKKKVVV.",
+  ".VVKWWWWWWWKVV.",
+  "..KWWWWKWWWWK..",
+  "..KWWWWKWWWWK..",
+  ".KWWWWWKWWWWWK.",
+  ".KWWWWWKKKKWWK.",
+  ".KWWWWWWWWWWWK.",
+  ".KWWWWWWWWWWWK.",
+  "..KWWWWWWWWWK..",
+  "..KWWWWWWWWWK..",
+  "...KWWWWWWWK...",
+  "...KKKKKKKKK...",
+  "..KK.......KK..",
+  "..............."
+ ],
+ "roteiro": "Só mais uma carreira e eu vou dormir. Aí você olha o relógio... e são três da manhã! Quem mais é assim? A gente não faz crochê, é o crochê que faz a gente perder a hora. Marca a amiga que também mente pra si mesma!",
+ "legenda": "“Só mais uma carreira...”\n\n👉 Até que horas você já ficou acordada fazendo crochê?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Lilás (92), Branco (87), Roxo escuro (47), Vermelho (14)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/so-mais-uma.mp3",
+ "duracaoAudio": 13.532,
+ "falas": [
+  {
+   "t": "Só mais uma carreira e eu vou",
+   "a": 0.04,
+   "b": 1.49
+  },
+  {
+   "t": "dormir.",
+   "a": 1.49,
+   "b": 2.02
+  },
+  {
+   "t": "Aí você olha o relógio...",
+   "a": 2.02,
+   "b": 3.79
+  },
+  {
+   "t": "e são três da manhã!",
+   "a": 3.79,
+   "b": 5.36
+  },
+  {
+   "t": "Quem mais é assim?",
+   "a": 5.36,
+   "b": 7.23
+  },
+  {
+   "t": "A gente não faz crochê,",
+   "a": 7.23,
+   "b": 8.37
+  },
+  {
+   "t": "é o crochê que faz a gente",
+   "a": 8.37,
+   "b": 9.6
+  },
+  {
+   "t": "perder a hora.",
+   "a": 9.6,
+   "b": 10.79
+  },
+  {
+   "t": "Marca a amiga que também mente",
+   "a": 10.79,
+   "b": 12.28
+  },
+  {
+   "t": "pra si mesma!",
+   "a": 12.28,
+   "b": 13.53
+  }
+ ]
+}

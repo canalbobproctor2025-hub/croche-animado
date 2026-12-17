@@ -1,0 +1,115 @@
+{
+ "id": "cafe-croche",
+ "titulo": "Café e crochê de Crochê",
+ "capa": "Café e crochê",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "Meu plano pra hoje:",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  }
+ },
+ "linhas": [
+  "................",
+  "....X...X.......",
+  ".....X...X......",
+  "....X...X.......",
+  "................",
+  ".KKKKKKKKKKK....",
+  ".KMMMMMMMMMKKK..",
+  ".KRRRRRRRRRK..K.",
+  ".KRRWWRWWRRK..K.",
+  ".KRRWWWWWRRK..K.",
+  ".KRRRWWWRRRKKK..",
+  ".KRRRRWRRRRK....",
+  "..KRRRRRRRK.....",
+  "...KKKKKKK......",
+  ".XXXXXXXXXXX....",
+  "................"
+ ],
+ "roteiro": "Meu plano pra hoje: café quentinho, crochê no colo e ninguém me chamando. Meu dia de verdade: o café esfriou, eu perdi a conta e já me chamaram quatro vezes! Se você também é do time café e crochê, deixa um coração aqui!",
+ "legenda": "Meu plano pra hoje:\n\n👉 Café, chá ou suco pra acompanhar o crochê?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 16 x 16 pontos\n🎨 Cores: Creme (139), Roxo escuro (39), Rosa choque (39), Cinza (17), Branco (13), Marrom (9)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/cafe-croche.mp3",
+ "duracaoAudio": 14.918,
+ "falas": [
+  {
+   "t": "Meu plano pra hoje:",
+   "a": 0.03,
+   "b": 1.18
+  },
+  {
+   "t": "café quentinho, crochê no colo",
+   "a": 1.18,
+   "b": 3.05
+  },
+  {
+   "t": "e ninguém me chamando.",
+   "a": 3.05,
+   "b": 5.25
+  },
+  {
+   "t": "Meu dia de verdade:",
+   "a": 5.25,
+   "b": 6.66
+  },
+  {
+   "t": "o café esfriou, eu perdi a",
+   "a": 6.66,
+   "b": 8.13
+  },
+  {
+   "t": "conta e já me chamaram quatro",
+   "a": 8.13,
+   "b": 9.52
+  },
+  {
+   "t": "vezes!",
+   "a": 9.52,
+   "b": 10.7
+  },
+  {
+   "t": "Se você também é do time café",
+   "a": 10.7,
+   "b": 12.17
+  },
+  {
+   "t": "e crochê, deixa um coração",
+   "a": 12.17,
+   "b": 14.57
+  },
+  {
+   "t": "aqui!",
+   "a": 14.57,
+   "b": 14.92
+  }
+ ]
+}

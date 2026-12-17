@@ -1,0 +1,162 @@
+{
+ "id": "escolha-borboleta",
+ "titulo": "Qual borboleta? de Crochê",
+ "capa": "Qual borboleta?",
+ "subtitulo": "👇 QUAL VOCÊ FARIA?",
+ "formato": "escolha",
+ "gancho": "Qual borboleta pousaria em você?",
+ "selo": "👇 QUAL VOCÊ FARIA?",
+ "cta": "Comenta o número! 👇",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "P": {
+   "nome": "Roxo",
+   "hex": "#8A3FFC"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".....................",
+  "....K.K.......K.K....",
+  ".RRR.K.RRR.BBB.K.BBB.",
+  ".RYRRKRRYR.BYBBKBBYB.",
+  ".RRRRKRRRR.BBBBKBBBB.",
+  "..RRRKRRR...BBBKBBB..",
+  ".PPPPKPPPP.CCCCKCCCC.",
+  ".PYPPKPPYP.CYCCKCCYC.",
+  ".PPP.K.PPP.CCC.K.CCC.",
+  ".....K.........K.....",
+  ".....................",
+  "....K.K.......K.K....",
+  ".OOO.K.OOO.GGG.K.GGG.",
+  ".OYOOKOOYO.GYGGKGGYG.",
+  ".OOOOKOOOO.GGGGKGGGG.",
+  "..OOOKOOO...GGGKGGG..",
+  ".VVVVKVVVV.LLLLKLLLL.",
+  ".VYVVKVVYV.LYLLKLLYL.",
+  ".VVV.K.VVV.LLL.K.LLL.",
+  ".....K.........K.....",
+  "....................."
+ ],
+ "roteiro": "Fecha o olho e imagina: uma borboleta pousou em você. De que cor ela é? Um, rosa com roxo. Dois, azul. Três, laranja com vermelho. Quatro, verdinha. Me conta o número, e salva, porque as quatro cabem no mesmo gráfico!",
+ "legenda": "Qual borboleta pousaria em você?\n\n👉 Qual das quatro pousou em você?\n\nComenta o número do seu preferido e manda pra uma amiga escolher também! 💬\n\n📐 Gráfico: 21 x 21 pontos\n🎨 Cores: Amarelo bebê (201), Roxo escuro (40), Rosa choque (26), Azul (26), Laranja (26), Verde (26), Roxo (20), Azul-céu (20), Vermelho (20), Verde-limão (20), Amarelo (16)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "rotulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "t": "1"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "t": "2"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "t": "3"
+  },
+  {
+   "x": 21,
+   "y": 21,
+   "t": "4"
+  }
+ ],
+ "audio": "narracao/escolha-borboleta.mp3",
+ "duracaoAudio": 17.783,
+ "falas": [
+  {
+   "t": "Fecha o olho e imagina:",
+   "a": 0.0,
+   "b": 1.37
+  },
+  {
+   "t": "uma borboleta pousou em você.",
+   "a": 1.37,
+   "b": 3.41
+  },
+  {
+   "t": "De que cor ela é?",
+   "a": 3.41,
+   "b": 4.73
+  },
+  {
+   "t": "Um, rosa com roxo.",
+   "a": 4.73,
+   "b": 6.88
+  },
+  {
+   "t": "Dois, azul.",
+   "a": 6.88,
+   "b": 8.83
+  },
+  {
+   "t": "Três, laranja com vermelho.",
+   "a": 8.83,
+   "b": 11.53
+  },
+  {
+   "t": "Quatro, verdinha.",
+   "a": 11.53,
+   "b": 13.64
+  },
+  {
+   "t": "Me conta o número,",
+   "a": 13.64,
+   "b": 14.48
+  },
+  {
+   "t": "e salva, porque as quatro",
+   "a": 14.48,
+   "b": 16.37
+  },
+  {
+   "t": "cabem no mesmo gráfico!",
+   "a": 16.37,
+   "b": 17.78
+  }
+ ]
+}

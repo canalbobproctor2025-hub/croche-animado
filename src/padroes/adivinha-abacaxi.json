@@ -1,0 +1,106 @@
+{
+ "id": "adivinha-abacaxi",
+ "titulo": "Abacaxi de Crochê",
+ "capa": "Abacaxi",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Que fruta é essa? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".............",
+  "...G..G..G...",
+  ".G.GG.G.GG.G.",
+  "..GGGGGGGGG..",
+  "...GGGGGGG...",
+  "....GGGGG....",
+  "...OYOYOYO...",
+  "..OYOYOYOYO..",
+  "..YOYOYOYOY..",
+  "..OYOYOYOYO..",
+  "..YOYOYOYOY..",
+  "..OYOYOYOYO..",
+  "...OYOYOYO...",
+  "....OYOYO....",
+  "............."
+ ],
+ "roteiro": "Que fruta tá nascendo aqui? Dica: ela usa coroa, mas não é rainha, e por fora espeta um pouquinho. Vai olhando o xadrezinho laranja e amarelo subir... Já descobriu? Comenta aí e marca alguém pra adivinhar também!",
+ "legenda": "Que fruta é essa? 🤔\n\n👉 Acertou a fruta antes da coroa aparecer?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 13 x 15 pontos\n🎨 Cores: Azul bebê (100), Laranja (34), Verde (31), Amarelo (30)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-abacaxi.mp3",
+ "duracaoAudio": 15.805,
+ "falas": [
+  {
+   "t": "Que fruta tá nascendo aqui?",
+   "a": 0.0,
+   "b": 2.2
+  },
+  {
+   "t": "Dica:",
+   "a": 2.2,
+   "b": 3.15
+  },
+  {
+   "t": "ela usa coroa, mas não é",
+   "a": 3.15,
+   "b": 5.28
+  },
+  {
+   "t": "rainha, e por fora espeta um",
+   "a": 5.28,
+   "b": 7.44
+  },
+  {
+   "t": "pouquinho.",
+   "a": 7.44,
+   "b": 8.27
+  },
+  {
+   "t": "Vai olhando o xadrezinho",
+   "a": 8.27,
+   "b": 9.76
+  },
+  {
+   "t": "laranja e amarelo subir...",
+   "a": 9.76,
+   "b": 11.4
+  },
+  {
+   "t": "Já descobriu?",
+   "a": 11.4,
+   "b": 12.74
+  },
+  {
+   "t": "Comenta aí e marca alguém pra",
+   "a": 12.74,
+   "b": 15.06
+  },
+  {
+   "t": "adivinhar também!",
+   "a": 15.06,
+   "b": 15.81
+  }
+ ]
+}

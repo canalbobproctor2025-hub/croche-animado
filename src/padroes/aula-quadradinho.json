@@ -1,0 +1,108 @@
+{
+ "id": "aula-quadradinho",
+ "titulo": "Como ler gráfico de Crochê",
+ "capa": "Como ler gráfico",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Como ler gráfico: Aula 1",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Creme",
+   "hex": "#FFF1DC"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  }
+ },
+ "linhas": [
+  "...........",
+  "..RRR.RRR..",
+  ".RRRRRRRRR.",
+  ".RNRRRRRNR.",
+  ".RRRRRRRRR.",
+  ".RRRRRRRRR.",
+  "..RRRRRRR..",
+  "...RRRRR...",
+  "....RRR....",
+  ".....R.....",
+  "..........."
+ ],
+ "roteiro": "Nunca entendeu gráfico de crochê? É mais fácil do que parece. Cada quadradinho é um ponto. Só isso! A cor do quadradinho é a cor do fio. Então esse coração tem 11 pontos em cada carreira, e 11 carreiras. Segue a página, que tem a aula dois!",
+ "legenda": "Como ler gráfico: Aula 1\n\n👉 Você já sabia ler gráfico ou aprendeu agora?\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 11 x 11 pontos\n🎨 Cores: Creme (63), Rosa choque (56), Rosa claro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-quadradinho.mp3",
+ "duracaoAudio": 17.966,
+ "falas": [
+  {
+   "t": "Nunca entendeu gráfico de",
+   "a": 0.0,
+   "b": 1.28
+  },
+  {
+   "t": "crochê?",
+   "a": 1.28,
+   "b": 2.41
+  },
+  {
+   "t": "É mais fácil do que parece.",
+   "a": 2.41,
+   "b": 3.77
+  },
+  {
+   "t": "Cada quadradinho é um ponto.",
+   "a": 3.77,
+   "b": 5.65
+  },
+  {
+   "t": "Só isso!",
+   "a": 5.65,
+   "b": 6.21
+  },
+  {
+   "t": "A cor do quadradinho é a cor",
+   "a": 6.21,
+   "b": 7.34
+  },
+  {
+   "t": "do fio.",
+   "a": 7.34,
+   "b": 8.46
+  },
+  {
+   "t": "Então esse coração tem 11",
+   "a": 8.46,
+   "b": 10.1
+  },
+  {
+   "t": "pontos em cada carreira,",
+   "a": 10.1,
+   "b": 12.26
+  },
+  {
+   "t": "e 11 carreiras.",
+   "a": 12.26,
+   "b": 14.63
+  },
+  {
+   "t": "Segue a página, que tem a aula",
+   "a": 14.63,
+   "b": 17.49
+  },
+  {
+   "t": "dois!",
+   "a": 17.49,
+   "b": 17.97
+  }
+ ]
+}

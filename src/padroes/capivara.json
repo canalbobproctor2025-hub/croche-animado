@@ -1,0 +1,106 @@
+{
+ "id": "capivara",
+ "titulo": "Capivara de Crochê",
+ "capa": "Capivara",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Capivara com laranja na cabeça!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  }
+ },
+ "linhas": [
+  "..................",
+  ".............G....",
+  "............OO....",
+  "............OO....",
+  "...........MMMMM..",
+  "...........MKMMMM.",
+  "...........MMMMMK.",
+  "....MMMMMMMMMMMMM.",
+  "...MMMMMMMMMMMMM..",
+  "..MMMMMMMMMMMM....",
+  "..MMMMMMMMMMMM....",
+  "..MMMMMMMMMMMM....",
+  "..MMMMMMMMMMMM....",
+  "...MM.MM..MM.MM...",
+  "...MM.MM..MM.MM...",
+  ".................."
+ ],
+ "roteiro": "O bicho mais tranquilo do Brasil, agora em crochê: capivara, com laranja na cabeça e tudo! São 18 pontos por 16 carreiras, e o corpo é quase todo marrom, bem fácil. Manda pra aquela amiga que nunca se estressa com nada!",
+ "legenda": "Capivara com laranja na cabeça! 🧶✨\n\n👉 Qual amiga é calma igual a capivara?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 18 x 16 pontos\n🎨 Cores: Verde bebê (176), Marrom (105), Laranja (4), Roxo escuro (2), Verde (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/capivara.mp3",
+ "duracaoAudio": 14.228,
+ "falas": [
+  {
+   "t": "O bicho mais tranquilo do",
+   "a": 0.03,
+   "b": 1.4
+  },
+  {
+   "t": "Brasil, agora em crochê:",
+   "a": 1.4,
+   "b": 3.03
+  },
+  {
+   "t": "capivara, com laranja na",
+   "a": 3.03,
+   "b": 4.81
+  },
+  {
+   "t": "cabeça e tudo!",
+   "a": 4.81,
+   "b": 5.96
+  },
+  {
+   "t": "São 18 pontos por 16",
+   "a": 5.96,
+   "b": 7.92
+  },
+  {
+   "t": "carreiras, e o corpo é quase",
+   "a": 7.92,
+   "b": 9.48
+  },
+  {
+   "t": "todo marrom, bem fácil.",
+   "a": 9.48,
+   "b": 11.41
+  },
+  {
+   "t": "Manda pra aquela amiga que",
+   "a": 11.41,
+   "b": 12.6
+  },
+  {
+   "t": "nunca se estressa com nada!",
+   "a": 12.6,
+   "b": 14.23
+  }
+ ]
+}

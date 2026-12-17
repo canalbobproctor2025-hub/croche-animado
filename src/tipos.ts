@@ -16,6 +16,13 @@ export type Padrao = {
   audio?: string;
   duracaoAudio?: number;
   roteiro?: string;
+  // formatos do lote 2 (sem formato = reel antigo)
+  formato?: 'aula' | 'humor' | 'adivinha' | 'escolha' | 'desenho';
+  gancho?: string; // texto grande na tela desde o primeiro quadro
+  selo?: string; // etiqueta da capa
+  cta?: string; // chamada final
+  rotulos?: {x: number; y: number; t: string}[]; // números sobre o gráfico (formato escolha)
+  falas?: {t: string; a: number; b: number}[]; // legenda da narração, em segundos
   // linhas do gráfico, de cima para baixo (a carreira 1 é a última linha)
   linhas: string[];
 };

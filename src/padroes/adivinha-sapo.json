@@ -1,0 +1,115 @@
+{
+ "id": "adivinha-sapo",
+ "titulo": "Sapinho de Crochê",
+ "capa": "Sapinho",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "O que vai aparecer aqui? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "..GGG.....GGG..",
+  ".GWWWG...GWWWG.",
+  ".GWKWGGGGGWKWG.",
+  ".GWWWGGGGGWWWG.",
+  ".GGGGGGGGGGGGG.",
+  ".GGGGGGGGGGGGG.",
+  ".GNGGGGGGGGGNG.",
+  ".GKGGGGGGGGGKG.",
+  "..GKKKKKKKKKG..",
+  "..GGGGGGGGGGG..",
+  "...LLLLLLLLL...",
+  "...LLLLLLLLL...",
+  "..GGLLLLLLLGG..",
+  ".GGG.GGGGG.GGG.",
+  "..............."
+ ],
+ "roteiro": "Duvido você adivinhar antes do final! Vou dar uma dica: ele adora chuva, vive pulando e canta a noite inteira. Olha os pontos aparecendo, de baixo pra cima... E aí, já sabe? Comenta rápido, antes de acabar!",
+ "legenda": "O que vai aparecer aqui? 🤔\n\n👉 Em qual carreira você descobriu?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Verde (100), Rosa bebê (84), Verde-limão (25), Branco (16), Roxo escuro (13), Rosa claro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-sapo.mp3",
+ "duracaoAudio": 13.328,
+ "falas": [
+  {
+   "t": "Duvido você adivinhar antes do",
+   "a": 0.01,
+   "b": 1.62
+  },
+  {
+   "t": "final!",
+   "a": 1.62,
+   "b": 2.32
+  },
+  {
+   "t": "Vou dar uma dica:",
+   "a": 2.32,
+   "b": 3.61
+  },
+  {
+   "t": "ele adora chuva, vive pulando",
+   "a": 3.61,
+   "b": 5.4
+  },
+  {
+   "t": "e canta a noite inteira.",
+   "a": 5.4,
+   "b": 7.08
+  },
+  {
+   "t": "Olha os pontos aparecendo,",
+   "a": 7.08,
+   "b": 8.54
+  },
+  {
+   "t": "de baixo pra cima...",
+   "a": 8.54,
+   "b": 10.13
+  },
+  {
+   "t": "E aí, já sabe?",
+   "a": 10.13,
+   "b": 11.46
+  },
+  {
+   "t": "Comenta rápido, antes de",
+   "a": 11.46,
+   "b": 13.08
+  },
+  {
+   "t": "acabar!",
+   "a": 13.08,
+   "b": 13.33
+  }
+ ]
+}

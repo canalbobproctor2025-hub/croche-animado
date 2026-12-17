@@ -1,0 +1,102 @@
+{
+ "id": "sino",
+ "titulo": "Sino de Natal de Crochê",
+ "capa": "Sino de Natal",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Um sino pra guardar e fazer!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#00C2B2",
+  "#2F6BFF",
+  "#8A3FFC"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".......R.......",
+  "....RR.R.RR....",
+  ".....RRRRR.....",
+  "......YYY......",
+  ".....YYYYY.....",
+  "....YYYYYYY....",
+  "....YYYYYYY....",
+  "....YYYYYYY....",
+  "...YYYYYYYYY...",
+  "...YYYYYYYYY...",
+  "..OOOOOOOOOOO..",
+  ".YYYYYYYYYYYYY.",
+  "......OOO......",
+  ".......O.......",
+  "..............."
+ ],
+ "roteiro": "Sininho dourado com laço rosa: simples, rápido e lindo! São 15 pontos por 16 carreiras, e quase tudo é amarelo, então tem pouca troca de cor. Ótimo pra quem tá começando. Salva esse gráfico e já separa o fio!",
+ "legenda": "Um sino pra guardar e fazer! 🧶✨\n\n👉 Já tem fio amarelo aí na sua caixinha?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Rosa bebê (154), Amarelo (60), Laranja (15), Rosa choque (11)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/sino.mp3",
+ "duracaoAudio": 14.62,
+ "falas": [
+  {
+   "t": "Sininho dourado com laço rosa:",
+   "a": 0.0,
+   "b": 2.41
+  },
+  {
+   "t": "simples, rápido e lindo!",
+   "a": 2.41,
+   "b": 4.69
+  },
+  {
+   "t": "São 15 pontos por 16",
+   "a": 4.69,
+   "b": 6.5
+  },
+  {
+   "t": "carreiras, e quase tudo é",
+   "a": 6.5,
+   "b": 7.89
+  },
+  {
+   "t": "amarelo, então tem pouca troca",
+   "a": 7.89,
+   "b": 9.47
+  },
+  {
+   "t": "de cor.",
+   "a": 9.47,
+   "b": 10.64
+  },
+  {
+   "t": "Ótimo pra quem tá começando.",
+   "a": 10.64,
+   "b": 12.47
+  },
+  {
+   "t": "Salva esse gráfico e já separa",
+   "a": 12.47,
+   "b": 14.11
+  },
+  {
+   "t": "o fio!",
+   "a": 14.11,
+   "b": 14.62
+  }
+ ]
+}

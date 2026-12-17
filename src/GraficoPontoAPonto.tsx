@@ -25,7 +25,10 @@ export const INICIO_VOZ = 12; // a narração começa em 0,4 s
 
 // Duração do reel: no mínimo 20,5 s; se a narração for longa, cresce para caber inteira + o final.
 export const duracaoDe = (p: Padrao) =>
-  p.duracaoAudio ? Math.max(DURACAO, INICIO_VOZ + Math.ceil(p.duracaoAudio * 30) + 75) : DURACAO;
+  // formatos novos: acaba junto com a voz (no "adivinha" a resposta só aparece depois que a voz termina)
+  p.formato && p.duracaoAudio
+    ? INICIO_VOZ + Math.ceil(p.duracaoAudio * 30) + (p.formato === 'adivinha' ? FINAL : 75)
+    : p.duracaoAudio ? Math.max(DURACAO, INICIO_VOZ + Math.ceil(p.duracaoAudio * 30) + 75) : DURACAO;
 
 type Celula = {x: number; y: number; ch: string; carreira: number; ponto: number};
 
@@ -140,6 +143,12 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
   const atualIdx = Math.max(0, Math.min(n - 1, Math.floor(progresso)));
   const atual = ordem[atualIdx];
   const terminou = frame >= INTRO + PREENCHER;
+  const novo = Boolean(p.formato);
+  const adivinha = p.formato === 'adivinha';
+  // formatos novos: o resultado pronto aparece no começo e se desfaz antes da agulha entrar
+  const previa = novo && !adivinha && frame < INTRO;
+  const tempoVoz = (frame - INICIO_VOZ) / fps;
+  const fala = p.falas?.find((f, i) => tempoVoz >= f.a && tempoVoz < (p.falas?.[i + 1]?.a ?? f.b + 0.4));
   const inicioFinal = INTRO + PREENCHER;
 
   // posição suave da agulha
@@ -156,8 +165,8 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
     if (i < feitos) contagem[c.ch].feito++;
   });
 
-  const entradaTitulo = spring({frame, fps, config: {damping: 10, mass: 0.7}});
-  const entradaCard = spring({frame: frame - 12, fps, config: {damping: 13}});
+  const entradaTitulo = novo ? 1 : spring({frame, fps, config: {damping: 10, mass: 0.7}});
+  const entradaCard = novo ? 1 : spring({frame: frame - 12, fps, config: {damping: 13}});
   const pulso = terminou
     ? 1 + 0.05 * spring({frame: frame - inicioFinal, fps, config: {damping: 6}})
     : 1;
@@ -182,7 +191,55 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
         }
       />
 
+      {/* Gancho + legenda da narração (formatos novos) */}
+      {novo && (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              top: 80,
+              height: 176,
+              left: 50,
+              right: 50,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              textAlign: 'center',
+              fontSize: (p.gancho ?? '').length > 22 || (terminou && adivinha) ? 76 : 88,
+              fontWeight: 700,
+              lineHeight: 1.06,
+              color: 'white',
+              textShadow: '0 5px 0 rgba(0,0,0,0.3), 0 12px 30px rgba(0,0,0,0.3)',
+              transform: `scale(${1 + 0.05 * Math.max(0, 1 - frame / 12)})`,
+              textWrap: 'balance',
+            }}
+          >
+            {adivinha && terminou ? `Era: ${p.capa}!` : p.gancho}
+          </div>
+          {fala && (
+            <div style={{position: 'absolute', top: 272, width: '100%', textAlign: 'center'}}>
+              <span
+                style={{
+                  display: 'inline-block',
+                  padding: '10px 32px',
+                  borderRadius: 24,
+                  background: '#FFE600',
+                  color: '#2B1140',
+                  fontSize: 46,
+                  fontWeight: 700,
+                  whiteSpace: 'nowrap',
+                  boxShadow: '0 7px 0 rgba(0,0,0,0.2)',
+                }}
+              >
+                {fala.t}
+              </span>
+            </div>
+          )}
+        </>
+      )}
+
       {/* Título */}
+      {!novo && (
       <div
         style={{
           position: 'absolute',
@@ -221,6 +278,7 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
           {p.subtitulo}
         </div>
       </div>
+      )}
 
       {/* Contadores */}
       <div
@@ -309,8 +367,38 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
                 </text>
               );
             })}
+            {/* resultado pronto, mostrado no começo */}
+            {previa &&
+              ordem.map((c, i) => (
+                <Ponto
+                  key={`r${i}`}
+                  x={c.x * s}
+                  y={c.y * s}
+                  s={s}
+                  hex={p.cores[c.ch].hex}
+                  escala={interpolate(frame, [26 + (c.y / H) * 10, 34 + (c.y / H) * 10], [1, 0], {
+                    extrapolateLeft: 'clamp',
+                    extrapolateRight: 'clamp',
+                  })}
+                />
+              ))}
+            {adivinha && frame < INTRO + 30 && (
+              <text
+                x={gw / 2}
+                y={gh / 2}
+                textAnchor="middle"
+                dominantBaseline="central"
+                fontSize={Math.min(gw, gh) * 0.8 * (1 + 0.04 * Math.sin(frame / 4))}
+                fontWeight={700}
+                fill="#FF2E93"
+                fontFamily={fontFamily}
+                opacity={interpolate(frame, [INTRO + 10, INTRO + 30], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+              >
+                ?
+              </text>
+            )}
             {/* pontos feitos */}
-            {ordem.slice(0, feitos).map((c, i) => {
+            {ordem.slice(0, frame < INTRO && novo ? 0 : feitos).map((c, i) => {
               const ini = INTRO + i * porPonto;
               const esc = interpolate(frame, [ini, ini + 7], [0, 1], {
                 extrapolateLeft: 'clamp',
@@ -319,6 +407,14 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
               });
               return <Ponto key={i} x={c.x * s} y={c.y * s} s={s} hex={p.cores[c.ch].hex} escala={esc} />;
             })}
+            {p.rotulos?.map((r) => (
+              <g key={r.t}>
+                <circle cx={r.x * s} cy={r.y * s} r={44} fill="#FF2E93" stroke="white" strokeWidth={7} />
+                <text x={r.x * s} y={r.y * s + 2} textAnchor="middle" dominantBaseline="central" fontSize={56} fontWeight={700} fill="white" fontFamily={fontFamily}>
+                  {r.t}
+                </text>
+              </g>
+            ))}
             {/* agulha */}
             {!terminou && frame >= INTRO && (
               <Agulha x={ax + s * 0.25} y={ay + s * 0.1} s={s} angulo={28 + Math.sin(frame / 2.2) * 8} />
@@ -336,9 +432,9 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          gap: 18,
+          gap: novo ? 12 : 18,
           padding: '0 60px',
-          opacity: entradaCard,
+          opacity: novo && terminou ? 0 : entradaCard,
         }}
       >
         {Object.entries(contagem).map(([ch, v]) => (
@@ -348,16 +444,16 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
               display: 'flex',
               alignItems: 'center',
               gap: 14,
-              padding: '10px 24px 10px 12px',
+              padding: novo ? '6px 20px 6px 8px' : '10px 24px 10px 12px',
               borderRadius: 999,
               background: 'rgba(255,255,255,0.92)',
-              fontSize: 34,
+              fontSize: novo ? 28 : 34,
               fontWeight: 700,
               color: '#3b2a4d',
               outline: atual.ch === ch && !terminou ? '5px solid #FFE600' : 'none',
             }}
           >
-            <div style={{width: 46, height: 46, borderRadius: 999, background: p.cores[ch].hex, border: '3px solid rgba(0,0,0,0.15)'}} />
+            <div style={{width: novo ? 36 : 46, height: novo ? 36 : 46, borderRadius: 999, background: p.cores[ch].hex, border: '3px solid rgba(0,0,0,0.15)'}} />
             {p.cores[ch].nome} · {v.feito}
           </div>
         ))}
@@ -382,12 +478,13 @@ export const GraficoPontoAPonto: React.FC<Padrao> = (p) => {
               borderRadius: 40,
               background: '#FF2E93',
               color: 'white',
-              fontSize: 60,
+              fontSize: novo ? 52 : 60,
+              whiteSpace: 'nowrap',
               fontWeight: 700,
               boxShadow: '0 10px 0 #B0005F',
             }}
           >
-            Salve pra fazer depois! 💖
+            {p.cta ?? 'Salve pra fazer depois! 💖'}
           </div>
         </div>
       )}

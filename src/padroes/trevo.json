@@ -1,0 +1,102 @@
+{
+ "id": "trevo",
+ "titulo": "Trevo da Sorte de Crochê",
+ "capa": "Trevo da Sorte",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Crochê da sorte! Salva esse",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  }
+ },
+ "linhas": [
+  "...............",
+  ".....GG.GG.....",
+  ".....GGGGG.....",
+  "..GG.GGGGG.GG..",
+  ".GGGG.GGG.GGGG.",
+  ".GGGGG.L.GGGGG.",
+  "..GGGLLLLLGGG..",
+  ".GGGGG.L.GGGGG.",
+  ".GGGG.GGG.GGGG.",
+  "..GG.GGGGG.GG..",
+  ".....GGGGG.....",
+  ".....GG.GG.....",
+  ".......L.......",
+  ".......L.......",
+  "..............."
+ ],
+ "roteiro": "Trevo de quatro folhas, pra dar sorte o ano inteiro! São 15 pontos por 15 carreiras, só com dois tons de verde. Fica lindo em chaveiro, e é um presentinho que cabe em qualquer bolso. Manda pra quem tá precisando de sorte!",
+ "legenda": "Crochê da sorte! Salva esse 🧶✨\n\n👉 Pra quem você daria esse trevo da sorte?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Amarelo bebê (132), Verde (84), Verde-limão (9)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/trevo.mp3",
+ "duracaoAudio": 13.439,
+ "falas": [
+  {
+   "t": "Trevo de quatro folhas,",
+   "a": 0.0,
+   "b": 1.37
+  },
+  {
+   "t": "pra dar sorte o ano inteiro!",
+   "a": 1.37,
+   "b": 3.08
+  },
+  {
+   "t": "São 15 pontos por 15",
+   "a": 3.08,
+   "b": 4.61
+  },
+  {
+   "t": "carreiras, só com dois tons de",
+   "a": 4.61,
+   "b": 6.64
+  },
+  {
+   "t": "verde.",
+   "a": 6.64,
+   "b": 7.25
+  },
+  {
+   "t": "Fica lindo em chaveiro,",
+   "a": 7.25,
+   "b": 8.39
+  },
+  {
+   "t": "e é um presentinho que cabe em",
+   "a": 8.39,
+   "b": 9.89
+  },
+  {
+   "t": "qualquer bolso.",
+   "a": 9.89,
+   "b": 11.16
+  },
+  {
+   "t": "Manda pra quem tá precisando",
+   "a": 11.16,
+   "b": 12.84
+  },
+  {
+   "t": "de sorte!",
+   "a": 12.84,
+   "b": 13.44
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "margarida",
+ "titulo": "Margarida de Crochê",
+ "capa": "Margarida",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Margarida fácil: salva esse gráfico!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#FF7A00",
+  "#F0263C",
+  "#FF2E93"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde",
+   "hex": "#1FA463"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "......WWW......",
+  "..WW..WWW..WW..",
+  "..WWW.WWW.WWW..",
+  "...WWWWWWWWW...",
+  "....WWYYYWW....",
+  ".WWWWYYYYYWWWW.",
+  ".WWWWYYOYYWWWW.",
+  ".WWWWYYYYYWWWW.",
+  "....WWYYYWW....",
+  "...WWWWWWWWW...",
+  "..WWW.WWW.WWW..",
+  "..WW..WWW..WW..",
+  "......WWW......",
+  "..............."
+ ],
+ "roteiro": "Tem flor mais alegre do que margarida? Essa tem 15 pontos por 15 carreiras, com pétala branca e miolinho amarelo. Junta quatro iguais, e você tem uma almofada. Junta vinte, e vira manta! Salva agora, pra não perder no meio dos vídeos!",
+ "legenda": "Margarida fácil: salva esse gráfico! 🧶✨\n\n👉 Almofada ou manta de margaridas?\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Verde (116), Branco (88), Amarelo (20), Laranja (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/margarida.mp3",
+ "duracaoAudio": 14.339,
+ "falas": [
+  {
+   "t": "Tem flor mais alegre do que",
+   "a": 0.0,
+   "b": 1.8
+  },
+  {
+   "t": "margarida?",
+   "a": 1.8,
+   "b": 2.38
+  },
+  {
+   "t": "Essa tem 15 pontos por 15",
+   "a": 2.38,
+   "b": 4.31
+  },
+  {
+   "t": "carreiras, com pétala branca e",
+   "a": 4.31,
+   "b": 5.92
+  },
+  {
+   "t": "miolinho amarelo.",
+   "a": 5.92,
+   "b": 6.87
+  },
+  {
+   "t": "Junta quatro iguais,",
+   "a": 6.87,
+   "b": 7.89
+  },
+  {
+   "t": "e você tem uma almofada.",
+   "a": 7.89,
+   "b": 9.75
+  },
+  {
+   "t": "Junta vinte, e vira manta!",
+   "a": 9.75,
+   "b": 11.72
+  },
+  {
+   "t": "Salva agora, pra não perder no",
+   "a": 11.72,
+   "b": 13.53
+  },
+  {
+   "t": "meio dos vídeos!",
+   "a": 13.53,
+   "b": 14.34
+  }
+ ]
+}

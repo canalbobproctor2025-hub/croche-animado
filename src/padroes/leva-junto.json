@@ -1,0 +1,121 @@
+{
+ "id": "leva-junto",
+ "titulo": "Crochê no ônibus de Crochê",
+ "capa": "Crochê no ônibus",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "O crochê vai junto, sim!",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "..................",
+  "..KKKKKKKKKKKKKK..",
+  ".KYYYYYYYYYYYYYYK.",
+  ".KYCCYCCYCCYCCCYK.",
+  ".KYCCYCCYCCYCCCYK.",
+  ".KYCCYCCYCCYCCCYK.",
+  ".KYYYYYYYYYYYYYYK.",
+  ".KOOOOOOOOOOOOOOK.",
+  ".KYYYYYYYYYYYYWYK.",
+  ".KYYKKYYYYYKKYYYK.",
+  "..KKXXKKKKKXXKKK..",
+  "....KK.....KK.....",
+  ".................."
+ ],
+ "roteiro": "No ônibus, no médico, na fila do banco: a agulha vai junto! Crocheteira não espera, crocheteira adianta carreira. E sempre tem alguém que pergunta: ai, você que faz? Conta pra mim: qual o lugar mais estranho onde você já fez crochê?",
+ "legenda": "O crochê vai junto, sim!\n\n👉 Qual o lugar mais estranho onde você já fez crochê?\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 18 x 13 pontos\n🎨 Cores: Verde bebê (74), Amarelo (66), Roxo escuro (48), Azul-céu (27), Laranja (14), Cinza (4), Branco (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/leva-junto.mp3",
+ "duracaoAudio": 14.203,
+ "falas": [
+  {
+   "t": "No ônibus, no médico,",
+   "a": 0.0,
+   "b": 1.53
+  },
+  {
+   "t": "na fila do banco:",
+   "a": 1.53,
+   "b": 2.84
+  },
+  {
+   "t": "a agulha vai junto!",
+   "a": 2.84,
+   "b": 4.33
+  },
+  {
+   "t": "Crocheteira não espera,",
+   "a": 4.33,
+   "b": 5.57
+  },
+  {
+   "t": "crocheteira adianta carreira.",
+   "a": 5.57,
+   "b": 7.55
+  },
+  {
+   "t": "E sempre tem alguém que",
+   "a": 7.55,
+   "b": 8.79
+  },
+  {
+   "t": "pergunta:",
+   "a": 8.79,
+   "b": 9.07
+  },
+  {
+   "t": "ai, você que faz?",
+   "a": 9.07,
+   "b": 10.39
+  },
+  {
+   "t": "Conta pra mim:",
+   "a": 10.39,
+   "b": 11.46
+  },
+  {
+   "t": "qual o lugar mais estranho",
+   "a": 11.46,
+   "b": 12.59
+  },
+  {
+   "t": "onde você já fez crochê?",
+   "a": 12.59,
+   "b": 14.2
+  }
+ ]
+}

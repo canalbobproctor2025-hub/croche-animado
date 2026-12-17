@@ -1,0 +1,86 @@
+{
+ "id": "aula-vira",
+ "titulo": "Virou, mudou! de Crochê",
+ "capa": "Virou, mudou!",
+ "subtitulo": "📚 AULA GRÁTIS",
+ "formato": "aula",
+ "gancho": "Virou o trabalho, virou o lado! Aula 3",
+ "selo": "📚 AULA GRÁTIS",
+ "cta": "Siga pra próxima aula! 📚",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "T": {
+   "nome": "Turquesa",
+   "hex": "#00C2B2"
+  }
+ },
+ "linhas": [
+  "OOOOOOOOO",
+  "TTTTTTTTT",
+  "OOOOOOOOO",
+  "TTTTTTTTT",
+  "OOOOOOOOO",
+  "TTTTTTTTT",
+  "OOOOOOOOO",
+  "TTTTTTTTT"
+ ],
+ "roteiro": "Seu desenho sai ao contrário? Pode ser isso aqui! Quando você vira o trabalho, o lado da leitura também vira. Carreira turquesa, da direita pra esquerda. Carreira laranja, da esquerda pra direita. Acompanha a agulha e salva!",
+ "legenda": "Virou o trabalho, virou o lado! Aula 3\n\n👉 Isso já aconteceu com você? Conta aqui!\n\nSalve pra rever quando for treinar e siga a página: tem aula de crochê curtinha e de graça por aqui. 📚\n\n📐 Gráfico: 9 x 8 pontos\n🎨 Cores: Laranja (36), Turquesa (36)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/aula-vira.mp3",
+ "duracaoAudio": 14.179,
+ "falas": [
+  {
+   "t": "Seu desenho sai ao contrário?",
+   "a": 0.0,
+   "b": 1.79
+  },
+  {
+   "t": "Pode ser isso aqui!",
+   "a": 1.79,
+   "b": 3.15
+  },
+  {
+   "t": "Quando você vira o trabalho,",
+   "a": 3.15,
+   "b": 4.63
+  },
+  {
+   "t": "o lado da leitura também vira.",
+   "a": 4.63,
+   "b": 6.7
+  },
+  {
+   "t": "Carreira turquesa,",
+   "a": 6.7,
+   "b": 7.7
+  },
+  {
+   "t": "da direita pra esquerda.",
+   "a": 7.7,
+   "b": 9.27
+  },
+  {
+   "t": "Carreira laranja,",
+   "a": 9.27,
+   "b": 10.26
+  },
+  {
+   "t": "da esquerda pra direita.",
+   "a": 10.26,
+   "b": 11.86
+  },
+  {
+   "t": "Acompanha a agulha e salva!",
+   "a": 11.86,
+   "b": 14.18
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "adivinha-joaninha",
+ "titulo": "Joaninha de Crochê",
+ "capa": "Joaninha",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Pequenininha e de bolinhas! 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#8A3FFC",
+  "#FF2E93",
+  "#FF9BD0"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  "...............",
+  "...K.......K...",
+  "....K.....K....",
+  ".....KKKKK.....",
+  "....KWKKKWK....",
+  "...VVVVKVVVV...",
+  "..VVVVVKVVVVV..",
+  "..VKKVVKVVKKV..",
+  ".VVKKVVKVVKKVV.",
+  ".VVVVVVKVVVVVV.",
+  ".VVVVKVKVKVVVV.",
+  "..VKVVVKVVVKV..",
+  "..VVVVVKVVVVV..",
+  "...VVVVKVVVV...",
+  ".....VVKVV.....",
+  "..............."
+ ],
+ "roteiro": "Dizem que quando ela pousa em você, dá sorte! Já sabe quem é? Dica: é pequenininha, vermelha, e cheia de bolinhas pretas. Vai acompanhando cada carreira subir. Se você acertou, escreve o nome dela aqui embaixo!",
+ "legenda": "Pequenininha e de bolinhas! 🤔\n\n👉 Uma dessas já pousou em você?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 15 x 16 pontos\n🎨 Cores: Verde bebê (118), Vermelho (84), Roxo escuro (36), Branco (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-joaninha.mp3",
+ "duracaoAudio": 15.143,
+ "falas": [
+  {
+   "t": "Dizem que quando ela pousa em",
+   "a": 0.0,
+   "b": 1.59
+  },
+  {
+   "t": "você, dá sorte!",
+   "a": 1.59,
+   "b": 2.53
+  },
+  {
+   "t": "Já sabe quem é?",
+   "a": 2.53,
+   "b": 3.71
+  },
+  {
+   "t": "Dica:",
+   "a": 3.71,
+   "b": 4.45
+  },
+  {
+   "t": "é pequenininha, vermelha,",
+   "a": 4.45,
+   "b": 7.05
+  },
+  {
+   "t": "e cheia de bolinhas pretas.",
+   "a": 7.05,
+   "b": 9.45
+  },
+  {
+   "t": "Vai acompanhando cada carreira",
+   "a": 9.45,
+   "b": 11.6
+  },
+  {
+   "t": "subir.",
+   "a": 11.6,
+   "b": 12.46
+  },
+  {
+   "t": "Se você acertou, escreve o",
+   "a": 12.46,
+   "b": 13.97
+  },
+  {
+   "t": "nome dela aqui embaixo!",
+   "a": 13.97,
+   "b": 15.14
+  }
+ ]
+}

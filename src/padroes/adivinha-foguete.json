@@ -1,0 +1,125 @@
+{
+ "id": "adivinha-foguete",
+ "titulo": "Foguete de Crochê",
+ "capa": "Foguete",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Pra onde isso vai? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul-noite",
+   "hex": "#1B1F4B"
+  },
+  "B": {
+   "nome": "Azul",
+   "hex": "#2F6BFF"
+  },
+  "O": {
+   "nome": "Laranja",
+   "hex": "#FF7A00"
+  },
+  "V": {
+   "nome": "Vermelho",
+   "hex": "#F0263C"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  },
+  "X": {
+   "nome": "Cinza",
+   "hex": "#A7A7B8"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".............",
+  "......V......",
+  ".....VVV.....",
+  "....VVVVV....",
+  "....WWWWW....",
+  "....WWWWW....",
+  "....WBBBW....",
+  "....WBBBW....",
+  "....WWWWW....",
+  "...VWWWWWV...",
+  "..VVWWWWWVV..",
+  ".VVVWWWWWVVV.",
+  ".VV.XXXXX.VV.",
+  ".....OOO.....",
+  ".....YOY.....",
+  "......Y......",
+  "............."
+ ],
+ "roteiro": "Começa com fogo embaixo e termina lá no céu. O que é, o que é? Dica: criança ama, e quem viaja nele precisa de capacete! Olha com calma, carreira por carreira. Comenta sua resposta e chama uma criança pra adivinhar junto!",
+ "legenda": "Pra onde isso vai? 🤔\n\n👉 As crianças da sua casa acertaram?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 13 x 17 pontos\n🎨 Cores: Azul-noite (144), Branco (34), Vermelho (25), Azul (6), Cinza (5), Laranja (4), Amarelo (3)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-foguete.mp3",
+ "duracaoAudio": 14.814,
+ "falas": [
+  {
+   "t": "Começa com fogo embaixo e",
+   "a": 0.0,
+   "b": 1.08
+  },
+  {
+   "t": "termina lá no céu.",
+   "a": 1.08,
+   "b": 2.98
+  },
+  {
+   "t": "O que é, o que é?",
+   "a": 2.98,
+   "b": 4.54
+  },
+  {
+   "t": "Dica:",
+   "a": 4.54,
+   "b": 5.45
+  },
+  {
+   "t": "criança ama, e quem viaja nele",
+   "a": 5.45,
+   "b": 8.34
+  },
+  {
+   "t": "precisa de capacete!",
+   "a": 8.34,
+   "b": 10.01
+  },
+  {
+   "t": "Olha com calma, carreira por",
+   "a": 10.01,
+   "b": 11.36
+  },
+  {
+   "t": "carreira.",
+   "a": 11.36,
+   "b": 11.67
+  },
+  {
+   "t": "Comenta sua resposta e chama",
+   "a": 11.67,
+   "b": 12.91
+  },
+  {
+   "t": "uma criança pra adivinhar",
+   "a": 12.91,
+   "b": 14.25
+  },
+  {
+   "t": "junto!",
+   "a": 14.25,
+   "b": 14.81
+  }
+ ]
+}

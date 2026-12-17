@@ -1,0 +1,121 @@
+{
+ "id": "adivinha-dino",
+ "titulo": "Dinossauro de Crochê",
+ "capa": "Dinossauro",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Que bicho é esse? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#7B2FF7",
+  "#FF2E93",
+  "#FF7A00"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Amarelo bebê",
+   "hex": "#FFF4B8"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "W": {
+   "nome": "Branco",
+   "hex": "#FFFFFF"
+  }
+ },
+ "linhas": [
+  ".................",
+  ".........GGGGGG..",
+  ".........GGKGGGG.",
+  ".........GGGGGGG.",
+  ".........GGGWWWW.",
+  ".G.......GGGG....",
+  ".G......GGGGGGG..",
+  ".GG...GGGGGG..G..",
+  ".GGGGGGGGLLG.....",
+  "..GGGGGGGLLG.....",
+  "...GGGGGGLLG.....",
+  "....GGGGGLG......",
+  ".....GGG.GG......",
+  ".....GG...G......",
+  ".....GGG..GG.....",
+  "................."
+ ],
+ "roteiro": "Primeiro aparecem os pés, depois a cauda... que bicho é esse? Dica: ele é enorme, tem bracinho curto, e faz muito, muito tempo que ninguém vê um por aí! Comenta o nome dele, e salva o gráfico, porque vira uma blusa infantil linda!",
+ "legenda": "Que bicho é esse? 🤔\n\n👉 Acertou o bicho? Pra qual criança você faria?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 17 x 16 pontos\n🎨 Cores: Amarelo bebê (173), Verde (87), Verde-limão (7), Branco (4), Roxo escuro (1)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-dino.mp3",
+ "duracaoAudio": 13.168,
+ "falas": [
+  {
+   "t": "Primeiro aparecem os pés,",
+   "a": 0.0,
+   "b": 1.39
+  },
+  {
+   "t": "depois a cauda...",
+   "a": 1.39,
+   "b": 2.86
+  },
+  {
+   "t": "que bicho é esse?",
+   "a": 2.86,
+   "b": 4.0
+  },
+  {
+   "t": "Dica:",
+   "a": 4.0,
+   "b": 4.93
+  },
+  {
+   "t": "ele é enorme, tem bracinho",
+   "a": 4.93,
+   "b": 6.37
+  },
+  {
+   "t": "curto, e faz muito,",
+   "a": 6.37,
+   "b": 7.36
+  },
+  {
+   "t": "muito tempo que ninguém vê um",
+   "a": 7.36,
+   "b": 8.54
+  },
+  {
+   "t": "por aí!",
+   "a": 8.54,
+   "b": 9.26
+  },
+  {
+   "t": "Comenta o nome dele,",
+   "a": 9.26,
+   "b": 10.36
+  },
+  {
+   "t": "e salva o gráfico,",
+   "a": 10.36,
+   "b": 11.24
+  },
+  {
+   "t": "porque vira uma blusa infantil",
+   "a": 11.24,
+   "b": 12.92
+  },
+  {
+   "t": "linda!",
+   "a": 12.92,
+   "b": 13.17
+  }
+ ]
+}

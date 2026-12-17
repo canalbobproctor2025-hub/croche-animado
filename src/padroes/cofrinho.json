@@ -1,0 +1,115 @@
+{
+ "id": "cofrinho",
+ "titulo": "Valorize seu crochê de Crochê",
+ "capa": "Valorize seu crochê",
+ "subtitulo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "formato": "humor",
+ "gancho": "“Faz mais barato pra mim?”",
+ "selo": "😂 SÓ CROCHETEIRA ENTENDE",
+ "cta": "Marca a amiga crocheteira! 😂",
+ "fundo": [
+  "#00B85C",
+  "#8BE13A",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Azul bebê",
+   "hex": "#DDF3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "N": {
+   "nome": "Rosa claro",
+   "hex": "#FF9BD0"
+  },
+  "R": {
+   "nome": "Rosa choque",
+   "hex": "#FF2E93"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  ".................",
+  ".......YYY.......",
+  ".......YYY.......",
+  "...N..NKKKNNN....",
+  "...NNNNNNNNNNN...",
+  "..NNNNNNNNNNNNN..",
+  ".NNKNNNNNNNNNNNN.",
+  ".RNNNNNNNNNNNNNR.",
+  ".RNNNNNNNNNNNNN..",
+  ".NNNNNNNNNNNNNN..",
+  "..NNNNNNNNNNNNN..",
+  "...NNNNNNNNNNN...",
+  "....NN.....NN....",
+  "....NN.....NN....",
+  "................."
+ ],
+ "roteiro": "Faz mais barato pra mim? Toda crocheteira já ouviu isso! Então anota: no preço entra o fio, as suas horas e o seu cuidado. Quem valoriza o feito à mão entende. Não tenha vergonha de cobrar! Manda pra amiga que cobra barato demais!",
+ "legenda": "“Faz mais barato pra mim?”\n\n👉 Você já cobrou menos do que devia? Conta aqui!\n\nMarca aquela amiga crocheteira que é igualzinha! 😂\n\n📐 Gráfico: 17 x 15 pontos\n🎨 Cores: Azul bebê (127), Rosa claro (115), Amarelo (6), Roxo escuro (4), Rosa choque (3)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/cofrinho.mp3",
+ "duracaoAudio": 18.211,
+ "falas": [
+  {
+   "t": "Faz mais barato pra mim?",
+   "a": 0.0,
+   "b": 1.14
+  },
+  {
+   "t": "Toda crocheteira já ouviu",
+   "a": 1.14,
+   "b": 2.47
+  },
+  {
+   "t": "isso!",
+   "a": 2.47,
+   "b": 3.61
+  },
+  {
+   "t": "Então anota:",
+   "a": 3.61,
+   "b": 4.91
+  },
+  {
+   "t": "no preço entra o fio,",
+   "a": 4.91,
+   "b": 6.96
+  },
+  {
+   "t": "as suas horas e o seu cuidado.",
+   "a": 6.96,
+   "b": 10.19
+  },
+  {
+   "t": "Quem valoriza o feito à mão",
+   "a": 10.19,
+   "b": 12.57
+  },
+  {
+   "t": "entende.",
+   "a": 12.57,
+   "b": 13.35
+  },
+  {
+   "t": "Não tenha vergonha de cobrar!",
+   "a": 13.35,
+   "b": 15.76
+  },
+  {
+   "t": "Manda pra amiga que cobra",
+   "a": 15.76,
+   "b": 17.58
+  },
+  {
+   "t": "barato demais!",
+   "a": 17.58,
+   "b": 18.21
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "adivinha-abelha",
+ "titulo": "Abelhinha de Crochê",
+ "capa": "Abelhinha",
+ "subtitulo": "🤔 ADIVINHA O DESENHO",
+ "formato": "adivinha",
+ "gancho": "Você consegue adivinhar? 🤔",
+ "selo": "🤔 ADIVINHA O DESENHO",
+ "cta": "Acertou? Comenta aí! 👇",
+ "fundo": [
+  "#FF2E93",
+  "#FF7A00",
+  "#FFC400"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Verde bebê",
+   "hex": "#E2FBD7"
+  },
+  "C": {
+   "nome": "Azul-céu",
+   "hex": "#3ED3FF"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "Y": {
+   "nome": "Amarelo",
+   "hex": "#FFC400"
+  }
+ },
+ "linhas": [
+  "...............",
+  "...K.......K...",
+  "....K.....K....",
+  ".....YYYYY.....",
+  "....YKYYYKY....",
+  "....YYYYYYY....",
+  ".CC.YYKKKYY.CC.",
+  ".CCCKKKKKKKCCC.",
+  ".CCCYYYYYYYCCC.",
+  "..CCKKKKKKKCC..",
+  "....YYYYYYY....",
+  "....KKKKKKK....",
+  ".....YYYYY.....",
+  ".......K.......",
+  "..............."
+ ],
+ "roteiro": "Só os olhos mais rápidos descobrem esse! A dica é: trabalha o dia todo, ama flor, e é melhor não mexer com ela. As listras já entregam, né? Escreve a resposta nos comentários antes da última carreira!",
+ "legenda": "Você consegue adivinhar? 🤔\n\n👉 Descobriu nas listras ou só no final?\n\nA resposta aparece no final do vídeo. Comenta seu palpite antes! 👀\n\n📐 Gráfico: 15 x 15 pontos\n🎨 Cores: Verde bebê (134), Amarelo (40), Roxo escuro (31), Azul-céu (20)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/adivinha-abelha.mp3",
+ "duracaoAudio": 14.5,
+ "falas": [
+  {
+   "t": "Só os olhos mais rápidos",
+   "a": 0.06,
+   "b": 1.87
+  },
+  {
+   "t": "descobrem esse!",
+   "a": 1.87,
+   "b": 2.92
+  },
+  {
+   "t": "A dica é:",
+   "a": 2.92,
+   "b": 4.22
+  },
+  {
+   "t": "trabalha o dia todo,",
+   "a": 4.22,
+   "b": 6.16
+  },
+  {
+   "t": "ama flor, e é melhor não mexer",
+   "a": 6.16,
+   "b": 8.29
+  },
+  {
+   "t": "com ela.",
+   "a": 8.29,
+   "b": 9.53
+  },
+  {
+   "t": "As listras já entregam,",
+   "a": 9.53,
+   "b": 10.7
+  },
+  {
+   "t": "né?",
+   "a": 10.7,
+   "b": 11.25
+  },
+  {
+   "t": "Escreve a resposta nos",
+   "a": 11.25,
+   "b": 12.5
+  },
+  {
+   "t": "comentários antes da última",
+   "a": 12.5,
+   "b": 13.79
+  },
+  {
+   "t": "carreira!",
+   "a": 13.79,
+   "b": 14.5
+  }
+ ]
+}

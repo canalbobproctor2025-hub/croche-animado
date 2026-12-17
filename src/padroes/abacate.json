@@ -1,0 +1,115 @@
+{
+ "id": "abacate",
+ "titulo": "Abacate de Crochê",
+ "capa": "Abacate",
+ "subtitulo": "🧶 GRÁFICO PONTO A PONTO",
+ "formato": "desenho",
+ "gancho": "Abacate feliz em crochê!",
+ "selo": "🧶 GRÁFICO PONTO A PONTO",
+ "cta": "Salve pra fazer depois! 💖",
+ "fundo": [
+  "#2F6BFF",
+  "#3ED3FF",
+  "#00C2B2"
+ ],
+ "cores": {
+  ".": {
+   "nome": "Rosa bebê",
+   "hex": "#FFE0F0"
+  },
+  "G": {
+   "nome": "Verde",
+   "hex": "#00B85C"
+  },
+  "K": {
+   "nome": "Roxo escuro",
+   "hex": "#3B1F4A"
+  },
+  "L": {
+   "nome": "Verde-limão",
+   "hex": "#8BE13A"
+  },
+  "M": {
+   "nome": "Marrom",
+   "hex": "#9A5B32"
+  }
+ },
+ "linhas": [
+  ".............",
+  ".....GGG.....",
+  "....GLLLG....",
+  "....GLLLG....",
+  "...GLLLLLG...",
+  "...GLLLLLG...",
+  "..GLLLLLLLG..",
+  "..GLLMMMLLG..",
+  ".GLLMMMMMLLG.",
+  ".GLLMKMKMLLG.",
+  ".GLLMMMMMLLG.",
+  ".GLLLMMMLLLG.",
+  "..GLLLLLLLG..",
+  "...GGGGGGG...",
+  "............."
+ ],
+ "roteiro": "Abacate: com açúcar, ou com sal? Enquanto você decide, olha que fofo esse aqui, com carinha no caroço! São 13 pontos por 15 carreiras, e dá um porta-copo ótimo. Agora me responde nos comentários, que essa briga é séria!",
+ "legenda": "Abacate feliz em crochê! 🧶✨\n\n👉 Abacate com açúcar ou com sal? 🥑\n\nSalve pra fazer depois e mande pra uma amiga que ama crochê! 💖\n\n📐 Gráfico: 13 x 15 pontos\n🎨 Cores: Rosa bebê (90), Verde-limão (52), Verde (32), Marrom (19), Roxo escuro (2)\n🧶 Como ler: a carreira 1 começa embaixo, da direita pra esquerda, e cada carreira muda de sentido.\n\nSiga @crocheanimado_: gráfico novo todo dia.\n\n#croche #crochê #crochet #graficodecroche #crochepassoapasso #artesanato #feitoamao #tapestrycrochet #pixelcrochet #crocheteira #crochebrasil #crocheparainiciantes",
+ "audio": "narracao/abacate.mp3",
+ "duracaoAudio": 15.372,
+ "falas": [
+  {
+   "t": "Abacate:",
+   "a": 0.05,
+   "b": 1.18
+  },
+  {
+   "t": "com açúcar, ou com sal?",
+   "a": 1.18,
+   "b": 3.53
+  },
+  {
+   "t": "Enquanto você decide,",
+   "a": 3.53,
+   "b": 4.66
+  },
+  {
+   "t": "olha que fofo esse aqui,",
+   "a": 4.66,
+   "b": 6.02
+  },
+  {
+   "t": "com carinha no caroço!",
+   "a": 6.02,
+   "b": 7.73
+  },
+  {
+   "t": "São 13 pontos por 15",
+   "a": 7.73,
+   "b": 9.29
+  },
+  {
+   "t": "carreiras, e dá um porta-copo",
+   "a": 9.29,
+   "b": 10.94
+  },
+  {
+   "t": "ótimo.",
+   "a": 10.94,
+   "b": 11.65
+  },
+  {
+   "t": "Agora me responde nos",
+   "a": 11.65,
+   "b": 13.2
+  },
+  {
+   "t": "comentários, que essa briga é",
+   "a": 13.2,
+   "b": 15.1
+  },
+  {
+   "t": "séria!",
+   "a": 15.1,
+   "b": 15.37
+  }
+ ]
+}
