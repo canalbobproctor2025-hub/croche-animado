@@ -1,20 +1,18 @@
-# Posta o próximo Reel da fila no Instagram, 5x por dia, sem depender do PC.
-# Horários de Brasília (UTC-3). Ajuste os crons se a página quiser outros horários.
+# Posta os Reels da fila no Instagram, 5 por dia, sem depender do PC.
+# O GitHub atrasa os crons por horas. Por isso ele acorda a cada 30 min (08h07 às 23h37 de Brasília) e o script
+# só posta se houver horário vencido hoje. Os horários (08h, 11h30, 14h, 18h, 21h) ficam em HORARIOS, no postar_ig.py.
 name: Postar Reel
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 08:00
-    - cron: "30 14 * * *"  # 11:30
-    - cron: "0 17 * * *"   # 14:00
-    - cron: "0 21 * * *"   # 18:00
-    - cron: "0 0 * * *"    # 21:00
+    - cron: "7,37 11-23 * * *"  # 08:07 a 20:37
+    - cron: "7,37 0-2 * * *"    # 21:07 a 23:37
   workflow_dispatch:
     inputs:
       acao:
         description: "O que fazer"
         type: choice
-        options: [postar, verificar, simular, status]
+        options: [postar, agendado, verificar, simular, status]
         default: postar
 
 concurrency:
@@ -32,12 +30,14 @@ jobs:
       TZ: America/Sao_Paulo
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # registro mais novo, mesmo se a execução ficou na espera (evita post repetido)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
       - name: Postar
-        run: python scripts/postar_ig.py ${{ github.event.inputs.acao || 'postar' }}
+        run: python scripts/postar_ig.py ${{ github.event.inputs.acao || 'agendado' }}
         env:
           IG_NUVEM: "1"
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

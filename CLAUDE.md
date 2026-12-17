@@ -36,6 +36,8 @@
 - Token da Página (tipo PAGE, não expira) + IG_USER_ID no `.env`; no GitHub como segredos IG_TOKEN e IG_USER_ID.
 - Ao gerar token novo no Explorer, NUNCA desmarcar as outras Páginas (Airfryer etc.), senão os tokens delas caem.
 - Repositório privado no GitHub: canalbobproctor2025-hub/croche-animado. Workflow `.github/workflows/postar.yml`, 08h/11h30/14h/18h/21h (Brasília).
+- O GitHub atrasa os crons por horas: ele acorda a cada 30 min e `postar_ig.py agendado` só posta se houver horário vencido no dia
+  (máximo 5/dia, 60 min entre posts). Horários em `HORARIOS` no script. `postar` manual ignora essa regra.
 - Testar sem postar: `gh workflow run postar.yml -f acao=verificar` / `-f acao=simular`.
 - Registro: `postagem/postados.json` e `postagem/log.txt` (o robô faz commit; dar `git pull` antes de mexer).
 - Plano completo: ver PLANO.md.

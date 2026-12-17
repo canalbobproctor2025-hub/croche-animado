@@ -11,7 +11,8 @@ Comandos:
   python scripts/postar_ig.py status                   # fila e publicados
   python scripts/postar_ig.py simular                  # mostra o próximo post (não posta)
   python scripts/postar_ig.py nuvem                    # prepara (capa + ≤25 MB) e sobe a fila no Release do GitHub
-  python scripts/postar_ig.py postar                   # posta o próximo (é o que o GitHub Actions roda)
+  python scripts/postar_ig.py agendado                 # posta só se houver horário vencido hoje (é o que o GitHub Actions roda)
+  python scripts/postar_ig.py postar                   # posta o próximo na hora, sem olhar o horário
 
 .env (só no PC, nunca no git): FB_APP_ID, FB_APP_SECRET, IG_TOKEN, IG_USER_ID, IG_MODO=facebook.
 Na nuvem (IG_NUVEM=1): IG_TOKEN e IG_USER_ID vêm dos segredos; a fila vem de postagem/nuvem.json e os vídeos do
@@ -23,7 +24,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -40,6 +41,9 @@ TIMEOUT = 60
 LIMITE_UPLOAD = 25 * 1024 * 1024  # o rupload recusa arquivos grandes ("ProcessingFailedError")
 CAPA_S = 0.6
 NUVEM = os.environ.get("IG_NUVEM") == "1"
+HORARIOS = ("08:00", "11:30", "14:00", "18:00", "21:00")  # Brasília; a quantidade é o limite por dia
+INTERVALO_MIN = 60  # minutos entre dois posts quando há atraso para compensar
+BRASILIA = timezone(timedelta(hours=-3))
 SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
@@ -305,6 +309,27 @@ def nuvem():
     print("Pronto. Agora: git add -A && git commit -m 'fila' && git push")
 
 
+def vez_de_postar(reg, agora):
+    """(pode, motivo). O GitHub atrasa os crons por horas; quem manda é esta conta, não a hora em que ele acorda.
+    O registro é gravado no horário de Brasília (TZ do workflow)."""
+    feitos = sorted(datetime.fromisoformat(i["publicado_em"]) for i in reg.values() if i.get("status") == "publicado")
+    hoje = sum(d.date() == agora.date() for d in feitos)
+    vencidos = sum(h <= f"{agora:%H:%M}" for h in HORARIOS)
+    conta = f"{hoje} publicados hoje, {vencidos} de {len(HORARIOS)} horários vencidos"
+    if hoje >= vencidos:
+        return False, conta
+    if feitos and agora - feitos[-1] < timedelta(minutes=INTERVALO_MIN):
+        return False, conta + f", último post há menos de {INTERVALO_MIN} min"
+    return True, conta
+
+
+def agendado():
+    pode, motivo = vez_de_postar(ler_json(REGISTRO), datetime.now(BRASILIA).replace(tzinfo=None))
+    print(("Hora de postar: " if pode else "Nada a postar agora: ") + motivo)
+    if pode:
+        postar()
+
+
 def postar():
     reg = ler_json(REGISTRO)
     pend = pendentes(reg)
@@ -338,6 +363,8 @@ def postar():
         salvar_json(REGISTRO, reg)
         log(f"{chave}: PUBLICADO {item['link']}")
     except Exception as e:  # noqa: BLE001
+        if "recusou o vídeo" in str(e):
+            item.pop("container", None)  # envio recusado não se recupera: na próxima tentativa, envia de novo
         item.update(status="falhou", erro=str(e)[:500], tentativas=item.get("tentativas", 0) + 1)
         reg[chave] = item
         salvar_json(REGISTRO, reg)
@@ -348,7 +375,7 @@ def postar():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     acoes = {"configurar": configurar, "verificar": verificar, "status": status,
-             "simular": simular, "nuvem": nuvem, "postar": postar}
+             "simular": simular, "nuvem": nuvem, "postar": postar, "agendado": agendado}
     if cmd not in acoes:
         sys.exit(__doc__)
     try:
