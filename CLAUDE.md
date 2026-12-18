@@ -35,9 +35,10 @@
 - App da Meta reaproveitado: "Airfryer Todo Dia Publicador" (id 1667018381777844). Mesmo FB_APP_ID/FB_APP_SECRET no `.env`.
 - Token da Página (tipo PAGE, não expira) + IG_USER_ID no `.env`; no GitHub como segredos IG_TOKEN e IG_USER_ID.
 - Ao gerar token novo no Explorer, NUNCA desmarcar as outras Páginas (Airfryer etc.), senão os tokens delas caem.
-- Repositório privado no GitHub: canalbobproctor2025-hub/croche-animado. Workflow `.github/workflows/postar.yml`, 08h/11h30/14h/18h/21h (Brasília).
-- O GitHub atrasa os crons por horas: ele acorda a cada 30 min e `postar_ig.py agendado` só posta se houver horário vencido no dia
-  (máximo 5/dia, 60 min entre posts). Horários em `HORARIOS` no script. `postar` manual ignora essa regra.
+- Repositório PÚBLICO no GitHub (o relógio precisa dos minutos grátis): canalbobproctor2025-hub/croche-animado. Nunca commitar segredo.
+- Quem posta é o relógio (`relogio.yml` + `scripts/relogio.py`): fica acordado ~5h30, posta às 08h/11h30/14h/18h/21h (Brasília) e se religa.
+  Os crons do GitHub atrasam/pulam, não servem. `agendado`: máximo 5/dia, recupera atraso no mesmo dia, 60 min entre posts.
+  Horários em `HORARIOS` no `postar_ig.py`. `postar.yml` é só manual, e `postar` ignora essa regra.
 - Testar sem postar: `gh workflow run postar.yml -f acao=verificar` / `-f acao=simular`.
 - Registro: `postagem/postados.json` e `postagem/log.txt` (o robô faz commit; dar `git pull` antes de mexer).
 - Plano completo: ver PLANO.md.

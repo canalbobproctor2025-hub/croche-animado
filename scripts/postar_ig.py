@@ -11,7 +11,7 @@ Comandos:
   python scripts/postar_ig.py status                   # fila e publicados
   python scripts/postar_ig.py simular                  # mostra o próximo post (não posta)
   python scripts/postar_ig.py nuvem                    # prepara (capa + ≤25 MB) e sobe a fila no Release do GitHub
-  python scripts/postar_ig.py agendado                 # posta só se houver horário vencido hoje (é o que o GitHub Actions roda)
+  python scripts/postar_ig.py agendado                 # posta só se houver horário vencido hoje (é o que o relógio roda)
   python scripts/postar_ig.py postar                   # posta o próximo na hora, sem olhar o horário
 
 .env (só no PC, nunca no git): FB_APP_ID, FB_APP_SECRET, IG_TOKEN, IG_USER_ID, IG_MODO=facebook.
@@ -310,7 +310,7 @@ def nuvem():
 
 
 def vez_de_postar(reg, agora):
-    """(pode, motivo). O GitHub atrasa os crons por horas; quem manda é esta conta, não a hora em que ele acorda.
+    """(pode, motivo). Recupera horário perdido no dia sem passar do limite diário.
     O registro é gravado no horário de Brasília (TZ do workflow)."""
     feitos = sorted(datetime.fromisoformat(i["publicado_em"]) for i in reg.values() if i.get("status") == "publicado")
     hoje = sum(d.date() == agora.date() for d in feitos)
@@ -325,7 +325,8 @@ def vez_de_postar(reg, agora):
 
 def agendado():
     pode, motivo = vez_de_postar(ler_json(REGISTRO), datetime.now(BRASILIA).replace(tzinfo=None))
-    print(("Hora de postar: " if pode else "Nada a postar agora: ") + motivo)
+    # "Em dia" é lido pelo relogio.py: sem isso ele confere de novo em 15 min
+    print(("Hora de postar: " if pode else "Esperando: " if "há menos" in motivo else "Em dia: ") + motivo)
     if pode:
         postar()
 

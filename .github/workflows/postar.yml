@@ -1,12 +1,8 @@
-# Posta os Reels da fila no Instagram, 5 por dia, sem depender do PC.
-# O GitHub atrasa os crons por horas. Por isso ele acorda a cada 30 min (08h07 às 23h37 de Brasília) e o script
-# só posta se houver horário vencido hoje. Os horários (08h, 11h30, 14h, 18h, 21h) ficam em HORARIOS, no postar_ig.py.
+# Uso manual: postar agora, verificar, simular ou ver o status. A postagem automática é o relogio.yml.
 name: Postar Reel
 
 on:
-  schedule:
-    - cron: "7,37 11-23 * * *"  # 08:07 a 20:37
-    - cron: "7,37 0-2 * * *"    # 21:07 a 23:37
+  # A postagem automática é o relogio.yml (posta na hora exata). Este fica só para uso manual.
   workflow_dispatch:
     inputs:
       acao:
@@ -31,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main  # registro mais novo, mesmo se a execução ficou na espera (evita post repetido)
+          ref: main  # registro mais novo (evita post repetido)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -48,7 +44,7 @@ jobs:
         run: |
           git config user.name "postagem-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in postagem/postados.json postagem/log.txt; do [ -f "$f" ] && git add "$f"; done
+          git add postagem/postados.json postagem/log.txt
           git commit -m "postagem: registro $(date '+%d/%m %H:%M')" || exit 0
           git pull --rebase
           git push
