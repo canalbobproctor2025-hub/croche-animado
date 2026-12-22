@@ -329,5 +329,10 @@
   "media_id": "18121451822591799",
   "publicado_em": "2026-12-22T14:00:47",
   "status": "publicado"
+ },
+ "2026-12-14/41-letra-d": {
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
