@@ -331,8 +331,12 @@
   "status": "publicado"
  },
  "2026-12-14/41-letra-d": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "status": "falhou",
+  "container": "18218799148364031",
+  "container_em": 1797974146.16267,
+  "link": "https://www.instagram.com/reel/DhQ_uDoin_r/",
+  "media_id": "17964964158261290",
+  "publicado_em": "2026-12-22T18:15:55",
+  "status": "publicado",
   "tentativas": 1
  }
 }
