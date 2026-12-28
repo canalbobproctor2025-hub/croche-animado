@@ -554,5 +554,10 @@
   "media_id": "18099231185183489",
   "publicado_em": "2026-12-28T08:00:43",
   "status": "publicado"
+ },
+ "2026-12-16/19-girassol": {
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
