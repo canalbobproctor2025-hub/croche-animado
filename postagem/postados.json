@@ -556,8 +556,12 @@
   "status": "publicado"
  },
  "2026-12-16/19-girassol": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "status": "falhou",
+  "container": "18219422224364031",
+  "container_em": 1798469167.543797,
+  "link": "https://www.instagram.com/reel/Dhfv51mIY88/",
+  "media_id": "18384314683210897",
+  "publicado_em": "2026-12-28T11:46:19",
+  "status": "publicado",
   "tentativas": 1
  }
 }
