@@ -683,5 +683,10 @@
   "media_id": "18250751689315440",
   "publicado_em": "2026-12-31T11:30:39",
   "status": "publicado"
+ },
+ "2026-12-16/35-aula-tamanho": {
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
